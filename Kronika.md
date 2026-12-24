@@ -48,9 +48,9 @@ Fragment historii rodu Gottbergów z opisem kościoła. [11](https://www.digita
 
 Kiedy powstał kościół, nie jest jasne. Historia rodu podaje rok 1620, spis zabytków z 1887 roku 1628. [11](https://www.digitale-sammlungen.de/de/view/bsb11485200?page=53) [13](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Inni uważają, że mury z polnych kamieni i wielkich cegieł pamiętają jeszcze Krzyżaków. [9](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=166) [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82254) W 1570 roku poborca kościoła we wsi nie zapisał, a w sąsiednim Brzeźnie Szlacheckim tak. [10](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf)
 
-### Dzwon starszy od kościoła
+### Dzwon z 1505 roku
 
-W kościele wisiał mały dzwon z imieniem ludwisarza, Heinrecka von Kampen, i rokiem 1505. [13](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Jest więc o ponad sto lat starszy niż kościół, jeśli wierzyć zapisom. Skąd się tu wziął, nie wiemy. W 1917 roku dwa inne dzwony oddano na wojnę. Mały został. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html)
+W kościele wisiał mały dzwon z imieniem ludwisarza, Heinrecka von Kampen, i rokiem 1505. [13](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Jeśli kościół zbudowano dopiero za Gottberga, dzwon jest od niego o ponad sto lat starszy. Skąd się tu wziął, nie wiemy. W 1917 roku dwa inne dzwony oddano na wojnę. Mały został. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html)
 
 ### Podpułkownik von der Goltz
 
@@ -138,7 +138,7 @@ Od 1 lipca 1927 roku wieś miała sąd w Miastku, a nie w dalekim Człuchowi
 
 19 czerwca 1932 roku od strony Pietrzykowa przyszło do kamienia granicznego dwudziestu czterech umundurowanych ludzi z orkiestrą. [40](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d) Druga gazeta dodaje, że szło z nimi jeszcze dwudziestu bez mundurów. Wcześniej ćwiczyli we wsi strzelanie. [41](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7) Byli z Jungstahlhelmu, młodzieżówki związku niemieckich weteranów. Stanęli pięć kroków od granicy, twarzą do Polski. Zaśpiewali z orkiestrą trzy zwrotki pieśni „Jestem Prusakiem, czy znasz moje barwy?”. [40](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d)
 
-Potem przemówił cywil. „Ziemia, na której stoimy, jest nasza, a tam jest także nasza, tak daleko, jak daleko sięga nasze oko”. Pokazał ręką na polskiego strażnika. „Otóż tu macie go”. Jeden z umundurowanych chciał przejść granicę. Strażnik kazał mu się cofnąć. [40](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d) Druga gazeta pisze, że stanął trzy kroki od granicy i z karabinem w ręku czekał, co Niemcy zrobią dalej. [41](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7)
+Potem przemówił cywil. „Ziemia, na której stoimy, jest nasza, a tam jest także nasza, tak daleko, jak daleko sięga nasze oko”. Pokazał ręką na polskiego strażnika. „Otóż tu macie go”. Jeden z umundurowanych chciał przejść granicę. Strażnik kazał mu się cofnąć. [40](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d) Druga gazeta pisze, że podszedł o trzy kroki bliżej i z karabinem w ręku czekał, co Niemcy zrobią dalej. [41](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7)
 
 ![Zajście na granicy](assets/stahlhelm1932.webp)
 
