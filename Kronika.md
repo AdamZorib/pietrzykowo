@@ -184,7 +184,7 @@ W 2006 roku dawna ciasna świetlica zmieniała się w salę do zebrań, zabaw
 
 ### Strażaczki
 
-W 2000 roku Pietrzykowo miało cztery drużyny strażackie, w tym dziewczęcą, chyba jedyną w powiecie. Założono ją na pięćdziesięciolecie straży. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) W 2003 roku strażaczki były najlepsze w gminie, w 2009 drugie w powiecie. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458) W 2004 roku wieś wygrała też przeciąganie liny na gminnym turnieju. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
+W 2000 roku Pietrzykowo miało cztery drużyny strażackie, w tym dziewczęcą. Założono ją na pięćdziesięciolecie straży. Gazeta napisała, że to „prawdopodobnie jedyna” taka drużyna w powiecie. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Dwa miesiące wcześniej jako jedyną przedstawiła kobiecą drużynę z sąsiedniego Starzna. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) W 2003 roku strażaczki były najlepsze w gminie, w 2009 drugie w powiecie. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458) W 2004 roku wieś wygrała też przeciąganie liny na gminnym turnieju. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
 
 ### Nowy dach
 
@@ -315,7 +315,7 @@ Szukaj zestawu *Groß Peterkau, Kreis Schlochau*, często w skrócie *Gr. Peter
 
 Urząd stanu cywilnego był w Starznie, po niemiecku Starsen. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Ewangelicy należeli do Świeszyna (*Schwessin*), a od 1885 roku do własnej parafii Heidemühl–Groß Peterkau. [33](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Katolicy mieli parafię w Borzyszkowach, w 1905 i 1910 roku w Brzeźnie Szlacheckim (*Adlig Briesen*), a w 1925 roku w Koczale (*Flötenstein*). [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) Sprawy sądowe prowadzono w Człuchowie, od lipca 1927 roku w Miastku (*Rummelsburg*). [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [62](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [63](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -584,7 +584,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 61. [Topographische Karte 1:25 000, arkusz 1969 Kremerbruch, Reichsamt für Landesaufnahme, 1939](http://maps.mapywig.org/m/German_maps/series/025K_TK25/1969_Kremerbruch_3-farb._1939_uniberk_C057606706.jpg) · MAPA  
    Granica państwowa z numerami kamieni od C 186 do C 207, torfowisko „Die gr. Mösse”, domy podpisane „Gr. Peterkau” po niemieckiej stronie. Odległość zmierzyliśmy na mapie: 130–200 m. — Odczyt ze skanu · XII 2026
 
-62. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+62. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) · PL  
+   „Jedyna w powiecie” kobieca drużyna OSP w Starznie, założona 8 III 1994. — Tekst rozpoznany maszynowo · XII 2026
+
+63. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
