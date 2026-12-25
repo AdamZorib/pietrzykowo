@@ -357,7 +357,7 @@ Stąd przyjeżdżał pastor, zanim w 1887 roku wieś dostała własnego. [1](h
 
 Osada w dobrach Peterkau, w 1895 roku osiem domów i 44 osoby. [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [3](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
 
-**Kroniki okolicy** [Starzno](https://adamzorib.github.io/starzno/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Żychce](https://adamzorib.github.io/zychce/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Starzno](https://adamzorib.github.io/starzno/) · [Łąkie](https://adamzorib.github.io/lakie/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Żychce](https://adamzorib.github.io/zychce/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Pietrzykowo na mapie z 1935 roku
 
