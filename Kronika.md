@@ -162,6 +162,12 @@ Kupujący się znaleźli. W 1895 roku na tym terenie mieszkało 478 osób, dz
 
 W 1892 roku hrabia zur Lippe z Pietrzykówka chciał sprzedać swoją część Jeziora Głębokiego. Było to prawie 71 hektarów z wyspą, na której rósł młody las. Dzierżawca płacił za wodę 300 marek rocznie. Do tego dawał cztery funty ryb co miesiąc i kopę trzciny co rok. Całość miała kosztować 6000 marek. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B4_400.101264874/page/n51) To pewnie ta sama wyspa, na której cztery lata później muzeum badało gród. [6](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323)
 
+### Ogień w noc zapustną
+
+W nocy z 4 na 5 lutego 1894 roku na folwarku w Pietrzykowie spłonęła długa stodoła i duża obora. Prawie wszystkie zwierzęta wyprowadzono, bo stodoła zajęła się pierwsza. Zginął tylko drób. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_031_246682/page/n2)
+
+Gazeta była pewna, że to podpalenie. Włodarz zamykał stodołę o siódmej wieczorem, więc nikogo w środku nie było. Parobcy i dziewczyny z dworu tańczyli w karczmie, bo trwały zapusty. Obora stała daleko. Zapaliła się po drugiej w nocy, i to od środka, kiedy stodoła już się dopaliła, a naczelnik okręgu i większość ludzi poszli do domów. Reszta pracowała do szóstej rano. Tylko dzięki nim nie spłonęła duża część wsi. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_032_246683/page/n5) Czy znaleziono podpalacza, nie wiemy.
+
 ### Pięć minut za wcześnie
 
 Do naczelnika dworu w Pietrzykowie przyszedł notariusz z wekslem, czyli pisemną obietnicą zapłaty. Szukał hrabiego Clausa zu Egloffstein. Naczelnik odpowiedział, że hrabia nie ma tu mieszkania i że teraz też go tu nie ma. Notariusz zapisał odpowiedź. Zapisał też godzinę: 8.55. [72](https://archive.org/details/juristische-wochenschrift-29.1900/page/n871)
@@ -305,6 +311,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1891** — Gotowa plebania z krzyżem na szczycie. [35](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
 
 **16 III 1892** — Knack ogłasza sprzedaż 5500 mórg. [38](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
+
+**4/5 II 1894** — Na folwarku płonie stodoła i obora. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_031_246682/page/n2)
 
 **1896** — Muzeum z Gdańska bada gród na wyspie. [6](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323)
 
@@ -720,6 +728,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 77. [Amtsblatt der Königlichen Preußischen Regierung zu Frankfurt an der Oder, 1821](https://www.digitale-sammlungen.de/de/view/bsb10000632?page=120) · DE  
    S. 118: list gończy z 1 kwietnia 1821 roku i rysopis Johanna Borcharda z Peterkau koło Schlochau. — Odczyt ze skanu · XII 2026
+
+78. [„Der Gesellige”, Grudziądz, nr 31, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_031_246682/page/n2) · DE  
+   Wiadomość ze Starej Brdy z 5 lutego: pożar na folwarku w Pietrzykowie — Odczyt ze skanu · XII 2026
+
+79. [„Der Gesellige”, Grudziądz, nr 32, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_032_246683/page/n5) · DE  
+   Wiadomość z powiatu człuchowskiego z 5 lutego: podejrzenie podpalenia — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
