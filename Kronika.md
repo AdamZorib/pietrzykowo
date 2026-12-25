@@ -357,7 +357,7 @@ Stąd przyjeżdżał pastor, zanim w 1887 roku wieś dostała własnego. [1](h
 
 Osada w dobrach Peterkau, w 1895 roku osiem domów i 44 osoby. [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [3](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
 
-**Kroniki okolicy** [Starzno](https://adamzorib.github.io/starzno/) · [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Starzno](https://adamzorib.github.io/starzno/) · [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Biały Bór](https://adamzorib.github.io/bialy-bor/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Pietrzykowo na mapie z 1935 roku
 
