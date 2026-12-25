@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1772 · Pusta wieś na granicy
 
-Pietrzykowo leży w gminie [Koczała](https://adamzorib.github.io/koczala/), daleko od miasta. Do [Człuchowa](https://adamzorib.github.io/czluchow/) jest stąd około pięćdziesięciu kilometrów. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Do 1945 roku wieś nazywała się Groß Peterkau, czyli Wielkie Pietrzykowo. Małe to dzisiejsze Pietrzykówko, nad sąsiednim jeziorem. [3](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [2](https://pl.wikipedia.org/wiki/Pietrzykowo_(województwo_pomorskie))
+Pietrzykowo leży w gminie [Koczała](https://adamzorib.github.io/koczala/), daleko od miasta. Do [Człuchowa](https://adamzorib.github.io/czluchow/) jest stąd około pięćdziesięciu kilometrów. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Do 1945 roku wieś nazywała się Groß Peterkau, czyli Wielkie Pietrzykowo. Małe to dzisiejsze Pietrzykówko, nad sąsiednim jeziorem. [3](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [2](https://pl.wikipedia.org/wiki/Pietrzykowo_(województwo_pomorskie))
 
 ### Gród na wyspie
 
@@ -46,7 +46,7 @@ Po Gottbergu zostały pamiątki w kościele. Jeszcze pod koniec XIX wieku przec
 
 Fragment historii rodu Gottbergów z opisem kościoła. [11](https://www.digitale-sammlungen.de/de/view/bsb11485200?page=53)
 
-Kiedy powstał kościół, nie jest jasne. Historia rodu podaje rok 1620, spis zabytków z 1887 roku 1628. [11](https://www.digitale-sammlungen.de/de/view/bsb11485200?page=53) [13](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Inni uważają, że mury z polnych kamieni i wielkich cegieł pamiętają jeszcze Krzyżaków. [9](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=166) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82254) W 1570 roku poborca kościoła we wsi nie zapisał, a w sąsiednim Brzeźnie Szlacheckim tak. [10](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf)
+Kiedy powstał kościół, nie jest jasne. Historia rodu podaje rok 1620, spis zabytków z 1887 roku 1628. [11](https://www.digitale-sammlungen.de/de/view/bsb11485200?page=53) [13](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Inni uważają, że mury z polnych kamieni i wielkich cegieł pamiętają jeszcze Krzyżaków. [9](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=166) [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82254) W 1570 roku poborca kościoła we wsi nie zapisał, a w sąsiednim Brzeźnie Szlacheckim tak. [10](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf)
 
 ### Dzwon z 1505 roku
 
@@ -86,119 +86,175 @@ Prondzinsky zrzucał winę na służącą Catharinę Seyrowską, z którą chci
 
 Czy wyrok wykonano, nie wiemy. Nie wiemy też, na którym jeziorze to się stało. Druk mówi tylko „jezioro”.
 
+### Misa z kościoła
+
+Nauczyciel Beerwald, ten od kamiennych grobów, zauważył też starą misę do chrztu w pietrzykowskim kościele. Około 1834 roku doniósł o niej uczonym. Misa była taka sama jak w ewangelickim kościele w Chojnicach. Brakowało tylko zewnętrznego napisu dookoła. [71](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
+
+![Misa z kościoła](assets/misa1834.webp)
+
+Wiadomość nauczyciela Beerwalda o misie do chrztu. Koniec jednej strony i początek następnej, sklejone. [71](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
+
+Chojnicka misa miała około czterdziestu centymetrów średnicy. Wykuto na niej Zwiastowanie: anioła Gabriela z berłem i klęczącą Marię. [71](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29) Co stało się z misą z Pietrzykowa, nie wiemy.
+
 ### Bracia, których szukał sąd
 
-W 1805 roku dwór miała już rodzina von Massow. [60](https://www.digitale-sammlungen.de/de/view/bsb10428287?page=93) W 1825 roku umarł dzierżawca nowego folwarku. Szukano następcy, który umie „należycie wykazać, jak żył”, i ma pieniądze na zabezpieczenie. [18](https://www.digitale-sammlungen.de/de/view/bsb10795736?page=524) W 1836 roku wydzierżawić dwa folwarki chciał już związek, który pożyczał szlachcie pieniądze. [20](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=347)
+W 1805 roku dwór miała już rodzina von Massow. [62](https://www.digitale-sammlungen.de/de/view/bsb10428287?page=93) W 1825 roku umarł dzierżawca nowego folwarku. Szukano następcy, który umie „należycie wykazać, jak żył”, i ma pieniądze na zabezpieczenie. [18](https://www.digitale-sammlungen.de/de/view/bsb10795736?page=524) W 1836 roku wydzierżawić dwa folwarki chciał już związek, który pożyczał szlachcie pieniądze. [20](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=347)
 
-Na 21 marca 1840 roku sąd wyznaczył licytację. Całość wyceniono na 36 678 talarów. Sąd wezwał też dwóch braci von Massow, Carla i Ludwiga. Szukał ich przez gazetę, bo nie wiedział, gdzie mieszkają. [21](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=715) Ziemię chyba udało się zatrzymać. Dziewięć lat później von Massow sam ogłosił jej sprzedaż. [22](https://www.digitale-sammlungen.de/de/view/bsb10487273?page=46)
+Na 21 marca 1840 roku sąd wyznaczył licytację. Całość wyceniono na 36 678 talarów. Sąd wezwał też dwóch braci von Massow, Carla i Ludwiga. Szukał ich przez gazetę, bo nie wiedział, gdzie mieszkają. [21](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=715) Ziemia została jednak w rodzinie. Dziewięć lat później von Massow sam ogłosił jej sprzedaż. [22](https://www.digitale-sammlungen.de/de/view/bsb10487273?page=46) W 1850 i 1851 roku Massowowie nadal tu mieszkali. [68](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=244)
 
 ![„Sprzedaż przymusowa”](assets/licytacja1840.webp)
 
 Sąd ogłasza licytację dóbr Peterkau i szuka dwóch braci von Massow. [21](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=715)
 
+### Dzieci z dworu
+
+Major Friedrich von Massow miał w Pietrzykowie syna Rudolfa, urodzonego w 1819 roku, i dwie młodsze córki. Hulda umarła w 1826 roku. Nie miała jeszcze dwóch lat. Bertha umarła w maju 1828 roku, osiem dni przed siódmymi urodzinami. [23](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=243) [68](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=244)
+
+Potem rodziły się tu dzieci Rudolfa: w 1843, 1845, 1847 i 1850 roku. Najmłodszy, Max, żył trzynaście miesięcy. Umarł w Pietrzykowie 8 kwietnia 1851 roku. Następna córka przyszła na świat już w Hohenwalde, w 1852 roku. [68](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=244)
+
+![Dzieci z dworu](assets/massow1899.webp)
+
+Rocznik szlachecki: czworo dzieci Rudolfa von Massow urodzonych w Pietrzykowie. [68](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=244)
+
+28 lipca 1851 roku Księżyc zasłonił Słońce. Astronom obliczył wcześniej, dokąd sięgnie całkowite zaćmienie. Granica miała przejść „tuż obok Pietrzykowa”. [75](https://www.digitale-sammlungen.de/de/view/bsb10049458?page=60) Czy ktoś ze wsi patrzył wtedy w niebo, nie wiemy.
+
 ## 1871–1918 · Ziemia po kawałku
 
-Spis z 1871 roku naliczył we wsi i okolicznych osadach 607 osób. Czytać i pisać umiało 331, nie umiało 113. Kolejne 161 osób to dzieci poniżej dziesięciu lat. O dwóch osobach nic nie podano. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502)
+Spis z 1871 roku naliczył we wsi i okolicznych osadach 607 osób. Czytać i pisać umiało 331, nie umiało 113. Kolejne 161 osób to dzieci poniżej dziesięciu lat. O dwóch osobach nic nie podano. [25](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502)
 
 ### Stu piętnastu uczniów
 
-Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Ottomar Guth miał trzydzieści dwa lata i stu piętnastu uczniów. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) Czterdzieści lat później dzieci było podobnie dużo, 105, ale uczyło już dwóch nauczycieli. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Ottomar Guth miał trzydzieści dwa lata i stu piętnastu uczniów. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) Czterdzieści lat później dzieci było podobnie dużo, 105, ale uczyło już dwóch nauczycieli. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
 
 ### Droga do księdza
 
-Ewangelicy z tych stron mieli do pastora po kilka mil. Dzieci chodziły na naukę do konfirmacji po trzy, cztery mile. [23](https://www.digitale-sammlungen.de/de/view/bsb10543659?page=287) Pruska mila to siedem i pół kilometra. Władze kościelne pisały w 1884 roku o „najsmutniejszych stosunkach kościelnych” i o ludziach tak biednych, że na dom dla pastora nie dadzą nic. [32](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185)
+Ewangelicy z tych stron mieli do pastora po kilka mil. Dzieci chodziły na naukę do konfirmacji po trzy, cztery mile. [24](https://www.digitale-sammlungen.de/de/view/bsb10543659?page=287) Pruska mila to siedem i pół kilometra. Władze kościelne pisały w 1884 roku o „najsmutniejszych stosunkach kościelnych” i o ludziach tak biednych, że na dom dla pastora nie dadzą nic. [33](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185)
 
-W 1885 roku powstała parafia Pietrzykowa i [Borowego Młyna](https://adamzorib.github.io/borowy-mlyn/), z jednym pastorem na spółkę. [33](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Pierwszy pastor, Langhans, przyszedł dopiero w 1887 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) W sierpniu 1891 roku gotowa była plebania. Na szczycie miała krzyż, żeby było widać, że w promieniu czterech mil to miejsce spotkań ewangelików. Zostało też 2250 marek długu. [34](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
+W 1885 roku powstała parafia Pietrzykowa i [Borowego Młyna](https://adamzorib.github.io/borowy-mlyn/), z jednym pastorem na spółkę. [34](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Pierwszy pastor, Langhans, przyszedł dopiero w 1887 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) W sierpniu 1891 roku gotowa była plebania. Na szczycie miała krzyż, żeby było widać, że w promieniu czterech mil to miejsce spotkań ewangelików. Zostało też 2250 marek długu. [35](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
 
-Około 1890 roku z Pietrzykowa i należących do niego osad wyjechały na sezon do Saksonii 23 osoby z 548. [36](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=276)
+Około 1890 roku z Pietrzykowa i należących do niego osad wyjechały na sezon do Saksonii 23 osoby z 548. [37](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=276)
 
 ### Skrzynka z kwitami
 
-Pastor Gerner lubił szukać. To on pokazał muzeum wyspę z grodem. [6](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) W kościele, „wśród starych gratów”, znalazł dębową skrzynkę okutą żelazem. Miała otwór na monety. Leżało w niej jeszcze kilka starych kwitów. [35](https://www.digitale-sammlungen.de/de/view/bsb11903561?page=4)
+Pastor Gerner lubił szukać. To on pokazał muzeum wyspę z grodem. [6](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) W kościele, „wśród starych gratów”, znalazł dębową skrzynkę okutą żelazem. Miała otwór na monety. Leżało w niej jeszcze kilka starych kwitów. [36](https://www.digitale-sammlungen.de/de/view/bsb11903561?page=4)
 
 ### Pięć i pół tysiąca mórg
 
-W lutym 1891 roku dwór miał wielkie plany. Chciał założyć mleczarnię na sto krów. Szukał mleczarza, cieśli, ceglarza, ogrodnika i kowala, który poprowadzi też maszynę parową. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_047_245460)
+W lutym 1891 roku dwór miał wielkie plany. Chciał założyć mleczarnię na sto krów. Szukał mleczarza, cieśli, ceglarza, ogrodnika i kowala, który poprowadzi też maszynę parową. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_047_245460)
 
-Rok później ziemia była już na sprzedaż. 16 marca 1892 roku właściciel Knack ogłosił w gazecie, że dalej sprzedaje ją na działki. Było tego 5500 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga). Zachęcał: mała wpłata, reszta przez sześćdziesiąt i pół roku, a pierwszy rok bez odsetek. We wsi są kościół i szkoła. Dobrze zarobi też karczmarz, kowal, rzeźnik i piekarz. [37](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
+Rok później ziemia była już na sprzedaż. 16 marca 1892 roku właściciel Knack ogłosił w gazecie, że dalej sprzedaje ją na działki. Było tego 5500 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga). Zachęcał: mała wpłata, reszta przez sześćdziesiąt i pół roku, a pierwszy rok bez odsetek. We wsi są kościół i szkoła. Dobrze zarobi też karczmarz, kowal, rzeźnik i piekarz. [38](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
 
 ![5500 mórg na sprzedaż](assets/parcelacja1892.webp)
 
-Ogłoszenie Knacka w gazecie ze Szczecina, 16 marca 1892 roku. [37](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
+Ogłoszenie Knacka w gazecie ze Szczecina, 16 marca 1892 roku. [38](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
 
-Kupujący się znaleźli. W 1895 roku na tym terenie mieszkało 478 osób, dziesięć lat później już 757. Dwór stał się zwykłą gminą. [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [27](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Że to skutek sprzedaży działek, wnioskujemy sami.
+Jesienią 1892 roku Knack szukał też wychowawczyni, która zna się na muzyce. Miał dwie córki, siedem i pół roku i osiem i pół. Postawił warunek: ma się nimi opiekować i być dla nich serdeczna także po lekcjach. Płacił 400 marek. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_257_246014)
+
+Kupujący się znaleźli. W 1895 roku na tym terenie mieszkało 478 osób, dziesięć lat później już 757. Dwór stał się zwykłą gminą. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Że to skutek sprzedaży działek, wnioskujemy sami.
+
+### Jezioro za sześć tysięcy
+
+W 1892 roku hrabia zur Lippe z Pietrzykówka chciał sprzedać swoją część Jeziora Głębokiego. Było to prawie 71 hektarów z wyspą, na której rósł młody las. Dzierżawca płacił za wodę 300 marek rocznie. Do tego dawał cztery funty ryb co miesiąc i kopę trzciny co rok. Całość miała kosztować 6000 marek. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B4_400.101264874/page/n51) To pewnie ta sama wyspa, na której cztery lata później muzeum badało gród. [6](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323)
+
+### Pięć minut za wcześnie
+
+Do naczelnika dworu w Pietrzykowie przyszedł notariusz z wekslem, czyli pisemną obietnicą zapłaty. Szukał hrabiego Clausa zu Egloffstein. Naczelnik odpowiedział, że hrabia nie ma tu mieszkania i że teraz też go tu nie ma. Notariusz zapisał odpowiedź. Zapisał też godzinę: 8.55. [72](https://archive.org/details/juristische-wochenschrift-29.1900/page/n871)
+
+Ta godzina zdecydowała o wszystkim. Takie dokumenty wolno było spisywać dopiero od dziewiątej. Sprawa doszła do najwyższego sądu Rzeszy. 20 października 1900 roku sędziowie orzekli, że notariusz zaczął za wcześnie. [72](https://archive.org/details/juristische-wochenschrift-29.1900/page/n871)
 
 ## 1918–1945 · Pięć kroków od granicy
 
-Po pierwszej wojnie światowej wyznaczono nową granicę. Pietrzykowo zostało w Niemczech, a sąsiednie [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/) było w Polsce. [39](https://polona.pl/preview/2b7a320b-4c93-46f8-9360-704eeef296f0) [41](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d)
+Po pierwszej wojnie światowej wyznaczono nową granicę. Pietrzykowo zostało w Niemczech, a sąsiednie [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/) było w Polsce. [41](https://polona.pl/preview/2b7a320b-4c93-46f8-9360-704eeef296f0) [43](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d)
+
+### Ogień z kuźni
+
+We wtorek 3 maja 1927 roku, około jedenastej, zapaliła się kuźnia mistrza Fritzscha w Pietrzykówku. Wiał silny wiatr i niósł ogień dalej. Spłonęły cztery gospodarstwa razem z budynkami gospodarczymi. Większość zwierząt udało się uratować. Zginęło sześć świń. [76](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74339302/page/n2)
+
+![Ogień z kuźni](assets/pozar-1927.webp)
+
+Wiadomość o pożarze w Pietrzykówku, po niemiecku Klein Peterkau. Gazeta z Bydgoszczy, 7 maja 1927 roku. [76](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74339302/page/n2)
 
 ### Nowy sąd
 
-Od 1 lipca 1927 roku wieś miała sąd w Miastku, a nie w dalekim Człuchowie. Potrzebna była do tego osobna ustawa. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196)
+Od 1 lipca 1927 roku wieś miała sąd w Miastku, a nie w dalekim Człuchowie. Potrzebna była do tego osobna ustawa. [42](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196)
+
+Bliżej do Miastka chciano już pół wieku wcześniej. W lutym 1876 roku mieszkańcy [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/) napisali do pruskiego sejmu. Prosili, żeby Pietrzykowo, Brzeźno i [Łąkie](https://adamzorib.github.io/lakie/) przenieść do powiatu miasteckiego albo bytowskiego. Komisja zaproponowała, żeby przekazać prośbę rządowi do wiadomości. [73](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=13) Granic wtedy nie zmieniono.
 
 ### Pięć kroków
 
-19 czerwca 1932 roku od strony Pietrzykowa przyszło do kamienia granicznego dwudziestu czterech umundurowanych ludzi z orkiestrą. [41](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d) Druga gazeta dodaje, że szło z nimi jeszcze dwudziestu bez mundurów. Wcześniej ćwiczyli we wsi strzelanie. [42](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7) Byli z Jungstahlhelmu, młodzieżówki związku niemieckich weteranów. Stanęli pięć kroków od granicy, twarzą do Polski. Zaśpiewali z orkiestrą trzy zwrotki pieśni „Jestem Prusakiem, czy znasz moje barwy?”. [41](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d)
+19 czerwca 1932 roku od strony Pietrzykowa przyszło do kamienia granicznego dwudziestu czterech umundurowanych ludzi z orkiestrą. [43](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d) Druga gazeta dodaje, że szło z nimi jeszcze dwudziestu bez mundurów. Wcześniej ćwiczyli we wsi strzelanie. [44](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7) Byli z Jungstahlhelmu, młodzieżówki związku niemieckich weteranów. Stanęli pięć kroków od granicy, twarzą do Polski. Zaśpiewali z orkiestrą trzy zwrotki pieśni „Jestem Prusakiem, czy znasz moje barwy?”. [43](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d)
 
-Potem przemówił cywil. „Ziemia, na której stoimy, jest nasza, a tam jest także nasza, tak daleko, jak daleko sięga nasze oko”. Pokazał ręką na polskiego strażnika. „Otóż tu macie go”. Jeden z umundurowanych chciał przejść granicę. Strażnik kazał mu się cofnąć. [41](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d) Druga gazeta pisze, że podszedł o trzy kroki bliżej i z karabinem w ręku czekał, co Niemcy zrobią dalej. [42](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7)
+Potem przemówił cywil. „Ziemia, na której stoimy, jest nasza, a tam jest także nasza, tak daleko, jak daleko sięga nasze oko”. Pokazał ręką na polskiego strażnika. „Otóż tu macie go”. Jeden z umundurowanych chciał przejść granicę. Strażnik kazał mu się cofnąć. [43](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d) Druga gazeta pisze, że podszedł o trzy kroki bliżej i z karabinem w ręku czekał, co Niemcy zrobią dalej. [44](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7)
 
 ![Zajście na granicy](assets/stahlhelm1932.webp)
 
-„Obrona Ludu” z 2 lipca 1932 roku. Tytuł i ton są gazety. [41](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d)
+„Obrona Ludu” z 2 lipca 1932 roku. Tytuł i ton są gazety. [43](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d)
 
-Zaśpiewali jeszcze hymn i odeszli do Pietrzykowa. Po polskiej stronie widzów było dwóch: strażnik Franciszek Sawicki i rolnik Antoni Melcher z Brzeźna Szlacheckiego. Przyjechała polska komisja i niemieccy żandarmi. Niemcy obiecali ukarać winnych. [41](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d) Wszystko to wiemy tylko z polskich gazet. Niemieckiej relacji nie znaleźliśmy.
+Zaśpiewali jeszcze hymn i odeszli do Pietrzykowa. Po polskiej stronie widzów było dwóch: strażnik Franciszek Sawicki i rolnik Antoni Melcher z Brzeźna Szlacheckiego. Przyjechała polska komisja i niemieccy żandarmi. Niemcy obiecali ukarać winnych. [43](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d) Wszystko to wiemy tylko z polskich gazet. Niemieckiej relacji nie znaleźliśmy.
 
 ### Kamienie z numerami
 
-Na mapie z 1939 roku kamienie graniczne mają numery: C 199, C 203, C 207. Granica nie biegła prosto. Skręcała raz w jedną, raz w drugą stronę wokół dużego mokradła. Najbliższy dom podpisany jako Groß Peterkau stoi niecałe dwieście metrów od niej. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/1969_Kremerbruch_3-farb._1939_uniberk_C057606706.jpg) Przy którym kamieniu grała orkiestra, nie wiemy. W 2006 roku stare kamienie graniczne leżały jeszcze w okolicy. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81643)
+Na mapie z 1939 roku kamienie graniczne mają numery: C 199, C 203, C 207. Granica nie biegła prosto. Skręcała raz w jedną, raz w drugą stronę wokół dużego mokradła. Najbliższy dom podpisany jako Groß Peterkau stoi niecałe dwieście metrów od niej. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/1969_Kremerbruch_3-farb._1939_uniberk_C057606706.jpg) Przy którym kamieniu grała orkiestra, nie wiemy. W 2006 roku stare kamienie graniczne leżały jeszcze w okolicy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81643)
 
 ![Granica z numerami](assets/kamienie1939.webp)
 
-Kółka na granicy to kamienie. Polska była z prawej strony, razem z mokradłem. Z lewej i u góry były Niemcy. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/1969_Kremerbruch_3-farb._1939_uniberk_C057606706.jpg)
+Kółka na granicy to kamienie. Polska była z prawej strony, razem z mokradłem. Z lewej i u góry były Niemcy. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/1969_Kremerbruch_3-farb._1939_uniberk_C057606706.jpg)
+
+### Jak w pietrzykowskim pałacu
+
+Gdy gdzieś w powiecie człuchowskim było głośno od śpiewu i muzyki, mówiono: „To brzmi jak w pietrzykowskim pałacu”. Powiedzenie zapisał w 1934 roku berliński tygodnik „Ostland”. Wyjaśnił też, skąd się wzięło. W starym dworze w Pietrzykowie urządzano huczne zabawy. Według podania maczał w nich palce sam diabeł. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.08.5021895/page/n9)
+
+![„Peterkauer Palais”](assets/palais1934.webp)
+
+Powiedzenie o hałasie jak w pietrzykowskim pałacu, luty 1934 roku. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.08.5021895/page/n9)
+
+Kto się tam bawił i kiedy, tygodnik nie napisał.
 
 ### Marzec 1945
 
-Na początku marca 1945 roku wieś zajęła radziecka 19. armia, najpewniej 3 marca, razem z Miastkiem. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Następnego dnia wymieniła ją depesza z Londynu, wydrukowana aż w Buenos Aires. Nazwała „Gross Peterkau” i „Starsen”, czyli [Starzno](https://adamzorib.github.io/starzno/), miastami. [43](https://archive.org/details/BNA_S001181802_19450304N11129) Co przeżyli wtedy mieszkańcy, nie wiemy.
+Na początku marca 1945 roku wieś zajęła radziecka 19. armia, najpewniej 3 marca, razem z Miastkiem. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Następnego dnia wymieniła ją depesza z Londynu, wydrukowana aż w Buenos Aires. Nazwała „Gross Peterkau” i „Starsen”, czyli [Starzno](https://adamzorib.github.io/starzno/), miastami. [45](https://archive.org/details/BNA_S001181802_19450304N11129) Co przeżyli wtedy mieszkańcy, nie wiemy.
 
 ## Od 1945 · Sosny i strażaczki
 
 ### Nowi mieszkańcy
 
-Jesienią 1945 roku starosta zapisał kościół z trzema dzwonami jako opuszczony. Poświęcono go na nowo w drugi dzień świąt, 26 grudnia 1946 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) We wrześniu 1947 roku mieszkały tu 52 rodziny polskie i 28 ukraińskich, przesiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [59](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Skąd przyjechały polskie rodziny, nie wiemy.
+Jesienią 1945 roku starosta zapisał kościół z trzema dzwonami jako opuszczony. Poświęcono go na nowo w drugi dzień świąt, 26 grudnia 1946 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) We wrześniu 1947 roku mieszkały tu 52 rodziny polskie i 28 ukraińskich, przesiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [61](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Skąd przyjechały polskie rodziny, nie wiemy.
 
-Zwykłe życie znamy z krótkich notatek w gazecie. W 1965 roku ktoś poskarżył się na zły sklep. Odpowiedział związek spółdzielni z Miastka: sklep ma być lepiej zaopatrzony, a klienci lepiej obsłużeni. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66029) Drużyna Tęcza Pietrzykowo w 1969 roku była przedostatnia w tabeli. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70020) Dwa lata później prowadziła w swojej grupie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71054) W tym samym 1971 roku rolnicy wciąż nie wiedzieli, co hodować, bo nie uregulowano, czyja jest ziemia. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
+Zwykłe życie znamy z krótkich notatek w gazecie. W 1965 roku ktoś poskarżył się na zły sklep. Odpowiedział związek spółdzielni z Miastka: sklep ma być lepiej zaopatrzony, a klienci lepiej obsłużeni. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66029) Drużyna Tęcza Pietrzykowo w 1969 roku była przedostatnia w tabeli. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70020) Dwa lata później prowadziła w swojej grupie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71054) W tym samym 1971 roku rolnicy wciąż nie wiedzieli, co hodować, bo nie uregulowano, czyja jest ziemia. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
 
 ### Szósta czterdzieści
 
-Około 1998 roku zamknięto szkołę. Dzieci wstawały odtąd na autobus o 6.40 i jechały do Koczały, dwanaście kilometrów. „Dopóki była tutaj szkoła, działo się znacznie więcej”, mówiła w grudniu 2000 roku mieszkanka wsi. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Dorośli mieli gorzej, bo autobusu dla nich nie było. Jeden z sąsiadów jeździł do pracy rowerem i wyruszał o szóstej rano. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
+Około 1998 roku zamknięto szkołę. Dzieci wstawały odtąd na autobus o 6.40 i jechały do Koczały, dwanaście kilometrów. „Dopóki była tutaj szkoła, działo się znacznie więcej”, mówiła w grudniu 2000 roku mieszkanka wsi. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Dorośli mieli gorzej, bo autobusu dla nich nie było. Jeden z sąsiadów jeździł do pracy rowerem i wyruszał o szóstej rano. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
 
-„Możemy mieć autobus, ale pod warunkiem, że będzie nim jeździło po 10–15 osób”, tłumaczył sołtys Czesław Kowalewski. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
+„Możemy mieć autobus, ale pod warunkiem, że będzie nim jeździło po 10–15 osób”, tłumaczył sołtys Czesław Kowalewski. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
 
 ### Zimą po lodzie
 
-Tydzień później ta sama gazeta pojechała do Pietrzykówka. Była to najmniejsza wieś w powiecie. Mieszkały tu cztery osoby, pięć psów, krowa i koń. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) W 1871 roku ludzi było osiemdziesięciu czterech. [29](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=503)
+Tydzień później ta sama gazeta pojechała do Pietrzykówka. Była to najmniejsza wieś w powiecie. Mieszkały tu cztery osoby, pięć psów, krowa i koń. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) W 1871 roku ludzi było osiemdziesięciu czterech. [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=503)
 
-Z trzech stron jest woda. W grudniu 2000 roku przez błoto przejeżdżał tylko wóz konny. „Zimą, gdy jest mróz, wędrujemy po lodzie”, opowiadała mieszkanka. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+Z trzech stron jest woda. W grudniu 2000 roku przez błoto przejeżdżał tylko wóz konny. „Zimą, gdy jest mróz, wędrujemy po lodzie”, opowiadała mieszkanka. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
 ### Sosny na salę
 
-W 2006 roku dawna ciasna świetlica zmieniała się w salę do zebrań, zabaw i sportu. „Sosny sami wycięliśmy, zawieźliśmy do tartaku, pocięliśmy”, mówił Jan Chmielecki, były radny. Zanim wpuścił dziennikarza, zdjął buty. Podłoga była świeżo polakierowana. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
+W 2006 roku dawna ciasna świetlica zmieniała się w salę do zebrań, zabaw i sportu. „Sosny sami wycięliśmy, zawieźliśmy do tartaku, pocięliśmy”, mówił Jan Chmielecki, były radny. Zanim wpuścił dziennikarza, zdjął buty. Podłoga była świeżo polakierowana. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
 
 ### Strażaczki
 
-W 2000 roku Pietrzykowo miało cztery drużyny strażackie, w tym dziewczęcą. Założono ją na pięćdziesięciolecie straży. Gazeta napisała, że to „prawdopodobnie jedyna” taka drużyna w powiecie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Dwa miesiące wcześniej jako jedyną przedstawiła kobiecą drużynę z sąsiedniego Starzna. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) W 2003 roku strażaczki były najlepsze w gminie, w 2009 drugie w powiecie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458) W 2004 roku wieś wygrała też przeciąganie liny na gminnym turnieju. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
+W 2000 roku Pietrzykowo miało cztery drużyny strażackie, w tym dziewczęcą. Założono ją na pięćdziesięciolecie straży. Gazeta napisała, że to „prawdopodobnie jedyna” taka drużyna w powiecie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Dwa miesiące wcześniej jako jedyną przedstawiła kobiecą drużynę z sąsiedniego Starzna. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) W 2003 roku strażaczki były najlepsze w gminie, w 2009 drugie w powiecie. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458) W 2004 roku wieś wygrała też przeciąganie liny na gminnym turnieju. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
 
 ### Dwa cmentarze
 
-Przy kościele jest cmentarz z XVIII wieku. Założyli go ewangelicy, dziś jest katolicki. Stoi na nim stara dzwonnica. W 2002 roku wyremontowali ją razem mieszkańcy Pietrzykowa i Trzyńca. Został też cokół pomnika poległych z lat 1914–1918. Dziś stoi na nim współczesna figura. [65](https://koczala-bip2.alfatv.pl/pobierz/785)
+Przy kościele jest cmentarz z XVIII wieku. Założyli go ewangelicy, dziś jest katolicki. Stoi na nim stara dzwonnica. W 2002 roku wyremontowali ją razem mieszkańcy Pietrzykowa i Trzyńca. Został też cokół pomnika poległych z lat 1914–1918. Dziś stoi na nim współczesna figura. [67](https://koczala-bip2.alfatv.pl/pobierz/785)
 
-Drugi cmentarz leży za południowym końcem wsi. Założono go w połowie XIX wieku. W 2010 roku były tam jeszcze nagrobki z lat 1891–1931. [65](https://koczala-bip2.alfatv.pl/pobierz/785)
+Pod koniec lat osiemdziesiątych cały pomnik jeszcze stał, po prawej stronie dojścia do kościoła, przed drewnianą dzwonnicą. Był dobrze zachowany, a napis dało się przeczytać. Opisał go J. A. von Gostomski w niemieckim piśmie dla badaczy rodzin. Przy Pietrzykowie podał dwadzieścia sześć nazwisk. Katolicki proboszcz sądził, że pomnik ocalał pewnie dzięki temu, jak przed 1945 rokiem żyły tu obok siebie różne grupy ludzi. [70](https://archive.org/details/ostdeutsche-familienkunde-band-xii-37.-jahrgang-januar-marz-1989/page/n23) Kiedy został z niego sam cokół, nie wiemy.
 
-Do sołectwa należą też małe osady. Pod koniec 2009 roku w Cieminie mieszkało dwadzieścia osób, a w Adamkach dziesięć. W Adamkach został jeden dom. W samym Pietrzykowie działał zakład, który robił drewniane zabawki. [65](https://koczala-bip2.alfatv.pl/pobierz/785)
+Drugi cmentarz leży za południowym końcem wsi. Założono go w połowie XIX wieku. W 2010 roku były tam jeszcze nagrobki z lat 1891–1931. [67](https://koczala-bip2.alfatv.pl/pobierz/785)
+
+Do sołectwa należą też małe osady. Pod koniec 2009 roku w Cieminie mieszkało dwadzieścia osób, a w Adamkach dziesięć. W Adamkach został jeden dom. W samym Pietrzykowie działał zakład, który robił drewniane zabawki. [67](https://koczala-bip2.alfatv.pl/pobierz/785)
 
 ### Nowy dach
 
-W 2009 roku na remont kościoła przeznaczono 301 tysięcy złotych. Miał dostać nowy dach. W planie były też ambona, chrzcielnica i dzwonnica. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) Prace trwały do 2012 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) Patronem jest dziś święty Andrzej Bobola. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82254)
+W 2009 roku na remont kościoła przeznaczono 301 tysięcy złotych. Miał dostać nowy dach. W planie były też ambona, chrzcielnica i dzwonnica. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) Prace trwały do 2012 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) Patronem jest dziś święty Andrzej Bobola. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82254)
 
 W 2025 roku Pietrzykowo miało 109 mieszkańców. [2](https://pl.wikipedia.org/wiki/Pietrzykowo_(województwo_pomorskie))
 
@@ -224,41 +280,51 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1828** — Wiadomość nauczyciela Beerwalda o kamiennych grobach. [5](https://www.digitale-sammlungen.de/de/view/bsb10013297?page=84)
 
+**około 1834** — Wiadomość o starej misie do chrztu. [71](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
+
 **21 III 1840** — Termin przymusowej sprzedaży dóbr. [21](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=715)
 
 **6 VII 1849** — Von Massow sam wystawia dobra na sprzedaż. [22](https://www.digitale-sammlungen.de/de/view/bsb10487273?page=46)
 
-**1885** — Własna parafia ewangelicka, wspólna z Borowym Młynem. [33](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242)
+**8 IV 1851** — Umiera trzynastomiesięczny Max von Massow. [68](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=244)
 
-**około 1887** — Jeden nauczyciel i 115 uczniów. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
+**20 II 1876** — Prośba o przeniesienie Pietrzykowa do innego powiatu. [73](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=13)
 
-**VIII 1891** — Gotowa plebania z krzyżem na szczycie. [34](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
+**1885** — Własna parafia ewangelicka, wspólna z Borowym Młynem. [34](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242)
 
-**16 III 1892** — Knack ogłasza sprzedaż 5500 mórg. [37](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
+**około 1887** — Jeden nauczyciel i 115 uczniów. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
+
+**VIII 1891** — Gotowa plebania z krzyżem na szczycie. [35](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
+
+**16 III 1892** — Knack ogłasza sprzedaż 5500 mórg. [38](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
 
 **1896** — Muzeum z Gdańska bada gród na wyspie. [6](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323)
 
-**1 XII 1910** — Spis: 774 mieszkańców. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+**20 X 1900** — Sąd Rzeszy rozstrzyga o wizycie notariusza. [72](https://archive.org/details/juristische-wochenschrift-29.1900/page/n871)
 
-**1 VII 1927** — Wieś dostaje sąd w Miastku. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196)
+**1 XII 1910** — Spis: 774 mieszkańców. [29](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
-**19 VI 1932** — Orkiestra Jungstahlhelmu na granicy. [42](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7)
+**3 V 1927** — Pożar w Pietrzykówku niszczy cztery gospodarstwa. [76](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74339302/page/n2)
 
-**III 1945** — Wieś zajmuje 19. armia, najpewniej 3 marca. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**1 VII 1927** — Wieś dostaje sąd w Miastku. [42](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196)
+
+**19 VI 1932** — Orkiestra Jungstahlhelmu na granicy. [44](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7)
+
+**III 1945** — Wieś zajmuje 19. armia, najpewniej 3 marca. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **26 XII 1946** — Poświęcenie kościoła. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html)
 
-**14 IX 1947** — 52 rodziny polskie i 28 ukraińskich. [59](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**14 IX 1947** — 52 rodziny polskie i 28 ukraińskich. [61](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**1954** — Pietrzykowo zostaje siedzibą gromady. [44](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
+**1954** — Pietrzykowo zostaje siedzibą gromady. [46](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
 
-**około 1998** — Zamknięcie szkoły. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
+**około 1998** — Zamknięcie szkoły. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
 
-**29 XII 2000** — Gazeta pisze o najmniejszej wsi w powiecie. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+**29 XII 2000** — Gazeta pisze o najmniejszej wsi w powiecie. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
-**2006** — Nowa sala wiejska. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
+**2006** — Nowa sala wiejska. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
 
-**2009–2012** — Remont kościoła. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html)
+**2009–2012** — Remont kościoła. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html)
 
 ## Liczby, nazwy, osoby
 
@@ -268,18 +334,18 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1867 | 679 | Podano przy spisie z 1871 roku. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
-| 1871 | 607 | 594 ewangelików, 5 katolików, 8 Żydów. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
-| 1885 | 548 | 531 ewangelików, 17 katolików. [25](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
-| 1895 | 478 | 466 ewangelików, 12 katolików. [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) |
-| 1905 | 757 | 649 ewangelików, 108 katolików. Już po sprzedaży działek. [27](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
-| 1910 | 774 | 607 osób mówiło po niemiecku, 167 po polsku. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
+| 1867 | 679 | Podano przy spisie z 1871 roku. [25](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
+| 1871 | 607 | 594 ewangelików, 5 katolików, 8 Żydów. [25](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
+| 1885 | 548 | 531 ewangelików, 17 katolików. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
+| 1895 | 478 | 466 ewangelików, 12 katolików. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) |
+| 1905 | 757 | 649 ewangelików, 108 katolików. Już po sprzedaży działek. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
+| 1910 | 774 | 607 osób mówiło po niemiecku, 167 po polsku. [29](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
 | 1925 | 669 | Dane gminy. [4](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1933 | 612 | Dane gminy. [4](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 653 | Dane gminy. [4](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 2002 | 193 | Sama wieś, spis. [61](https://www.polskawliczbach.pl/wies_Pietrzykowo) |
-| 2009 | 148 | Sama wieś, koniec roku. [65](https://koczala-bip2.alfatv.pl/pobierz/785) |
-| 2021 | 158 | Sama wieś, spis. [61](https://www.polskawliczbach.pl/wies_Pietrzykowo) |
+| 2002 | 193 | Sama wieś, spis. [63](https://www.polskawliczbach.pl/wies_Pietrzykowo) |
+| 2009 | 148 | Sama wieś, koniec roku. [67](https://koczala-bip2.alfatv.pl/pobierz/785) |
+| 2021 | 158 | Sama wieś, spis. [63](https://www.polskawliczbach.pl/wies_Pietrzykowo) |
 | 2025 | 109 | Sama wieś. Liczba nie pochodzi ze spisu, więc trudno ją porównać z poprzednimi. [2](https://pl.wikipedia.org/wiki/Pietrzykowo_(województwo_pomorskie)) |
 
 ### Imiona i nazwiska
@@ -306,6 +372,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Carl i Ludwig von Massow** — bracia, których szukał sąd
 
+**Friedrich von Massow** — major, właściciel dworu, 1788–1850
+
 **Ottomar Guth** — nauczyciel, około 1887 roku
 
 **Gerner** — pastor, pokazał muzeum grodzisko
@@ -324,9 +392,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 Szukaj zestawu *Groß Peterkau, Kreis Schlochau*, często w skrócie *Gr. Peterkau*. Pietrzykówko to *Klein Peterkau*. Samo *Peterkau* bywa inną wsią, w powiecie Rosenberg koło Susza. W kronikach tak nazywano też Piotrków.
 
-Urząd stanu cywilnego był w Starznie, po niemiecku Starsen. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Ewangelicy należeli do Świeszyna (*Schwessin*), a od 1885 roku do własnej parafii Heidemühl–Groß Peterkau. [33](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Katolicy mieli parafię w Borzyszkowach, w 1905 i 1910 roku w Brzeźnie Szlacheckim (*Adlig Briesen*), a w 1925 roku w Koczale (*Flötenstein*). [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) Sprawy sądowe prowadzono w Człuchowie, od lipca 1927 roku w Miastku (*Rummelsburg*). [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196)
+Urząd stanu cywilnego był w Starznie, po niemiecku Starsen. [29](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Ewangelicy należeli do Świeszyna (*Schwessin*), a od 1885 roku do własnej parafii Heidemühl–Groß Peterkau. [34](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Katolicy mieli parafię w Borzyszkowach, w 1905 i 1910 roku w Brzeźnie Szlacheckim (*Adlig Briesen*), a w 1925 roku w Koczale (*Flötenstein*). [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [29](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) Sprawy sądowe prowadzono w Człuchowie, od lipca 1927 roku w Miastku (*Rummelsburg*). [42](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [66](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -338,11 +406,11 @@ Dotknij punktu na mapie, aby poznać jego związek z Pietrzykowem. Możesz prze
 
 ### Pietrzykowo (Gr. Peterkau)
 
-W 1910 roku 774 mieszkańców razem z okolicznymi osadami. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+W 1910 roku 774 mieszkańców razem z okolicznymi osadami. [29](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
 ### Pietrzykówko (Kl. Peterkau)
 
-W 1789 roku dwór z młynem i sześć dymów. W 2000 roku cztery osoby. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=314) [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+W 1789 roku dwór z młynem i sześć dymów. W 2000 roku cztery osoby. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=314) [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
 ### Grodzisko (Burgwall)
 
@@ -350,7 +418,7 @@ Wyspa z dawnym grodem. Do brzegu prowadził kiedyś zapewne drewniany most. [6]
 
 ### Trzyniec (Steinforth)
 
-Od 1 lipca 1927 roku miał ten sam sąd w Miastku co Pietrzykowo. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196)
+Od 1 lipca 1927 roku miał ten sam sąd w Miastku co Pietrzykowo. [42](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196)
 
 ### Ostrówek (Engsee)
 
@@ -358,15 +426,15 @@ Dwór po drugiej stronie wielkiego jeziora. [3](http://maps.mapywig.org/m/German
 
 ### Starzno (Starsen)
 
-Tu był urząd stanu cywilnego dla Pietrzykowa. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+Tu był urząd stanu cywilnego dla Pietrzykowa. [29](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
 ### Świeszyno (Schwessin)
 
-Stąd przyjeżdżał pastor, zanim w 1887 roku wieś dostała własnego. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) Tutaj zmarł podpułkownik von der Goltz. [33](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) [12](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=266)
+Stąd przyjeżdżał pastor, zanim w 1887 roku wieś dostała własnego. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) Tutaj zmarł podpułkownik von der Goltz. [34](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) [12](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=266)
 
 ### Karolinenthal (Karolinenthal)
 
-Osada w dobrach Peterkau, w 1895 roku osiem domów i 44 osoby. [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [3](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+Osada w dobrach Peterkau, w 1895 roku osiem domów i 44 osoby. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [3](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
 
 **Kroniki okolicy** [Starzno](https://adamzorib.github.io/starzno/) · [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/) · [Łąkie](https://adamzorib.github.io/lakie/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Rudniki](https://adamzorib.github.io/rudniki/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -380,7 +448,7 @@ Nazwa znaczy „jeziorna łąka”. Całą pocięto rowami. [3](http://maps.mapy
 
 ### Dwór i staw (Gut)
 
-Podwórze z długimi budynkami, obok okrągły staw i park. W marcu 1892 roku zapraszano tu do podpisywania umów na działki. [3](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [37](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
+Podwórze z długimi budynkami, obok okrągły staw i park. W marcu 1892 roku zapraszano tu do podpisywania umów na działki. [3](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [38](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
 
 ### Kościół (Kirche)
 
@@ -396,17 +464,17 @@ Jezioro z półwyspem. Mapa pokazuje na nim wzgórze i mokradła. [3](http://m
 
 ### Pietrzykówko (Kl. Peterkau)
 
-Dawny folwark i młyn. W grudniu 2000 roku dojeżdżał tu tylko wóz konny. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=314) [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+Dawny folwark i młyn. W grudniu 2000 roku dojeżdżał tu tylko wóz konny. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=314) [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
 ## Groß Peterkau im Kreis Schlochau
 
 Pietrzykowo, bis 1945 Groß Peterkau, wird am 9. Oktober 1313 zum ersten Mal genannt. Markgraf Waldemar von Brandenburg beschrieb die Grenze zu dem an den Deutschen Orden verkauften Land bis zur „area ville Peterscow, que nostra est“. [7](https://www.digitale-sammlungen.de/de/view/bsb11480692?page=657) 1570 lagen 70 von 80 Hufen wüst. [10](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf) 1608 kaufte der Oberst Peter Gottberg das Gut. [11](https://www.digitale-sammlungen.de/de/view/bsb11485200?page=53) Am 10. Februar 1791 ertränkte Joseph Prondzinsky seine Frau im zugefrorenen See. Das Gutachten des Berliner Kammergerichts erschien 1792 im Druck. [15](https://www.digitale-sammlungen.de/de/view/bsb10551730?page=69) [16](https://www.digitale-sammlungen.de/de/view/bsb10551730?page=79)
 
-1892 bot der Gutsbesitzer Knack 5500 Morgen in Parzellen zum Verkauf an. [37](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32) Von 1885 an war Groß Peterkau mit Heidemühl eine eigene evangelische Pfarrei. [33](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Seit dem 1. Juli 1927 gehörte das Dorf zum Amtsgericht Rummelsburg. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196)
+1892 bot der Gutsbesitzer Knack 5500 Morgen in Parzellen zum Verkauf an. [38](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32) Von 1885 an war Groß Peterkau mit Heidemühl eine eigene evangelische Pfarrei. [34](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Seit dem 1. Juli 1927 gehörte das Dorf zum Amtsgericht Rummelsburg. [42](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196)
 
-Einwohner mit den Nebenorten: 607 im Jahr 1871, 478 im Jahr 1895, 774 im Jahr 1910, 653 im Jahr 1939. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [4](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+Einwohner mit den Nebenorten: 607 im Jahr 1871, 478 im Jahr 1895, 774 im Jahr 1910, 653 im Jahr 1939. [25](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [29](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [4](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
-Zur Familienforschung: Standesamt Starsen. Evangelische Kirche Schwessin, ab 1885 Groß Peterkau. Katholische Pfarrei Borzyszkowy, 1905 und 1910 Adlig Briesen. [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [27](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [33](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Über das Kriegsende wissen wir sehr wenig. Berichte sind willkommen.
+Zur Familienforschung: Standesamt Starsen. Evangelische Kirche Schwessin, ab 1885 Groß Peterkau. Katholische Pfarrei Borzyszkowy, 1905 und 1910 Adlig Briesen. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [29](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [34](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Über das Kriegsende wissen wir sehr wenig. Berichte sind willkommen.
 
 ## Źródła i opracowania
 
@@ -478,134 +546,167 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 22. [Neue Preußische Zeitung, dodatek, 6 VII 1849](https://www.digitale-sammlungen.de/de/view/bsb10487273?page=46) · DE  
    S. 1248: v. Massow chce sprzedać dobra Gr. i Kl. Peterkau, taksa 62 000 talarów. — Odczyt ze skanu · XII 2026
 
-23. [Aktenstücke des Evangelischen Oberkirchenrats, 1867/1871](https://www.digitale-sammlungen.de/de/view/bsb10543659?page=287) · DE  
+23. [Jahrbuch des deutschen Adels, 1899](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=243) · DE  
+   Friedrich August Georg Heinrich v. Massow, major, 1788–1850. — Odczyt ze skanu · XII 2026
+
+24. [Aktenstücke des Evangelischen Oberkirchenrats, 1867/1871](https://www.digitale-sammlungen.de/de/view/bsb10543659?page=287) · DE  
    Parafia Gr. Peterkau: konfirmanci chodzili na naukę 3–4 mile. — Odczyt ze skanu · XII 2026
 
-24. [Die Gemeinden und Gutsbezirke des Preussischen Staates, Provinz Preussen, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) · DE  
+25. [Die Gemeinden und Gutsbezirke des Preussischen Staates, Provinz Preussen, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) · DE  
    S. 488–489, nr 155: 607 mieszkańców 1 XII 1871, 679 w 1867. — Odczyt ze skanu · XII 2026
 
-25. [Gemeindelexikon für das Königreich Preußen, Westpreußen, Berlin 1887](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) · DE  
+26. [Gemeindelexikon für das Königreich Preußen, Westpreußen, Berlin 1887](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) · DE  
    S. 162–163, nr 105: Gutsbezirk Groß Peterkau, 548 mieszkańców. — Odczyt ze skanu · XII 2026
 
-26. [Gemeindelexikon für das Königreich Preußen, Westpreußen, Berlin 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) · DE  
+27. [Gemeindelexikon für das Königreich Preußen, Westpreußen, Berlin 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) · DE  
    S. 160–161, nr 105: 478 mieszkańców, nazwy dwunastu osad z liczbą domów i ludzi. — Odczyt ze skanu · XII 2026
 
-27. [Gemeindelexikon für das Königreich Preußen, Westpreußen, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
+28. [Gemeindelexikon für das Königreich Preußen, Westpreußen, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
    S. 112–113, nr 35: 757 mieszkańców, 113 domów, 10 miejsc zamieszkania; 649 ewangelików, 108 katolików (101 mówi po polsku). — Odczyt ze skanu · XII 2026
 
-28. [Gemeindelexikon der Regierungsbezirke Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) · DE  
+29. [Gemeindelexikon der Regierungsbezirke Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) · DE  
    S. 52–53, nr 35: 774 mieszkańców; język niemiecki 607, polski 167. — Odczyt ze skanu · XII 2026
 
-29. [Die Gemeinden und Gutsbezirke des Preussischen Staates, Provinz Preussen, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=503) · DE  
+30. [Die Gemeinden und Gutsbezirke des Preussischen Staates, Provinz Preussen, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=503) · DE  
    S. 489, przypis do nr 155: domy i mieszkańcy jedenastu osad; suma zgadza się z tabelą (59 domów, 607 osób). — Odczyt ze skanu · XII 2026
 
-30. [Wykaz szkół ludowych prowincji Prusy Zachodnie, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) · DE  
+31. [Wykaz szkół ludowych prowincji Prusy Zachodnie, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) · DE  
    S. 118, nr 25: szkoła jednoklasowa, 115 uczniów, nauczyciel Ottomar Guth, patron „Gutsbesitzer Leunert”. — Odczyt ze skanu · XII 2026
 
-31. [Wykaz szkół ludowych w Prusach, rejencja pilska, stan z 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up) · DE  
+32. [Wykaz szkół ludowych w Prusach, rejencja pilska, stan z 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up) · DE  
    S. 72, nr 136: Gr.-Peterkau, szkoła ewangelicka, trzy klasy, dwóch nauczycieli, 105 dzieci. — Odczyt ze skanu · XII 2026
 
-32. [Verhandlungen der Provinzial-Synode, 1885](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185) · DE  
+33. [Verhandlungen der Provinzial-Synode, 1885](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185) · DE  
    S. 169–170, pismo konsystorza w Królewcu do synodu, 7 X 1884: „die allertraurigsten kirchlichen Verhältnisse”, ponad 3 mile do pastora. — Odczyt ze skanu · XII 2026
 
-33. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1885, nr 9](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) · DE  
+34. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1885, nr 9](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) · DE  
    S. 52–53: utworzenie parafii Heidemühl połączonej z Gr. Peterkau, dekret z 16 XII 1884 i 27 II 1885. — Odczyt ze skanu · XII 2026
 
-34. [Chronik der Christlichen Welt, 1892, sprawozdanie o związku Gustava Adolfa](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148) · DE  
+35. [Chronik der Christlichen Welt, 1892, sprawozdanie o związku Gustava Adolfa](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148) · DE  
    Szp. 295: plebania w Gr. Peterkau gotowa w sierpniu 1891, krzyż na szczycie, dług 2250 marek; ponad 15 000 marek na kościół w Heidemühl. — Odczyt ze skanu · XII 2026
 
-35. [A. Treichel, przyczynek w: Verhandlungen der Berliner anthropologischen Gesellschaft, posiedzenie z 16 XII 1893](https://www.digitale-sammlungen.de/de/view/bsb11903561?page=4) · DE  
+36. [A. Treichel, przyczynek w: Verhandlungen der Berliner anthropologischen Gesellschaft, posiedzenie z 16 XII 1893](https://www.digitale-sammlungen.de/de/view/bsb11903561?page=4) · DE  
    S. (570): w kościele pod starymi gratami pastor Gerner znalazł dębową skrzynkę okutą żelazem, z otworem na monety i starymi kwitami. — Odczyt ze skanu · XII 2026
 
-36. [K. Kaerger, Die Sachsengängerei, Berlin 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=276) · DE  
+37. [K. Kaerger, Die Sachsengängerei, Berlin 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=276) · DE  
    Z obwodu Peterkau wyjechały na saksy 23 osoby z 548. — Tekst rozpoznany maszynowo · XII 2026
 
-37. [Stettiner Zeitung, 16 III 1892, nr 127](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32) · DE  
+38. [Stettiner Zeitung, 16 III 1892, nr 127](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32) · DE  
    S. 4, ogłoszenie „Die Parzellirung von Rentengütern”: 5500 mórg w Groß Peterkau i Birkenstein po 100–160 marek; podpisał Knack, właściciel dóbr. — Odczyt ze skanu · XII 2026
 
-38. [Der Gesellige, 25 II 1891, nr 47](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_047_245460) · DE  
+39. [Der Gesellige, 25 II 1891, nr 47](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_047_245460) · DE  
    Dwór szuka mleczarza do nowej mleczarni na sto krów, murarzy, cieśli, ceglarza i kowala do lokomobili; wydzierżawia gospodarstwo z dużym rybołówstwem. — Tekst rozpoznany maszynowo · XII 2026
 
-39. [Traktat wersalski, 28 VI 1919, opis granicy](https://polona.pl/preview/2b7a320b-4c93-46f8-9360-704eeef296f0) · DE  
+40. [Der Gesellige, 2 XI 1892, nr 257](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_257_246014) · DE  
+   Ogłoszenie właściciela dóbr Knacka z Gr. Peterkau. — Tekst rozpoznany maszynowo · XII 2026
+
+41. [Traktat wersalski, 28 VI 1919, opis granicy](https://polona.pl/preview/2b7a320b-4c93-46f8-9360-704eeef296f0) · DE  
    Po stronie Niemiec zostają Sampohl, Neuguth, Steinfort i Gr.-Peterkau (skan 44). — Odczyt ze skanu · XII 2026
 
-40. [Preußische Gesetzsammlung 1927, nr 9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196) · DE  
+42. [Preußische Gesetzsammlung 1927, nr 9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196) · DE  
    Nr 13210: gminy Groß Peterkau i Steinforth od 1 VII 1927 pod sądem w Rummelsburgu. — Odczyt ze skanu · XII 2026
 
-41. [Obrona Ludu, 2 VII 1932, nr 79](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d) · PL  
+43. [Obrona Ludu, 2 VII 1932, nr 79](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d) · PL  
    S. 5: najpełniejszy opis zajścia ze Stahlhelmem na granicy pod Brzeźnem. — Odczyt ze skanu · XII 2026
 
-42. [Pielgrzym, 30 VI 1932, nr 78](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7) · PL  
+44. [Pielgrzym, 30 VI 1932, nr 78](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7) · PL  
    S. 3: 19 czerwca po południu strzelanie Jung-Stahlhelmu w Gross Peterkau, potem przemarsz nad granicę; ok. 24 umundurowanych i 20 bez mundurów. — Odczyt ze skanu · XII 2026
 
-43. [Crítica (Buenos Aires), 4 III 1945](https://archive.org/details/BNA_S001181802_19450304N11129) · DE  
+45. [Crítica (Buenos Aires), 4 III 1945](https://archive.org/details/BNA_S001181802_19450304N11129) · DE  
    Depesza Reutera: wojska Rokossowskiego zajęły Miastko, Starsen i Gross Peterkau. — Odczyt ze skanu · XII 2026
 
-44. [Szczecińskie Studia Historyczne 2, 1993](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) · PL  
+46. [Szczecińskie Studia Historyczne 2, 1993](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) · PL  
    Pietrzykowo siedzibą gromady od 1954 r. (skany 158, 161). — Tekst rozpoznany maszynowo · XII 2026
 
-45. [Głos Koszaliński, 12 XI 1965, nr 271](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66029) · PL  
+47. [Głos Koszaliński, 12 XI 1965, nr 271](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66029) · PL  
    Skarga czytelnika na zły sklep GS w Pietrzykowie. — Tekst rozpoznany maszynowo · XII 2026
 
-46. [Głos Koszaliński, 2 IX 1969, nr 233](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70020) · PL  
+48. [Głos Koszaliński, 2 IX 1969, nr 233](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70020) · PL  
    Tabela rozgrywek: Tęcza Pietrzykowo, siódme miejsce, 8 punktów, bramki 19:35. — Tekst rozpoznany maszynowo · XII 2026
 
-47. [Głos Koszaliński, 24 II 1970, nr 55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+49. [Głos Koszaliński, 24 II 1970, nr 55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk 1945 r.: w trzecim dniu marcowym Miastko i Pietrzykowo, 19. armia (numery dni zgubione w tekście maszynowym). — Tekst rozpoznany maszynowo · XII 2026
 
-48. [Głos Koszaliński, 13 VII 1971, nr 194](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71054) · PL  
+50. [Głos Koszaliński, 13 VII 1971, nr 194](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71054) · PL  
    LZS Pietrzykowo prowadzi w swojej grupie po pierwszej rundzie. — Tekst rozpoznany maszynowo · XII 2026
 
-49. [Głos Koszaliński, 17 VIII 1971, nr 229](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105) · PL  
+51. [Głos Koszaliński, 17 VIII 1971, nr 229](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105) · PL  
    Zebranie partyjne w Pietrzykowie: hodowla i nieuregulowana własność ziemi. — Tekst rozpoznany maszynowo · XII 2026
 
-50. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 XII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) · PL  
+52. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 XII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) · PL  
    „Nasze sołectwo”: Pietrzykowo u progu XXI wieku, sołtys Czesław Kowalewski, straż, żal po zamkniętej szkole. — Tekst rozpoznany maszynowo · XII 2026
 
-51. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 XII 2000, nr 52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) · PL  
+53. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 XII 2000, nr 52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) · PL  
    „Życie na półwyspie”: Pietrzykówko, najmniejsza wieś w powiecie, cztery osoby, pięć psów, krowa i koń. — Tekst rozpoznany maszynowo · XII 2026
 
-52. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 V 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) · PL  
+54. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 V 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) · PL  
    Najlepsza kobieca drużyna strażacka z Pietrzykowa; sołtysi gminy. — Tekst rozpoznany maszynowo · XII 2026
 
-53. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 VIII 2004, nr 33](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244) · PL  
+55. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 VIII 2004, nr 33](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244) · PL  
    Turniej sołectw: Pietrzykowo drugie, najlepsze w przeciąganiu liny. — Tekst rozpoznany maszynowo · XII 2026
 
-54. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632) · PL  
+56. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632) · PL  
    „Wędrując po powiecie”: świetlica z własnych sosen, agroturystyka, krowy. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 24 XI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81643) · PL  
+57. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 24 XI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81643) · PL  
    Nadleśniczy Ireneusz Jażdżewski: koło Pietrzykowa leżą jeszcze przedwojenne kamienie graniczne. — Tekst rozpoznany maszynowo · XII 2026
 
-56. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82254) · PL  
+58. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82254) · PL  
    Projekt „Dziedzictwo i kultura małych ojczyzn”, dzieje kościoła. — Tekst rozpoznany maszynowo · XII 2026
 
-57. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) · PL  
+59. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) · PL  
    Remont kościoła w Pietrzykowie za 301 tys. zł z pieniędzy unijnych. — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458) · PL  
+60. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458) · PL  
    Kobiety z OSP Pietrzykowo na 2. miejscu w powiecie. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+61. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: „Mietrzykowo”: 52 rodziny polskie i 28 ukraińskich. Chodzi o Pietrzykowo. — Odczyt ze skanu · XII 2026
 
-60. [L. v. Ledebur, Adelslexicon der preussischen Monarchie, t. 2, Berlin](https://www.digitale-sammlungen.de/de/view/bsb10428287?page=93) · DE  
+62. [L. v. Ledebur, Adelslexicon der preussischen Monarchie, t. 2, Berlin](https://www.digitale-sammlungen.de/de/view/bsb10428287?page=93) · DE  
    S. 85, hasło Massow: Peterkau w powiecie człuchowskim, lata 1805 i 1855. — Odczyt ze skanu · XII 2026
 
-61. [Pietrzykowo w liczbach](https://www.polskawliczbach.pl/wies_Pietrzykowo) · PL  
+63. [Pietrzykowo w liczbach](https://www.polskawliczbach.pl/wies_Pietrzykowo) · PL  
    Spisy: 193 mieszkańców w 2002 r., 158 w 2021 r. W 2002 r. z 53 zamieszkanych mieszkań 45 miało wodociąg. — Sprawdzono ze źródłem · XII 2026
 
-62. [Topographische Karte 1:25 000, arkusz 1969 Kremerbruch, Reichsamt für Landesaufnahme, 1939](http://maps.mapywig.org/m/German_maps/series/025K_TK25/1969_Kremerbruch_3-farb._1939_uniberk_C057606706.jpg) · MAPA  
+64. [Topographische Karte 1:25 000, arkusz 1969 Kremerbruch, Reichsamt für Landesaufnahme, 1939](http://maps.mapywig.org/m/German_maps/series/025K_TK25/1969_Kremerbruch_3-farb._1939_uniberk_C057606706.jpg) · MAPA  
    Granica państwowa z numerami kamieni od C 186 do C 207, torfowisko „Die gr. Mösse”, domy podpisane „Gr. Peterkau” po niemieckiej stronie. Odległość zmierzyliśmy na mapie: 130–200 m. — Odczyt ze skanu · XII 2026
 
-63. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) · PL  
+65. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) · PL  
    „Jedyna w powiecie” kobieca drużyna OSP w Starznie, założona 8 III 1994. — Tekst rozpoznany maszynowo · XII 2026
 
-64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+66. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-65. [Plan Odnowy Miejscowości Adamki, Ciemino, Pietrzykowo, Pietrzykówko, Zagaje, załącznik do uchwały Rady Gminy Koczała z 20 X 2010](https://koczala-bip2.alfatv.pl/pobierz/785) · PL  
+67. [Plan Odnowy Miejscowości Adamki, Ciemino, Pietrzykowo, Pietrzykówko, Zagaje, załącznik do uchwały Rady Gminy Koczała z 20 X 2010](https://koczala-bip2.alfatv.pl/pobierz/785) · PL  
    Dwa cmentarze, dzwonnica, cokół pomnika, osady wokół wsi, liczba mieszkańców na koniec 2009 roku. — Sprawdzono ze źródłem · XII 2026
+
+68. [Jahrbuch des deutschen Adels, t. 3, 1899](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=244) · DE  
+   S. 224: dzieci i wnuki majora von Massow, urodzone i zmarłe w Peterkau między 1821 a 1851 rokiem. — Odczyt ze skanu · XII 2026
+
+69. [Ostland. Wochenschrift für den gesamten Osten, 23 II 1934, nr 8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.08.5021895/page/n9) · DE  
+   S. 94, „Grenzmark Posen-Westpreußen im Volksmunde”: powiedzenie „Das klingt als im Peterkauer Palais”. — Odczyt ze skanu · XII 2026
+
+70. [J. A. von Gostomski, Gefallene und Vermißte des I. Weltkrieges aus dem ev. Kirchspiel Groß Peterkau, Ostdeutsche Familienkunde XII, 1989, z. 1](https://archive.org/details/ostdeutsche-familienkunde-band-xii-37.-jahrgang-januar-marz-1989/page/n23) · DE  
+   S. 22–23: pomnik poległych przy kościele, napis czytelny; lista nazwisk. — Odczyt ze skanu · XII 2026
+
+71. [Achter und Neunter Jahresbericht der Gesellschaft für Pommersche Geschichte und Alterthumskunde, 1832–1834, Szczecin 1836](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29) · DE  
+   S. 27–29: misa chrzcielna w kościele w Peterkau, wiadomość od nauczyciela Beerwalda. — Odczyt ze skanu · XII 2026
+
+72. [Juristische Wochenschrift 29, 1900](https://archive.org/details/juristische-wochenschrift-29.1900/page/n871) · DE  
+   S. 803–804: wyrok Reichsgerichtu z 20 X 1900, nr 214/1900 I; notariusz u naczelnika dworu Gr. Peterkau o godzinie 8.55. — Odczyt ze skanu · XII 2026
+
+73. [Haus der Abgeordneten, Aktenstück nr 95, sprawozdanie z 11 III 1876](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=13) · DE  
+   S. 694–695: mieszkańcy Adl. Briesen proszą o przeniesienie Peterkau, Briesen i Lonken do powiatu Rummelsburg albo Bütow. — Odczyt ze skanu · XII 2026
+
+74. [Mittheilungen des Westpreußischen Fischerei-Vereins 5, 1892](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B4_400.101264874/page/n51) · DE  
+   S. 17–18: hrabia zur Lippe z Klein Peterkau sprzedaje część jeziora Doepersee z wyspą. — Odczyt ze skanu · XII 2026
+
+75. [Astronomische Nachrichten, nr 774 (t. 33), 1851](https://www.digitale-sammlungen.de/de/view/bsb10049458?page=60) · DE  
+   Obliczony przebieg zaćmienia Słońca 28 VII 1851; południowa granica „hart an Peterkau vorbei”. — Odczyt ze skanu · XII 2026
+
+76. [Deutsche Rundschau in Polen (Bydgoszcz), 7 V 1927, nr 103, 2. Blatt](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74339302/page/n2) · DE  
+   Pożar w Kl.-Peterkau: ogień z kuźni mistrza Fritzscha, spłonęły cztery gospodarstwa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
