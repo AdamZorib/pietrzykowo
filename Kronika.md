@@ -86,6 +86,12 @@ Prondzinsky zrzucał winę na służącą Catharinę Seyrowską, z którą chci
 
 Czy wyrok wykonano, nie wiemy. Nie wiemy też, na którym jeziorze to się stało. Druk mówi tylko „jezioro”.
 
+### Duże niebieskie oczy
+
+W nocy z 25 na 26 marca 1821 roku z garnizonu w Woldenbergu, dziś Dobiegniewie, uciekli dwaj dragoni, czyli żołnierze na koniach. Jeden z nich, Johann Borchard, był z Pietrzykowa. Miał dwadzieścia lat i służył cztery miesiące. [77](https://www.digitale-sammlungen.de/de/view/bsb10000632?page=120)
+
+List gończy opisał jego jasne włosy, duże niebieskie oczy, mały jasny wąs i buty z ostrogami. Borchard zabrał też dwa worki na paszę, duży i mały, oba białe. [77](https://www.digitale-sammlungen.de/de/view/bsb10000632?page=120) Czy go złapano, nie wiemy.
+
 ### Misa z kościoła
 
 Nauczyciel Beerwald, ten od kamiennych grobów, zauważył też starą misę do chrztu w pietrzykowskim kościele. Około 1834 roku doniósł o niej uczonym. Misa była taka sama jak w ewangelickim kościele w Chojnicach. Brakowało tylko zewnętrznego napisu dookoła. [71](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
@@ -278,6 +284,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 XI 1791** — Opinia sędziów z Berlina. [16](https://www.digitale-sammlungen.de/de/view/bsb10551730?page=79)
 
+**III 1821** — Dragon Borchard ucieka z garnizonu. [77](https://www.digitale-sammlungen.de/de/view/bsb10000632?page=120)
+
 **1828** — Wiadomość nauczyciela Beerwalda o kamiennych grobach. [5](https://www.digitale-sammlungen.de/de/view/bsb10013297?page=84)
 
 **około 1834** — Wiadomość o starej misie do chrztu. [71](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
@@ -367,6 +375,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Joseph Prondzinsky** — utopił żonę w przeręblu
 
 **Catharina Seyrowska** — służąca, zaprzeczyła, że namawiała do zabójstwa
+
+**Johann Borchard** — dragon, dezerter z 1821 roku
 
 **Beerwald** — nauczyciel, 1828 rok
 
@@ -707,6 +717,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 76. [Deutsche Rundschau in Polen (Bydgoszcz), 7 V 1927, nr 103, 2. Blatt](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74339302/page/n2) · DE  
    Pożar w Kl.-Peterkau: ogień z kuźni mistrza Fritzscha, spłonęły cztery gospodarstwa. — Odczyt ze skanu · XII 2026
+
+77. [Amtsblatt der Königlichen Preußischen Regierung zu Frankfurt an der Oder, 1821](https://www.digitale-sammlungen.de/de/view/bsb10000632?page=120) · DE  
+   S. 118: list gończy z 1 kwietnia 1821 roku i rysopis Johanna Borcharda z Peterkau koło Schlochau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
