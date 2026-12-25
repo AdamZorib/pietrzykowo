@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1772 · Pusta wieś na granicy
 
-Pietrzykowo leży w gminie [Koczała](https://adamzorib.github.io/koczala/), daleko od miasta. Do Człuchowa jest stąd około pięćdziesięciu kilometrów. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Do 1945 roku wieś nazywała się Groß Peterkau, czyli Wielkie Pietrzykowo. Małe to dzisiejsze Pietrzykówko, nad sąsiednim jeziorem. [3](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [2](https://pl.wikipedia.org/wiki/Pietrzykowo_(województwo_pomorskie))
+Pietrzykowo leży w gminie [Koczała](https://adamzorib.github.io/koczala/), daleko od miasta. Do [Człuchowa](https://adamzorib.github.io/czluchow/) jest stąd około pięćdziesięciu kilometrów. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Do 1945 roku wieś nazywała się Groß Peterkau, czyli Wielkie Pietrzykowo. Małe to dzisiejsze Pietrzykówko, nad sąsiednim jeziorem. [3](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [2](https://pl.wikipedia.org/wiki/Pietrzykowo_(województwo_pomorskie))
 
 ### Gród na wyspie
 
