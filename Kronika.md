@@ -108,7 +108,7 @@ Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Ottomar G
 
 Ewangelicy z tych stron mieli do pastora po kilka mil. Dzieci chodziły na naukę do konfirmacji po trzy, cztery mile. [23](https://www.digitale-sammlungen.de/de/view/bsb10543659?page=287) Pruska mila to siedem i pół kilometra. Władze kościelne pisały w 1884 roku o „najsmutniejszych stosunkach kościelnych” i o ludziach tak biednych, że na dom dla pastora nie dadzą nic. [32](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185)
 
-W 1885 roku powstała parafia Pietrzykowa i Borowego Młyna, z jednym pastorem na spółkę. [33](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Pierwszy pastor, Langhans, przyszedł dopiero w 1887 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) W sierpniu 1891 roku gotowa była plebania. Na szczycie miała krzyż, żeby było widać, że w promieniu czterech mil to miejsce spotkań ewangelików. Zostało też 2250 marek długu. [34](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
+W 1885 roku powstała parafia Pietrzykowa i [Borowego Młyna](https://adamzorib.github.io/borowy-mlyn/), z jednym pastorem na spółkę. [33](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Pierwszy pastor, Langhans, przyszedł dopiero w 1887 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) W sierpniu 1891 roku gotowa była plebania. Na szczycie miała krzyż, żeby było widać, że w promieniu czterech mil to miejsce spotkań ewangelików. Zostało też 2250 marek długu. [34](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
 
 ### Skrzynka z kwitami
 
@@ -357,7 +357,7 @@ Stąd przyjeżdżał pastor, zanim w 1887 roku wieś dostała własnego. [1](h
 
 Osada w dobrach Peterkau, w 1895 roku osiem domów i 44 osoby. [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [3](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
 
-**Kroniki okolicy** [Starzno](https://adamzorib.github.io/starzno/) · [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Biały Bór](https://adamzorib.github.io/bialy-bor/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Starzno](https://adamzorib.github.io/starzno/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Pietrzykowo na mapie z 1935 roku
 
