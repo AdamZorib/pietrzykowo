@@ -272,7 +272,9 @@ Na początku marca 1945 roku wieś zajęła radziecka 19. armia, najpewniej 3 m
 
 Jesienią 1945 roku starosta zapisał kościół z trzema dzwonami jako opuszczony. Poświęcono go na nowo w drugi dzień świąt, 26 grudnia 1946 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) We wrześniu 1947 roku mieszkały tu 52 rodziny polskie i 28 ukraińskich, przesiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [62](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Skąd przyjechały polskie rodziny, nie wiemy.
 
-Zwykłe życie znamy z krótkich notatek w gazecie. W 1965 roku ktoś poskarżył się na zły sklep. Odpowiedział związek spółdzielni z Miastka: sklep ma być lepiej zaopatrzony, a klienci lepiej obsłużeni. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66029) Drużyna Tęcza Pietrzykowo w 1969 roku była przedostatnia w tabeli. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70020) Dwa lata później prowadziła w swojej grupie. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71054) W tym samym 1971 roku rolnicy wciąż nie wiedzieli, co hodować, bo nie uregulowano, czyja jest ziemia. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
+Jesienią 1954 roku wieś została siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). Należały do niej też Trzyniec, [Starzno](https://adamzorib.github.io/starzno/), Dźwierzno i Brda Pilska. [47](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) [88](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Od 1 stycznia 1955 roku przeniesiono ją z powiatu człuchowskiego do miasteckiego. [88](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Z końcem 1959 roku ją zniesiono. Pietrzykowo trafiło do gromady Wałdowo, Trzyniec i Dźwierzno do gromady Koczała, a Starzno do gromady Lubkowo. [89](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
+
+Zwykłe życie znamy z krótkich notatek w gazecie. W 1965 roku ktoś poskarżył się na zły sklep. Odpowiedział związek spółdzielni z Miastka: sklep ma być lepiej zaopatrzony, a klienci lepiej obsłużeni. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66029) Z drobnego ogłoszenia z tego samego roku wiemy, że była tu szkoła wieczorowa dla pracujących. Można było w niej skończyć siódmą klasę. W których latach działała, nie wiemy. [90](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65807) Drużyna Tęcza Pietrzykowo w 1969 roku była przedostatnia w tabeli. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70020) Dwa lata później prowadziła w swojej grupie. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71054) W tym samym 1971 roku rolnicy wciąż nie wiedzieli, co hodować, bo nie uregulowano, czyja jest ziemia. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
 
 ### Szósta czterdzieści
 
@@ -286,7 +288,13 @@ Tydzień później ta sama gazeta pojechała do Pietrzykówka. Była to najmniej
 
 Z trzech stron jest woda. W grudniu 2000 roku przez błoto przejeżdżał tylko wóz konny. „Zimą, gdy jest mróz, wędrujemy po lodzie”, opowiadała mieszkanka. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
+### Woda na obligacje
+
+W latach 1999–2000 gmina zbudowała wodociąg dla Pietrzykowa i Trzyńca. W Pietrzykowie stanęła stacja uzdatniania wody. Powstała też kanalizacja i oczyszczalnia ścieków. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) Na wodociąg i kanalizację w Pietrzykowie przeznaczono około 800 tysięcy złotych. Żeby zdobyć pieniądze, gmina wypuściła [obligacje](https://adamzorib.github.io/czarne/slownik.html#obligacje). Urzędnik mówił, że w województwie zrobiła to jako jedna z pierwszych. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67616)
+
 ### Sosny na salę
+
+Pomysł na salę przyszedł od sąsiadów. W 2002 roku Wałdowo odnowiło swoją świetlicę. Mieszkańcy Pietrzykowa i Trzyńca uznali, że też potrzebują porządnej sali. Prace zaczęły się w 2003 roku. Do jesieni 2005 roku wyremontowano dach, wymieniono podłogi, okna i drzwi. Brakowało jeszcze ogrzewania, prądu i rur. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81961)
 
 W 2006 roku dawna ciasna świetlica zmieniała się w salę do zebrań, zabaw i sportu. „Sosny sami wycięliśmy, zawieźliśmy do tartaku, pocięliśmy”, mówił Jan Chmielecki, były radny. Zanim wpuścił dziennikarza, zdjął buty. Podłoga była świeżo polakierowana. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
 
@@ -388,7 +396,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1954** — Pietrzykowo zostaje siedzibą gromady. [47](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
 
+**1959** — Koniec gromady Pietrzykowo. [89](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
+
 **około 1998** — Zamknięcie szkoły. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
+
+**1999–2000** — Budowa wodociągu. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
 
 **29 XII 2000** — Gazeta pisze o najmniejszej wsi w powiecie. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
@@ -690,7 +702,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 46. [Crítica (Buenos Aires), 4 III 1945](https://archive.org/details/BNA_S001181802_19450304N11129) · DE  
    Depesza Reutera: wojska Rokossowskiego zajęły Miastko, Starsen i Gross Peterkau. — Odczyt ze skanu · XII 2026
 
-47. [Szczecińskie Studia Historyczne 2, 1993](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) · PL  
+47. [Słupskie Studia Historyczne 2, 1993](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) · PL  
    Pietrzykowo siedzibą gromady od 1954 r. (skany 158, 161). — Tekst rozpoznany maszynowo · XII 2026
 
 48. [Głos Koszaliński, 12 XI 1965, nr 271](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66029) · PL  
@@ -812,6 +824,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [„Die Presse”, Toruń, nr 187, VIII 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_187_166672/page/n5) · DE  
    Wiadomość z Miastka z 8 sierpnia: para narzeczonych z Gr. Peterkau — Odczyt ze skanu · XII 2026
+
+88. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 27 XI 1954, nr 17, poz. 72](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
+   S. 97, § 3 pkt 22: gromada Pietrzykowo z dotychczasowych gromad Pietrzykowo, Trzyniec, Starzno, Dźwierzno i Brda Pilska z gminy Koczała. W tym samym numerze (przedruk Dz. U. 1954, nr 49, poz. 252): od 1 I 1955 gromada należy do powiatu miasteckiego. — Tekst rozpoznany maszynowo · XII 2026
+
+89. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 16 XII 1959, nr 10, poz. 52 i 53](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) · PL  
+   Uchwały z 30 IX 1959, w mocy od 31 XII 1959. Gromada Pietrzykowo zniesiona i włączona do gromady Wałdowo. Trzyniec, Dźwierzno i Niesiłowo przechodzą do gromady Koczała, Starzno do gromady Lubkowo. — Sprawdzono ze źródłem · XII 2026
+
+90. [Głos Koszaliński / Głos Słupski, nr 82 (3908), IV 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65807) · PL  
+   Drobne ogłoszenie o zgubionym świadectwie siódmej klasy Szkoły Wieczorowej dla Pracujących w Pietrzykowie, powiat Miastko. — Tekst rozpoznany maszynowo · XII 2026
+
+91. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 X 2001, nr 43 (156)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67616) · PL  
+   Wodociąg i kanalizacja w Pietrzykowie za około 800 tysięcy złotych. Gmina wypuściła na to obligacje. — Tekst rozpoznany maszynowo · XII 2026
+
+92. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
+   Tekst gminy Koczała o ostatnich piętnastu latach. 1999–2000: wodociąg dla Pietrzykowa i Trzyńca, stacja uzdatniania wody, kanalizacja i oczyszczalnia. Także sieć telefoniczna. — Tekst rozpoznany maszynowo · XII 2026
+
+93. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 X 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81961) · PL  
+   Sala wiejska w Pietrzykowie: pomysł z Wałdowa, remont od 2003 roku, dotychczasowe prace za ponad 133 tysiące złotych, ponad 191 tysięcy na dokończenie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
