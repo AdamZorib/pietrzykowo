@@ -356,6 +356,12 @@ Pomysł na salę przyszedł od sąsiadów. W 2002 roku Wałdowo odnowiło swoj
 
 W 2006 roku dawna ciasna świetlica zmieniała się w salę do zebrań, zabaw i sportu. „Sosny sami wycięliśmy, zawieźliśmy do tartaku, pocięliśmy”, mówił Jan Chmielecki, były radny. Zanim wpuścił dziennikarza, zdjął buty. Podłoga była świeżo polakierowana. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
 
+### Lot nietoperza
+
+Ten sam dziennikarz pojechał też do Ciemina. To mała osada w tym samym sołectwie. [68](https://koczala-bip2.alfatv.pl/pobierz/785) We wrześniu 2006 roku opisał tam dom w głębokim lesie. Gospodyni długo pracowała w Trójmieście i na emeryturę chciała uciec od „miejskiego zgiełku i smrodu”. Dom wypatrzyła na zdjęciu w biurze nieruchomości. Teraz przyjmowała w nim gości. Przyjeżdżali głównie naukowcy, a malarze także po to, żeby pracować. Byli już Hiszpanie, Amerykanie i Francuzi. „Cisza taka, że słychać lot nietoperza”, zapisało w księdze małżeństwo z Warszawy. Ciszę, grzyby i jedzenie wpisali do zalet i do wad naraz, bo po powrocie do miasta można przeżyć szok. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
+
+Dziennikarz dostał jabłecznik na miodzie. Gospodyni czyściła przy nim ryby na obiad i ze szczupaka wyjęła dwie płotki. Co jakiś czas patrzyła w niebo, bo jastrząb polował na jej kury liliputki. Od gminy chciała tylko lepszej drogi. Zimą ją odśnieżano, ale po deszczu strach było jechać. „Nie chcemy tu asfaltu, tylko zwyczajnej, równej drogi”, mówiła. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
+
 ### Strażaczki
 
 W 2000 roku Pietrzykowo miało cztery drużyny strażackie, w tym dziewczęcą. Założono ją na pięćdziesięciolecie straży. Gazeta napisała, że to „prawdopodobnie jedyna” taka drużyna w powiecie. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Dwa miesiące wcześniej jako jedyną przedstawiła kobiecą drużynę z sąsiedniego Starzna. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59935) W 2003 roku strażaczki były najlepsze w gminie, w 2009 drugie w powiecie. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74551) [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458) W 2004 roku wieś wygrała też przeciąganie liny na gminnym turnieju. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
@@ -495,6 +501,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **29 XII 2000** — Gazeta pisze o najmniejszej wsi w powiecie. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
 **2006** — Nowa sala wiejska. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
+
+**8 IX 2006** — Gazeta opisuje dom dla gości w Cieminie. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
 
 **2009–2012** — Remont kościoła. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html)
 
