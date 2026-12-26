@@ -142,7 +142,7 @@ Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Ottomar G
 
 Ewangelicy z tych stron mieli do pastora po kilka mil. Dzieci chodziły na naukę do konfirmacji po trzy, cztery mile. [25](https://www.digitale-sammlungen.de/de/view/bsb10543659?page=287) Pruska mila to siedem i pół kilometra. Władze kościelne pisały w 1884 roku o „najsmutniejszych stosunkach kościelnych” i o ludziach tak biednych, że na dom dla pastora nie dadzą nic. [34](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185)
 
-W 1885 roku powstała parafia Pietrzykowa i [Borowego Młyna](https://adamzorib.github.io/borowy-mlyn/), z jednym pastorem na spółkę. [35](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Pierwszy pastor, Langhans, przyszedł dopiero w 1887 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) W sierpniu 1891 roku gotowa była plebania. Na szczycie miała krzyż, żeby było widać, że w promieniu czterech mil to miejsce spotkań ewangelików. Zostało też 2250 marek długu. [36](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
+W 1885 roku powstała parafia Pietrzykowa i Borowego Młyna, z jednym pastorem na spółkę. [35](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Pierwszy pastor, Langhans, przyszedł dopiero w 1887 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) We wrześniu 1889 roku gazeta pisała, że w Pietrzykowie brakuje plebanii, a w [Borowym Młynie](https://adamzorib.github.io/borowy-mlyn/) kościoła. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEFOXF4KCIJCFUIJWHPZS6EYPF2L6UZH?issuepage=9) W sierpniu 1891 roku gotowa była plebania. Na szczycie miała krzyż, żeby było widać, że w promieniu czterech mil to miejsce spotkań ewangelików. Zostało też 2250 marek długu. [36](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
 
 Około 1890 roku z Pietrzykowa i należących do niego osad wyjechały na sezon do Saksonii 23 osoby z 548. [38](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=276)
 
@@ -152,9 +152,9 @@ Pastor Gerner lubił szukać. To on pokazał muzeum wyspę z grodem. [7](https:
 
 ### Pięć i pół tysiąca mórg
 
-W lutym 1891 roku dwór miał wielkie plany. Chciał założyć mleczarnię na sto krów. Szukał mleczarza, cieśli, ceglarza, ogrodnika i kowala, który poprowadzi też maszynę parową. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_047_245460)
+W lutym 1891 roku dwór miał wielkie plany. Chciał założyć mleczarnię na sto krów. Szukał mleczarza, cieśli, ceglarza, ogrodnika i kowala, który poprowadzi też maszynę parową. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_047_245460) Już we wrześniu właściciel, Emil Knack, szukał jednak kogoś, kto wydzierżawi od niego majątek na dwanaście lat, razem z sąsiednim Birkenstein. Prawie trzy czwarte ziemi było pod pługiem. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WLJORTTTCP5DOSEWNAY7NRVEI3VV332E?issuepage=4)
 
-Rok później ziemia była już na sprzedaż. 16 marca 1892 roku właściciel Knack ogłosił w gazecie, że dalej sprzedaje ją na działki. Było tego 5500 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga). Zachęcał: mała wpłata, reszta przez sześćdziesiąt i pół roku, a pierwszy rok bez odsetek. We wsi są kościół i szkoła. Dobrze zarobi też karczmarz, kowal, rzeźnik i piekarz. [39](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
+Pół roku później ziemia była już na sprzedaż. 16 marca 1892 roku właściciel Knack ogłosił w gazecie, że dalej sprzedaje ją na działki. Było tego 5500 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga). Zachęcał: mała wpłata, reszta przez sześćdziesiąt i pół roku, a pierwszy rok bez odsetek. We wsi są kościół i szkoła. Dobrze zarobi też karczmarz, kowal, rzeźnik i piekarz. [39](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
 
 ![5500 mórg na sprzedaż](assets/parcelacja1892.webp)
 
@@ -163,6 +163,8 @@ Ogłoszenie Knacka w gazecie ze Szczecina, 16 marca 1892 roku. [39](https://po
 Jesienią 1892 roku Knack szukał też wychowawczyni, która zna się na muzyce. Miał dwie córki, siedem i pół roku i osiem i pół. Postawił warunek: ma się nimi opiekować i być dla nich serdeczna także po lekcjach. Płacił 400 marek. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_257_246014)
 
 Wiosną 1893 roku o sprzedaży napisała gazeta w Bonn. Morga kosztowała od 100 do 160 marek, a jedną czwartą trzeba było wpłacić od razu. Gazeta nie umiała sprawdzić, czy wszystko jest uczciwe. Radziła, żeby każdy dokładnie się dowiedział, zanim pojedzie na Pomorze. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T7JMBMHFG5KDMNDN4NGYYE2RIN3WHHCK?issuepage=1)
+
+Ogłoszenia ukazywały się też w Halle, w środkowych Niemczech. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WLMFMMIVEVO3UA56CSER5ZSSNCW6H76U?issuepage=2) W lipcu 1893 roku Knack pisał, że osiedlili się już u niego ludzie „z Halle, Lipska, Köthen i innych miejsc”. Miał jeszcze działki od 50 do 200 mórg. We wsi czekały miejsca dla kupca, rzeźnika, piekarza, krawca, szewca, stolarza, kowala i stelmacha. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/746DGQ2CQVWMD5CUDYZGFKXIHRLDPSUF?issuepage=12) W lutym 1894 roku wspominał o ludziach z Saksonii i Turyngii. Sprzedawał też nowy zajazd. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XVIESXTCX2XLLRYJ4J6IXI73HYLT46FO?issuepage=8) To słowa sprzedawcy, więc mógł przesadzać.
 
 Kupujący się znaleźli. W 1895 roku na tym terenie mieszkało 478 osób, dziesięć lat później już 757. Dwór stał się zwykłą gminą. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Że to skutek sprzedaży działek, wnioskujemy sami.
 
@@ -231,6 +233,10 @@ Emil Rudnick był ranny już na początku wojny, na liście numer 18. W lutym 1
 ## 1918–1945 · Pięć kroków od granicy
 
 Po pierwszej wojnie światowej wyznaczono nową granicę. Pietrzykowo zostało w Niemczech, a sąsiednie [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/) było w Polsce. [42](https://polona.pl/preview/2b7a320b-4c93-46f8-9360-704eeef296f0) [44](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d)
+
+### Po której stronie?
+
+W czerwcu 1919 roku poprawiono przebieg przyszłej granicy z Polską. Berlińska gazeta opisała go 27 czerwca, dzień przed podpisaniem traktatu w Wersalu. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UA5TUROTU24ZYZWKEZT2ONEADJVSX4BW?issuepage=6) [42](https://polona.pl/preview/2b7a320b-4c93-46f8-9360-704eeef296f0) Pietrzykowo, Trzyniec, [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) i [Sąpolno](https://adamzorib.github.io/sapolno/) miały zostać w Niemczech. [Konarzyny](https://adamzorib.github.io/konarzyny/) miały przypaść Polsce. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UA5TUROTU24ZYZWKEZT2ONEADJVSX4BW?issuepage=6)
 
 ### Torf i Kurfürstendamm
 
@@ -386,11 +392,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **około 1887** — Jeden nauczyciel i 115 uczniów. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
 
+**IX 1889** — Gazeta pisze, że w Pietrzykowie brakuje plebanii. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEFOXF4KCIJCFUIJWHPZS6EYPF2L6UZH?issuepage=9)
+
 **VIII 1891** — Gotowa plebania z krzyżem na szczycie. [36](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
+
+**IX 1891** — Knack chce wydzierżawić majątek na dwanaście lat. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WLJORTTTCP5DOSEWNAY7NRVEI3VV332E?issuepage=4)
 
 **16 III 1892** — Knack ogłasza sprzedaż 5500 mórg. [39](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
 
 **IV 1893** — Gazeta z Bonn radzi uważać przy kupnie działek. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T7JMBMHFG5KDMNDN4NGYYE2RIN3WHHCK?issuepage=1)
+
+**VII 1893** — Knack pisze o osadnikach z Halle, Lipska i Köthen. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/746DGQ2CQVWMD5CUDYZGFKXIHRLDPSUF?issuepage=12)
 
 **4/5 II 1894** — Na folwarku płonie stodoła i obora. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_031_246682/page/n2)
 
@@ -415,6 +427,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1912** — Para narzeczonych: ona ma 69 lat, on 71. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_187_166672/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 10 nazwiskach słowo „nie żyje”. [81](https://doi.org/10.5281/zenodo.18330751)
+
+**27 VI 1919** — Gazeta opisuje nową granicę: Pietrzykowo ma zostać w Niemczech. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UA5TUROTU24ZYZWKEZT2ONEADJVSX4BW?issuepage=6)
 
 **20 II 1920** — Statut kasy oszczędnościowo-pożyczkowej. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XFF55U2AOUHVKGYBK6JBTIVQXENSMLNM?issuepage=51)
 
@@ -884,7 +898,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Sala wiejska w Pietrzykowie: pomysł z Wałdowa, remont od 2003 roku, dotychczasowe prace za ponad 133 tysiące złotych, ponad 191 tysięcy na dokończenie. — Tekst rozpoznany maszynowo · XII 2026
 
 94. [„Bonner Volkszeitung”, 26 IV 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T7JMBMHFG5KDMNDN4NGYYE2RIN3WHHCK?issuepage=1) · DE  
-   S. 1. Ostrzeżenie przed pochopnym kupnem działek od Knacka — Tekst rozpoznany maszynowo · XII 2026
+   S. 1. Ostrzeżenie przed pochopnym kupnem działek od Knacka — Odczyt ze skanu · XII 2026
 
 95. [„Der Reichsbote”, 17 VI 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MF3BMQUHSOUEFBWDKBW4RYDP5LOK6BNX?issuepage=3) · DE  
    S. 3. List z Pietrzykowa z 14 czerwca 1898 o święcie misyjnym — Odczyt ze skanu · XII 2026
@@ -912,6 +926,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [„Harburger Anzeigen und Nachrichten”, 15 XII 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJAJVER67GY34H2HDDFB7Q2OAAN4GPVB?issuepage=5) · DE  
    S. 5. Zapowiedź powrotu młodzieży z czterech obozów, także z Pietrzykowa, 16 albo 17 grudnia 1936 — Odczyt ze skanu · XII 2026
+
+104. [Der Reichsbote, 7 IX 1889](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEFOXF4KCIJCFUIJWHPZS6EYPF2L6UZH?issuepage=9) · DE  
+   S. 9: potrzeby parafii ewangelickich w Prusach Zachodnich. — Odczyt ze skanu · XII 2026
+
+105. [Berliner Tageblatt, 5 IX 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WLJORTTTCP5DOSEWNAY7NRVEI3VV332E?issuepage=4) · DE  
+   S. 4: Emil Knack chce wydzierżawić Gr. Peterkau i Birkenstein. — Odczyt ze skanu · XII 2026
+
+106. [Saale-Zeitung (Halle), 10 III 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WLMFMMIVEVO3UA56CSER5ZSSNCW6H76U?issuepage=2) · DE  
+   S. 2: ogłoszenie o sprzedaży działek. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Berliner Morgen-Zeitung, 2 VII 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/746DGQ2CQVWMD5CUDYZGFKXIHRLDPSUF?issuepage=12) · DE  
+   S. 12: ogłoszenie Knacka. Podaje, skąd przyjechali kupujący. — Odczyt ze skanu · XII 2026
+
+108. [Berliner Morgen-Zeitung, 1 II 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XVIESXTCX2XLLRYJ4J6IXI73HYLT46FO?issuepage=8) · DE  
+   S. 8: następne ogłoszenie, z nowym zajazdem na sprzedaż. — Odczyt ze skanu · XII 2026
+
+109. [Berliner Morgen-Zeitung, 27 VI 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UA5TUROTU24ZYZWKEZT2ONEADJVSX4BW?issuepage=6) · DE  
+   S. 6: poprawiony przebieg granicy z Polską. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
