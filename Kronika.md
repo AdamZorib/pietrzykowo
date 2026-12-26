@@ -162,6 +162,8 @@ Ogłoszenie Knacka w gazecie ze Szczecina, 16 marca 1892 roku. [39](https://po
 
 Jesienią 1892 roku Knack szukał też wychowawczyni, która zna się na muzyce. Miał dwie córki, siedem i pół roku i osiem i pół. Postawił warunek: ma się nimi opiekować i być dla nich serdeczna także po lekcjach. Płacił 400 marek. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_257_246014)
 
+Wiosną 1893 roku o sprzedaży napisała gazeta w Bonn. Morga kosztowała od 100 do 160 marek, a jedną czwartą trzeba było wpłacić od razu. Gazeta nie umiała sprawdzić, czy wszystko jest uczciwe. Radziła, żeby każdy dokładnie się dowiedział, zanim pojedzie na Pomorze. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T7JMBMHFG5KDMNDN4NGYYE2RIN3WHHCK?issuepage=1)
+
 Kupujący się znaleźli. W 1895 roku na tym terenie mieszkało 478 osób, dziesięć lat później już 757. Dwór stał się zwykłą gminą. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Że to skutek sprzedaży działek, wnioskujemy sami.
 
 ### Jezioro za sześć tysięcy
@@ -192,11 +194,23 @@ Po polsku: podział Pietrzykowa. Początek ogłoszenia Louisa Kronheima. [85](ht
 
 W grudniu 1897 roku gazeta napisała o polowaniu z naganką na polach Pietrzykowa. Nie upolowano nic. Ze wszystkich myśliwych tylko jeden miał okazję strzelić, i to raz, do lisa. Wcześniej takie polowania zawsze były tu dość udane. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_302_264843/page/n1) Powiatu gazeta nie podała. Wieś Peterkau była też w powiecie Rosenberg, ale w numerach, które przejrzeliśmy, gazeta pisała o niej bez słowa „Groß”. To więc najpewniej nasze Pietrzykowo.
 
+### Pierwsze święto misyjne
+
+12 czerwca 1898 roku ewangelicy z Pietrzykowa urządzili święto misyjne, pierwsze w dziejach parafii. Zbierali się, żeby pomóc misjom w dalekich krajach. Goście przybyli nawet z miejsc odległych o 25 kilometrów. Sami też mieli u siebie kłopoty z kościołem, dodał autor listu do berlińskiej gazety. Parafię w Pietrzykowie nazwał kaszubską. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MF3BMQUHSOUEFBWDKBW4RYDP5LOK6BNX?issuepage=3)
+
 ### Pięć minut za wcześnie
 
 Do naczelnika dworu w Pietrzykowie przyszedł notariusz z wekslem, czyli pisemną obietnicą zapłaty. Szukał hrabiego Clausa zu Egloffstein. Naczelnik odpowiedział, że hrabia nie ma tu mieszkania i że teraz też go tu nie ma. Notariusz zapisał odpowiedź. Zapisał też godzinę: 8.55. [73](https://archive.org/details/juristische-wochenschrift-29.1900/page/n871)
 
 Ta godzina zdecydowała o wszystkim. Takie dokumenty wolno było spisywać dopiero od dziewiątej. Sprawa doszła do najwyższego sądu Rzeszy. 20 października 1900 roku sędziowie orzekli, że notariusz zaczął za wcześnie. [73](https://archive.org/details/juristische-wochenschrift-29.1900/page/n871)
+
+### Dwór pod młotkiem
+
+W lipcu 1903 roku sąd ogłosił przymusową licytację dworu w Pietrzykowie. Miał prawie 332 hektary, duży dom i dziewięć mniejszych domów. Osobno zapisano cegielnię z piecem i 158 hektarami. Wszystko należało do budowniczego Eugena Silbermanna z Berlina. Licytacja miała się odbyć na miejscu, 19 września o dziesiątej rano. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MMW3ZKRDOMXQCC4EDM6FLPYK554LIGRI?issuepage=12) Kto kupił dwór, nie wiemy.
+
+### Masło dla Berlina
+
+W styczniu 1911 roku właściciel mleczarni w Pietrzykowie reklamował masło w berlińskiej gazecie. Nazywał się E. Oelke, choć druk jest niewyraźny. W skrzyni było 30 funtów masła, w kawałkach po funcie. Funt kosztował markę i 25 fenigów, z dostawą. Były też paczki po dziewięć i po pięć funtów. W najmniejszej funt był o pięć fenigów droższy. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BFH6HYAIWXMUYYHVGLSPM3X3XI5R6YID?issuepage=4)
 
 ### Narzeczeni
 
@@ -217,6 +231,12 @@ Emil Rudnick był ranny już na początku wojny, na liście numer 18. W lutym 1
 ## 1918–1945 · Pięć kroków od granicy
 
 Po pierwszej wojnie światowej wyznaczono nową granicę. Pietrzykowo zostało w Niemczech, a sąsiednie [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/) było w Polsce. [42](https://polona.pl/preview/2b7a320b-4c93-46f8-9360-704eeef296f0) [44](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d)
+
+### Torf i Kurfürstendamm
+
+W 1917 roku dwór kupił Carl Schwanke. Zapłacił 140 tysięcy marek. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQ3KODSQUQSI2YMUNXDX7VLVKNN4ADXE?issuepage=7) Trzy lata później dwór miał już La Pierre. W czerwcu 1920 roku szukał zarządcy: starszego, nieżonatego i o narodowych poglądach. O dworze napisał „mój”. Podał, że ma 400 mórg. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T6RE3HAFZFBAR5PUYVTNSYX5OUH5OSBT?issuepage=4) W lipcu Werner La Pierre i Curt Schwarzenberger mieli już firmę do wydobycia torfu z Pietrzykowa. Siedzibę miała w Berlinie, przy ulicy Kurfürstendamm. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RMTROLLEA2W443M3PWRFDVR7A7ZUTZAU?issuepage=5) Ile torfu wydobyto, nie wiemy.
+
+W lutym 1920 roku we wsi powstała też kasa oszczędnościowo-pożyczkowa. Miała również wspólnie kupować rzeczy potrzebne w gospodarstwach. W zarządzie byli Karl Matuschke, Hermann Groth i Wilhelm Burow. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XFF55U2AOUHVKGYBK6JBTIVQXENSMLNM?issuepage=51)
 
 ### Ogień z kuźni
 
@@ -261,6 +281,12 @@ Gdy gdzieś w powiecie człuchowskim było głośno od śpiewu i muzyki, mówi
 Powiedzenie o hałasie jak w pietrzykowskim pałacu, luty 1934 roku. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.08.5021895/page/n9)
 
 Kto się tam bawił i kiedy, tygodnik nie napisał.
+
+### Lampy naftowe
+
+W 1936 roku w dworze w Pietrzykowie mieszkało około pięćdziesięciu dziewcząt z Harburga, dziś dzielnicy Hamburga. Przysłano je na „Landjahr”, rok na wsi, na który państwo nazistowskie wysyłało młodzież z miast. Do południa pomagały gospodarzom. Miały też morgę ziemniaków i kapusty, świnie, kury i kaczki. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74A377CEQCUXEJAIOBCFLKE6UDD6SNQN?issuepage=12)
+
+Pietrzykowo miało wtedy 614 mieszkańców i nie miało prądu. Dziewczęta siedziały przy lampach naftowych. Niektóre znały je dotąd pewnie tylko ze słyszenia, żartowała gazeta z Harburga. Pisała też, że z ich listów bije „wielkie, ciche zadowolenie”. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74A377CEQCUXEJAIOBCFLKE6UDD6SNQN?issuepage=12) To była propaganda. Co dziewczęta myślały naprawdę, nie wiemy. Do domu miały wrócić 16 albo 17 grudnia. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJAJVER67GY34H2HDDFB7Q2OAAN4GPVB?issuepage=5)
 
 ### Marzec 1945
 
@@ -364,6 +390,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **16 III 1892** — Knack ogłasza sprzedaż 5500 mórg. [39](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
 
+**IV 1893** — Gazeta z Bonn radzi uważać przy kupnie działek. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T7JMBMHFG5KDMNDN4NGYYE2RIN3WHHCK?issuepage=1)
+
 **4/5 II 1894** — Na folwarku płonie stodoła i obora. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_031_246682/page/n2)
 
 **1896** — Muzeum z Gdańska bada gród na wyspie. [7](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323)
@@ -374,19 +402,31 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1897** — Gazeta pisze o polowaniu bez zdobyczy, najpewniej tutaj. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_302_264843/page/n1)
 
+**12 VI 1898** — Pierwsze święto misyjne w parafii. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MF3BMQUHSOUEFBWDKBW4RYDP5LOK6BNX?issuepage=3)
+
 **20 X 1900** — Sąd Rzeszy rozstrzyga o wizycie notariusza. [73](https://archive.org/details/juristische-wochenschrift-29.1900/page/n871)
 
+**19 IX 1903** — Termin przymusowej licytacji dworu. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MMW3ZKRDOMXQCC4EDM6FLPYK554LIGRI?issuepage=12)
+
 **1 XII 1910** — Spis: 774 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+
+**I 1911** — Mleczarnia z Pietrzykowa reklamuje masło w Berlinie. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BFH6HYAIWXMUYYHVGLSPM3X3XI5R6YID?issuepage=4)
 
 **VIII 1912** — Para narzeczonych: ona ma 69 lat, on 71. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_187_166672/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 10 nazwiskach słowo „nie żyje”. [81](https://doi.org/10.5281/zenodo.18330751)
+
+**20 II 1920** — Statut kasy oszczędnościowo-pożyczkowej. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XFF55U2AOUHVKGYBK6JBTIVQXENSMLNM?issuepage=51)
+
+**VII 1920** — Gazeta podaje wpis firmy torfowej z siedzibą w Berlinie. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RMTROLLEA2W443M3PWRFDVR7A7ZUTZAU?issuepage=5)
 
 **3 V 1927** — Pożar w Pietrzykówku niszczy cztery gospodarstwa. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74339302/page/n2)
 
 **1 VII 1927** — Wieś dostaje sąd w Miastku. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196)
 
 **19 VI 1932** — Orkiestra Jungstahlhelmu na granicy. [45](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7)
+
+**IX 1936** — W dworze mieszka około pięćdziesięciu dziewcząt z Harburga. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74A377CEQCUXEJAIOBCFLKE6UDD6SNQN?issuepage=12)
 
 **III 1945** — Wieś zajmuje 19. armia, najpewniej 3 marca. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -842,6 +882,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 X 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81961) · PL  
    Sala wiejska w Pietrzykowie: pomysł z Wałdowa, remont od 2003 roku, dotychczasowe prace za ponad 133 tysiące złotych, ponad 191 tysięcy na dokończenie. — Tekst rozpoznany maszynowo · XII 2026
+
+94. [„Bonner Volkszeitung”, 26 IV 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T7JMBMHFG5KDMNDN4NGYYE2RIN3WHHCK?issuepage=1) · DE  
+   S. 1. Ostrzeżenie przed pochopnym kupnem działek od Knacka — Tekst rozpoznany maszynowo · XII 2026
+
+95. [„Der Reichsbote”, 17 VI 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MF3BMQUHSOUEFBWDKBW4RYDP5LOK6BNX?issuepage=3) · DE  
+   S. 3. List z Pietrzykowa z 14 czerwca 1898 o święcie misyjnym — Odczyt ze skanu · XII 2026
+
+96. [„Deutsche Tageszeitung”, 16 VII 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MMW3ZKRDOMXQCC4EDM6FLPYK554LIGRI?issuepage=12) · DE  
+   S. 12. Ogłoszenie sądu o przymusowej licytacji dworu i cegielni 19 września 1903 — Odczyt ze skanu · XII 2026
+
+97. [„Berliner Abendpost”, 6 I 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BFH6HYAIWXMUYYHVGLSPM3X3XI5R6YID?issuepage=4) · DE  
+   S. 4. Ogłoszenie mleczarni E. Oelkego z Pietrzykowa. Nazwisko w druku niewyraźne — Odczyt ze skanu · XII 2026
+
+98. [„Deutsche Tageszeitung”, 21 VIII 1917](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQ3KODSQUQSI2YMUNXDX7VLVKNN4ADXE?issuepage=7) · DE  
+   S. 7. Wykaz sprzedanych majątków: dwór w Pietrzykowie kupił Carl Schwanke za 140 000 marek — Odczyt ze skanu · XII 2026
+
+99. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 16 IV 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XFF55U2AOUHVKGYBK6JBTIVQXENSMLNM?issuepage=51) · DE  
+   S. 51. Rejestr: kasa oszczędnościowo-pożyczkowa w Pietrzykowie, statut z 20 lutego 1920 — Odczyt ze skanu · XII 2026
+
+100. [„Deutsche Tageszeitung”, 27 VI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T6RE3HAFZFBAR5PUYVTNSYX5OUH5OSBT?issuepage=4) · DE  
+   S. 4. La Pierre z dworu w Pietrzykowie szuka zarządcy do swojego majątku, 400 mórg — Odczyt ze skanu · XII 2026
+
+101. [„Berliner Tageblatt”, 14 VII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RMTROLLEA2W443M3PWRFDVR7A7ZUTZAU?issuepage=5) · DE  
+   S. 5. Rejestr w Berlinie: spółka torfowa La Pierre i Schwarzenberger, siedziba przy Kurfürstendamm 94/95 — Odczyt ze skanu · XII 2026
+
+102. [„Harburger Anzeigen und Nachrichten”, 3 IX 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74A377CEQCUXEJAIOBCFLKE6UDD6SNQN?issuepage=12) · DE  
+   S. 12. Reportaż o dziewczętach z Harburga w obozie „Landjahr” w Pietrzykowie, z fotografią. Prasa sterowana — Odczyt ze skanu · XII 2026
+
+103. [„Harburger Anzeigen und Nachrichten”, 15 XII 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJAJVER67GY34H2HDDFB7Q2OAAN4GPVB?issuepage=5) · DE  
+   S. 5. Zapowiedź powrotu młodzieży z czterech obozów, także z Pietrzykowa, 16 albo 17 grudnia 1936 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
