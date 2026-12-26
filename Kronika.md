@@ -106,7 +106,7 @@ Chojnicka misa miała około czterdziestu centymetrów średnicy. Wykuto na niej
 
 W 1805 roku dwór miała już rodzina von Massow. [62](https://www.digitale-sammlungen.de/de/view/bsb10428287?page=93) W 1825 roku umarł dzierżawca nowego folwarku. Szukano następcy, który umie „należycie wykazać, jak żył”, i ma pieniądze na zabezpieczenie. [18](https://www.digitale-sammlungen.de/de/view/bsb10795736?page=524) W 1836 roku wydzierżawić dwa folwarki chciał już związek, który pożyczał szlachcie pieniądze. [20](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=347)
 
-Na 21 marca 1840 roku sąd wyznaczył licytację. Całość wyceniono na 36 678 talarów. Sąd wezwał też dwóch braci von Massow, Carla i Ludwiga. Szukał ich przez gazetę, bo nie wiedział, gdzie mieszkają. [21](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=715) Ziemia została jednak w rodzinie. Dziewięć lat później von Massow sam ogłosił jej sprzedaż. [22](https://www.digitale-sammlungen.de/de/view/bsb10487273?page=46) W 1850 i 1851 roku Massowowie nadal tu mieszkali. [68](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=244)
+Na 21 marca 1840 roku sąd wyznaczył licytację. Całość wyceniono na 36 678 talarów. Sąd wezwał też dwóch braci von Massow, Carla i Ludwiga. Szukał ich przez gazetę, bo nie wiedział, gdzie mieszkają. [21](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=715) Ziemia została jednak w rodzinie. Dziewięć lat później von Massow sam ogłosił jej sprzedaż. [22](https://www.digitale-sammlungen.de/de/view/bsb10487273?page=46) W 1850 i 1851 roku Massowowie nadal tu mieszkali. [68](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=244)
 
 ![„Sprzedaż przymusowa”](assets/licytacja1840.webp)
 
@@ -173,6 +173,14 @@ Gazeta była pewna, że to podpalenie. Włodarz zamykał stodołę o siódmej w
 Do naczelnika dworu w Pietrzykowie przyszedł notariusz z wekslem, czyli pisemną obietnicą zapłaty. Szukał hrabiego Clausa zu Egloffstein. Naczelnik odpowiedział, że hrabia nie ma tu mieszkania i że teraz też go tu nie ma. Notariusz zapisał odpowiedź. Zapisał też godzinę: 8.55. [72](https://archive.org/details/juristische-wochenschrift-29.1900/page/n871)
 
 Ta godzina zdecydowała o wszystkim. Takie dokumenty wolno było spisywać dopiero od dziewiątej. Sprawa doszła do najwyższego sądu Rzeszy. 20 października 1900 roku sędziowie orzekli, że notariusz zaczął za wcześnie. [72](https://archive.org/details/juristische-wochenschrift-29.1900/page/n871)
+
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 43 wpisy z miejscem Groß Peterkau (albo samo Peterkau) w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Peterskau. To 36 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 10 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [80](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1915 roku: Friedrich Gerner, Wilhelm Dargus. Z 1916 roku: Isidor Neumann II. Z 1917 roku: Emil Rudnick. Z 1918 roku: Wilhelm Rosin, Karl Kuschel, Wilhelm Schröder, Alfred Siegel, Karl Kroggel, Leo Kassahn. [80](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Emil Rudnick był ranny już na początku wojny, na liście numer 18. W lutym 1917 roku podano, że nie żyje. [80](https://doi.org/10.5281/zenodo.18330751) Czy to wciąż ten sam człowiek, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Pięć kroków od granicy
 
@@ -319,6 +327,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 X 1900** — Sąd Rzeszy rozstrzyga o wizycie notariusza. [72](https://archive.org/details/juristische-wochenschrift-29.1900/page/n871)
 
 **1 XII 1910** — Spis: 774 mieszkańców. [29](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+
+**1914–1919** — Listy strat z wojny. Przy 10 nazwiskach słowo „nie żyje”. [80](https://doi.org/10.5281/zenodo.18330751)
 
 **3 V 1927** — Pożar w Pietrzykówku niszczy cztery gospodarstwa. [76](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74339302/page/n2)
 
@@ -559,10 +569,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 211: dzierżawa folwarków Gr. Peterkau i Birkenstein z polecenia dyrekcji Landszafty w Bydgoszczy. — Odczyt ze skanu · XII 2026
 
 21. [Amtsblatt für den Regierungsbezirk Marienwerder, 1839](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=715) · DE  
-   Przymusowa sprzedaż dóbr Peterkau, termin 21 III 1840, taksa 36 678 talarów; poszukiwani bracia v. Massow. — Odczyt ze skanu · XII 2026
+   Przymusowa sprzedaż dóbr Peterkau, termin 21 III 1840, taksa 36 678 talarów; poszukiwani bracia v. Massow. — Odczyt ze skanu · XII 2026
 
 22. [Neue Preußische Zeitung, dodatek, 6 VII 1849](https://www.digitale-sammlungen.de/de/view/bsb10487273?page=46) · DE  
-   S. 1248: v. Massow chce sprzedać dobra Gr. i Kl. Peterkau, taksa 62 000 talarów. — Odczyt ze skanu · XII 2026
+   S. 1248: v. Massow chce sprzedać dobra Gr. i Kl. Peterkau, taksa 62 000 talarów. — Odczyt ze skanu · XII 2026
 
 23. [Jahrbuch des deutschen Adels, 1899](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=243) · DE  
    Friedrich August Georg Heinrich v. Massow, major, 1788–1850. — Odczyt ze skanu · XII 2026
@@ -601,7 +611,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 52–53: utworzenie parafii Heidemühl połączonej z Gr. Peterkau, dekret z 16 XII 1884 i 27 II 1885. — Odczyt ze skanu · XII 2026
 
 35. [Chronik der Christlichen Welt, 1892, sprawozdanie o związku Gustava Adolfa](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148) · DE  
-   Szp. 295: plebania w Gr. Peterkau gotowa w sierpniu 1891, krzyż na szczycie, dług 2250 marek; ponad 15 000 marek na kościół w Heidemühl. — Odczyt ze skanu · XII 2026
+   Szp. 295: plebania w Gr. Peterkau gotowa w sierpniu 1891, krzyż na szczycie, dług 2250 marek; ponad 15 000 marek na kościół w Heidemühl. — Odczyt ze skanu · XII 2026
 
 36. [A. Treichel, przyczynek w: Verhandlungen der Berliner anthropologischen Gesellschaft, posiedzenie z 16 XII 1893](https://www.digitale-sammlungen.de/de/view/bsb11903561?page=4) · DE  
    S. (570): w kościele pod starymi gratami pastor Gerner znalazł dębową skrzynkę okutą żelazem, z otworem na monety i starymi kwitami. — Odczyt ze skanu · XII 2026
@@ -734,6 +744,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 79. [„Der Gesellige”, Grudziądz, nr 32, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_032_246683/page/n5) · DE  
    Wiadomość z powiatu człuchowskiego z 5 lutego: podejrzenie podpalenia — Odczyt ze skanu · XII 2026
+
+80. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 43 wpisy z miejscem Groß Peterkau (albo samo Peterkau), Kreis Schlochau, 36 różnych nazwisk z imieniem, 10 ze słowem „tot”. Także z przekręconą nazwą, na przykład Peterskau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
