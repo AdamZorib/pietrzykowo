@@ -310,7 +310,7 @@ Na początku marca 1945 roku wieś zajęła radziecka 19. armia, najpewniej 3 m
 
 ### Nowi mieszkańcy
 
-Jesienią 1945 roku starosta zapisał kościół z trzema dzwonami jako opuszczony. Poświęcono go na nowo w drugi dzień świąt, 26 grudnia 1946 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) We wrześniu 1947 roku mieszkały tu 52 rodziny polskie i 28 ukraińskich, przesiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [62](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Skąd przyjechały polskie rodziny, nie wiemy.
+Jesienią 1945 roku starosta zapisał kościół z trzema dzwonami jako opuszczony. Poświęcono go na nowo w drugi dzień świąt, 26 grudnia 1946 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) W marcu 1947 roku dziennik urzędowy ze Szczecina wydrukował wykaz przedsiębiorstw, które przechodziły na własność państwa. Jest tam stacja benzynowa Paula Lambrechta w Pietrzykowie. Drugą miał w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#wykaz1947). [118](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) Czy po wojnie ktoś tu jeszcze tankował, nie wiemy. We wrześniu 1947 roku mieszkały tu 52 rodziny polskie i 28 ukraińskich, przesiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [62](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Skąd przyjechały polskie rodziny, nie wiemy.
 
 Jesienią 1954 roku wieś została siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). Należały do niej też Trzyniec, [Starzno](https://adamzorib.github.io/starzno/), Dźwierzno i Brda Pilska. [47](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) [88](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Od 1 stycznia 1955 roku przeniesiono ją z powiatu człuchowskiego do miasteckiego. [88](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Z końcem 1959 roku ją zniesiono. Pietrzykowo trafiło do gromady Wałdowo, Trzyniec i Dźwierzno do gromady Koczała, a Starzno do gromady Lubkowo. [89](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
@@ -457,6 +457,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1945** — Wieś zajmuje 19. armia, najpewniej 3 marca. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **26 XII 1946** — Poświęcenie kościoła. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html)
+
+**29 III 1947** — Stacja benzynowa Lambrechta na wykazie przedsiębiorstw, które przejmuje państwo. [118](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up)
 
 **14 IX 1947** — 52 rodziny polskie i 28 ukraińskich. [62](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -980,6 +982,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 117. [Bochumer Anzeiger, 15 IV 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YB62PRC3CA3XET3OLMBSEDTFJB642JOJ?issuepage=26) · DE  
    S. 26: wyjazd dziewcząt do obozów „Landjahr” w Domslaff i Gr. Peterkau, zapowiedziany na 18 kwietnia. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 173: wstęp i termin 30 dni; s. 185, nr 4808: stacje benzynowe Paula Lambrechta w Pietrzykowie i Rzeczenicy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
