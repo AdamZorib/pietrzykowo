@@ -56,13 +56,17 @@ W kościele wisiał mały dzwon z imieniem ludwisarza, Heinrecka von Kampen, i
 
 W XVIII wieku dobra miała rodzina von der Goltz. Paul Boguslaus był oficerem polskim, a potem pruskim. W 1761 roku walczył na Pomorzu ze Szwedami. Zmarł 16 października 1768 roku w Świeszynie, tydzień później pochowano go tutaj. [13](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=266) Spis z 1766 roku podaje 105 niekatolików i 21 katolików. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html)
 
-Dobra podzielili dwaj zięciowie. Potem całość wykupił jeden z nich, baron Rottenhof, i miał ją do 1802 roku. [13](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=266) To za jego czasów o wsi zrobiło się głośno w Berlinie.
+Dobra podzielili dwaj zięciowie. Potem całość wykupił jeden z nich, baron Rottenhof, i miał ją do 1802 roku. [13](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=266)
 
 ## 1772–1871 · Przerębel
 
-### „Nie umie tego powiedzieć”
+### Dwadzieścia dwa dymy
 
-W 1789 roku Pietrzykowo miało dwadzieścia dwa [dymy](https://adamzorib.github.io/czarne/slownik.html#dym), a Pietrzykówko sześć. [15](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=314) Dwa lata później, 10 lutego 1791 roku, do sołtysa Martina Schulza przyszła matka Josepha Prondzinsky’ego. Powiedziała, że syn i synowa poszli z sankami na zamarznięte jezioro. Pod synową załamał się lód i utonęła. Trzeba ją wyciągnąć. [16](https://www.digitale-sammlungen.de/de/view/bsb10551730?page=69)
+W 1789 roku Pietrzykowo miało dwadzieścia dwa [dymy](https://adamzorib.github.io/czarne/slownik.html#dym), a Pietrzykówko sześć. [15](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=314)
+
+### Śmierć w przeręblu
+
+10 lutego 1791 roku do sołtysa Martina Schulza przyszła matka Josepha Prondzinsky’ego. Powiedziała, że syn i synowa poszli z sankami na zamarznięte jezioro. Pod synową załamał się lód i utonęła. Trzeba ją wyciągnąć. [16](https://www.digitale-sammlungen.de/de/view/bsb10551730?page=69)
 
 Ludzie ze wsi obeszli najpierw tylko brzeg. Dopiero wracając, zobaczyli ślady prowadzące na środek. Bali się iść dalej. Potem poszli sołtys, pisarz z dworu, chłopi Löper i Mutz oraz Christian Schulz. Wyciągnęli ciało. Na ratunek było za późno. [16](https://www.digitale-sammlungen.de/de/view/bsb10551730?page=69)
 
@@ -72,13 +76,13 @@ Początek opisu sprawy w berlińskim piśmie dla prawników. [16](https://www.d
 
 Sołtys zapytał, dlaczego ona utonęła, a on nie. Prondzinsky odpowiedział, że nie umie tego powiedzieć. Kazano mu chwycić ciało. Ludziom wydało się, że ledwie go dotknął. Potem obejrzano dziurę w lodzie. Nikt się w niej nie załamał. Ktoś ją wyrąbał. Prondzinsky najpierw zaprzeczał. W końcu namówili go siostra i sołtys. „Nie ja sam jestem winny”, powiedział. [16](https://www.digitale-sammlungen.de/de/view/bsb10551730?page=69)
 
-### Zanim wyszli
+### Małżeństwo i zbrodnia
 
 Prondzinsky miał trzydzieści lat, nie umiał czytać ani pisać. Kobieta, którą zabił, urodziła mu wcześniej dziecko i poszła do sądu. W lipcu 1790 roku sąd w Lęborku kazał mu płacić na dziecko trzy [talary](https://adamzorib.github.io/czarne/slownik.html#talar) rocznie, a do tego dziewięć zaległych. Najpewniej źle to zrozumiał. Myślał, że dziewięć ma płacić co rok. Uznał, że tyle nie zdobędzie, i niechętnie się z nią ożenił. [16](https://www.digitale-sammlungen.de/de/view/bsb10551730?page=69)
 
 Obudził ją przed świtem. Opowiedziała mu, że niby wpadł do wody, a ona chciała przy nim zostać. Pewnie był to sen, ale druk nie używa tego słowa. Zeznał potem, że nie zrobiło to na nim wrażenia. Przy przeręblu popchnął ją w bok. Próbowała się go chwycić, ale rzucił się na lód. [16](https://www.digitale-sammlungen.de/de/view/bsb10551730?page=69)
 
-Świadek Christian Schulz mówił, że była zgodna i chętna do pomocy, a mąż „nie był wart tak dobrej żony”. Jej imienia druk nie podaje. [16](https://www.digitale-sammlungen.de/de/view/bsb10551730?page=69) Dlatego nie ma go i tutaj.
+Świadek Christian Schulz mówił, że była zgodna i chętna do pomocy, a mąż „nie był wart tak dobrej żony”. Jej imienia druk nie podaje. [16](https://www.digitale-sammlungen.de/de/view/bsb10551730?page=69)
 
 ### Opinia z Berlina
 
@@ -86,7 +90,7 @@ Prondzinsky zrzucał winę na służącą Catharinę Seyrowską, z którą chci
 
 Czy wyrok wykonano, nie wiemy. Nie wiemy też, na którym jeziorze to się stało. Druk mówi tylko „jezioro”.
 
-### Duże niebieskie oczy
+### Dragon, który uciekł
 
 W nocy z 25 na 26 marca 1821 roku z garnizonu w Woldenbergu, dziś Dobiegniewie, uciekli dwaj dragoni, czyli żołnierze na koniach. Jeden z nich, Johann Borchard, był z Pietrzykowa. Miał dwadzieścia lat i służył cztery miesiące. [78](https://www.digitale-sammlungen.de/de/view/bsb10000632?page=120)
 
@@ -94,7 +98,7 @@ List gończy opisał jego jasne włosy, duże niebieskie oczy, mały jasny wąs 
 
 ### Misa z kościoła
 
-Nauczyciel Beerwald, ten od kamiennych grobów, zauważył też starą misę do chrztu w pietrzykowskim kościele. Około 1834 roku doniósł o niej uczonym. Misa była taka sama jak w ewangelickim kościele w Chojnicach. Brakowało tylko zewnętrznego napisu dookoła. [72](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
+Nauczyciel Beerwald, który w 1828 roku pisał o kamiennych grobach, zauważył też starą misę do chrztu w pietrzykowskim kościele. Około 1834 roku doniósł o niej uczonym. Misa była taka sama jak w ewangelickim kościele w Chojnicach. Brakowało tylko zewnętrznego napisu dookoła. [72](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
 
 ![Misa z kościoła](assets/misa1834.webp)
 
@@ -122,9 +126,11 @@ Potem rodziły się tu dzieci Rudolfa: w 1843, 1845, 1847 i 1850 roku. Najmł
 
 Rocznik szlachecki: czworo dzieci Rudolfa von Massow urodzonych w Pietrzykowie. [69](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=244)
 
+### Zaćmienie Słońca
+
 28 lipca 1851 roku Księżyc zasłonił Słońce. Astronom obliczył wcześniej, dokąd sięgnie całkowite zaćmienie. Granica miała przejść „tuż obok Pietrzykowa”. [76](https://www.digitale-sammlungen.de/de/view/bsb10049458?page=60) Czy ktoś ze wsi patrzył wtedy w niebo, nie wiemy.
 
-### Kaftan w żółte kwiaty
+### List gończy za służącą
 
 We wrześniu 1852 roku landrat w Słupsku szukał służącej Mieny Retzlaff z Pietrzykowa. Miała około trzydziestu lat. Miejsca jej urodzenia nie znano. Do końca marca służyła u wyrobnika Schenkusa w Varzmin, wsi w powiecie słupskim. Podejrzewano ją o oszustwa w Dombrowe. Miała pójść do Sławna, ale tam też jej nie było. [82](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1033)
 
@@ -136,23 +142,27 @@ Spis z 1871 roku naliczył we wsi i okolicznych osadach 607 osób. Czytać i
 
 ### Stu piętnastu uczniów
 
-Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Ottomar Guth miał trzydzieści dwa lata i stu piętnastu uczniów. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) W 1894 roku uczył tu Siegel. 3 lipca opowiadał kolegom na zebraniu w [Przechlewie](https://adamzorib.github.io/przechlewo/), dlaczego szkoła i dom powinny trzymać się razem. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_155_247400/page/n4) Czterdzieści lat później dzieci było podobnie dużo, 105, ale uczyło już dwóch nauczycieli. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Ottomar Guth miał trzydzieści dwa lata i stu piętnastu uczniów. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) W 1894 roku uczył tu Siegel. 3 lipca opowiadał kolegom na zebraniu w [Przechlewie](https://adamzorib.github.io/przechlewo/), dlaczego szkoła i dom powinny trzymać się razem. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_155_247400/page/n4)
 
 Na szkołę w Pietrzykowie musiały dawać swoją część także okoliczne dwory: Pietrzykowo, Pietrzykówko, Birkenstein, Karolinenthal, Adamshof i Hohenwalde. W lutym 1902 roku urząd ogłosił, że trwa sprawa o zniesienie tego obowiązku za spłatą. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5WYS2BH75J2ZXJO35IVWN4R4IV7OFAJT?issuepage=14) Ile dwory zapłaciły, nie wiemy.
 
-### Droga do księdza
+W 1927 roku do szkoły chodziło 105 dzieci. Nauczycieli było już dwóch. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+
+### Daleko do pastora
 
 Ewangelicy z tych stron mieli do pastora po kilka mil. Dzieci chodziły na naukę do konfirmacji po trzy, cztery mile. [25](https://www.digitale-sammlungen.de/de/view/bsb10543659?page=287) Pruska mila to siedem i pół kilometra. Władze kościelne pisały w 1884 roku o „najsmutniejszych stosunkach kościelnych” i o ludziach tak biednych, że na dom dla pastora nie dadzą nic. [34](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185)
 
 W 1885 roku powstała parafia Pietrzykowa i Borowego Młyna, z jednym pastorem na spółkę. [35](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Pierwszy pastor, Langhans, przyszedł dopiero w 1887 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) Jesienią tego roku gazeta podała, że Towarzystwo Gustawa Adolfa, które wspierało ubogie parafie, przyznało nowej parafii 820 marek. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_255_153251/page/n2) W listopadzie 1888 roku posada była już wolna. Parafia liczyła 2360 osób i miała dwanaście szkół. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAXJP67T2VDZICZ3AUZSIB7PDOXHB3IO?issuepage=7) W lutym 1889 roku gazeta podała nazwisko następcy: Gerner. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52IONT4NNIDY5OQ3NAVUUN4Y4BBQHRP2?issuepage=7) We wrześniu 1889 roku gazeta pisała, że w Pietrzykowie brakuje plebanii, a w [Borowym Młynie](https://adamzorib.github.io/borowy-mlyn/) kościoła. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEFOXF4KCIJCFUIJWHPZS6EYPF2L6UZH?issuepage=9) W sierpniu 1891 roku gotowa była plebania. Na szczycie miała krzyż, żeby było widać, że w promieniu czterech mil to miejsce spotkań ewangelików. Zostało też 2250 marek długu. [36](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
 
+### Na sezon do Saksonii
+
 Około 1890 roku z Pietrzykowa i należących do niego osad wyjechały na sezon do Saksonii 23 osoby z 548. [38](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=276)
 
 ### Skrzynka z kwitami
 
-Pastor Gerner lubił szukać. To on pokazał muzeum wyspę z grodem. [7](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) W kościele, „wśród starych gratów”, znalazł dębową skrzynkę okutą żelazem. Miała otwór na monety. Leżało w niej jeszcze kilka starych kwitów. [37](https://www.digitale-sammlungen.de/de/view/bsb11903561?page=4)
+Pastor Gerner pokazał muzeum wyspę z grodem. [7](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) W kościele, „wśród starych gratów”, znalazł dębową skrzynkę okutą żelazem. Miała otwór na monety. Leżało w niej jeszcze kilka starych kwitów. [37](https://www.digitale-sammlungen.de/de/view/bsb11903561?page=4)
 
-### Pięć i pół tysiąca mórg
+### Dwór sprzedaje ziemię
 
 W lutym 1891 roku dwór miał wielkie plany. Chciał założyć mleczarnię na sto krów. Szukał mleczarza, cieśli, ceglarza, ogrodnika i kowala, który poprowadzi też maszynę parową. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_047_245460) Już we wrześniu właściciel, Emil Knack, szukał jednak kogoś, kto wydzierżawi od niego majątek na dwanaście lat, razem z sąsiednim Birkenstein. Prawie trzy czwarte ziemi było pod pługiem. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WLJORTTTCP5DOSEWNAY7NRVEI3VV332E?issuepage=4)
 
@@ -161,8 +171,6 @@ Pół roku później ziemia była już na sprzedaż. 16 marca 1892 roku właśc
 ![5500 mórg na sprzedaż](assets/parcelacja1892.webp)
 
 Ogłoszenie Knacka w gazecie ze Szczecina, 16 marca 1892 roku. [39](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
-
-Jesienią 1892 roku Knack szukał też wychowawczyni, która zna się na muzyce. Miał dwie córki, siedem i pół roku i osiem i pół. Postawił warunek: ma się nimi opiekować i być dla nich serdeczna także po lekcjach. Płacił 400 marek. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_257_246014)
 
 Wiosną 1893 roku o sprzedaży napisała gazeta w Bonn. Morga kosztowała od 100 do 160 marek, a jedną czwartą trzeba było wpłacić od razu. Gazeta nie umiała sprawdzić, czy wszystko jest uczciwe. Radziła, żeby każdy dokładnie się dowiedział, zanim pojedzie na Pomorze. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T7JMBMHFG5KDMNDN4NGYYE2RIN3WHHCK?issuepage=1)
 
@@ -174,7 +182,9 @@ Kupujący się znaleźli. W 1895 roku na tym terenie mieszkało 478 osób, dz
 
 Nie wszystkie dzieci chodziły do wiejskiej szkoły. W lutym 1891 roku właściciel dworu Knack szukał przez berlińską gazetę nauczyciela dla trojga dzieci. Miały od sześciu do dziewięciu lat. Nauczyciel musiał znać się na muzyce. Kto chciał tę pracę, miał się pokazać w Berlinie. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XVOOCV7CBRULS7R37UVAVBFSGFWIDZB7?issuepage=9)
 
-Osiem lat później szukał ktoś inny. Pastor Gerner chciał zatrudnić od 1 kwietnia 1899 roku młodego teologa. Miał uczyć trzech chłopców w wieku dziewięciu i siedmiu lat. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RIMP7V6UN5GUHX3BXUYYZ732DK2VFCHG?issuepage=3) Czy to byli jego synowie, ogłoszenie nie mówi.
+Jesienią 1892 roku Knack szukał wychowawczyni, która zna się na muzyce. Miał dwie córki, siedem i pół roku i osiem i pół. Postawił warunek: ma się nimi opiekować i być dla nich serdeczna także po lekcjach. Płacił 400 marek. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_257_246014)
+
+Nauczyciela szukał także pastor Gerner. Chciał zatrudnić od 1 kwietnia 1899 roku młodego teologa. Miał uczyć trzech chłopców w wieku dziewięciu i siedmiu lat. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RIMP7V6UN5GUHX3BXUYYZ732DK2VFCHG?issuepage=3) Czy to byli jego synowie, ogłoszenie nie mówi.
 
 ### Jezioro za sześć tysięcy
 
@@ -200,15 +210,13 @@ Jesienią 1896 roku dwór miał nowego właściciela. Louis Kronheim z Piły o
 
 Po polsku: podział Pietrzykowa. Początek ogłoszenia Louisa Kronheima. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_246_257809/page/n14)
 
-### Ani jednej sztuki
+### Polowanie bez zdobyczy
 
 W grudniu 1897 roku gazeta napisała o polowaniu z naganką na polach Pietrzykowa. Nie upolowano nic. Ze wszystkich myśliwych tylko jeden miał okazję strzelić, i to raz, do lisa. Wcześniej takie polowania zawsze były tu dość udane. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_302_264843/page/n1) Powiatu gazeta nie podała. Wieś Peterkau była też w powiecie Rosenberg, ale w numerach, które przejrzeliśmy, gazeta pisała o niej bez słowa „Groß”. To więc najpewniej nasze Pietrzykowo.
 
 ### Pierwsze święto misyjne
 
 12 czerwca 1898 roku ewangelicy z Pietrzykowa urządzili święto misyjne, pierwsze w dziejach parafii. Zbierali się, żeby pomóc misjom w dalekich krajach. Goście przybyli nawet z miejsc odległych o 25 kilometrów. Sami też mieli u siebie kłopoty z kościołem, dodał autor listu do berlińskiej gazety. Parafię w Pietrzykowie nazwał kaszubską. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MF3BMQUHSOUEFBWDKBW4RYDP5LOK6BNX?issuepage=3)
-
-W lipcu 1899 roku Pietrzykowo i Borowy Młyn znowu szukały pastora. Miejsce miało być wolne od 1 września. Podstawowa pensja wynosiła 1800 marek. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_165_259410/page/n1) W marcu 1900 roku pastorem był już Westphal. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QOH3Q4UHWQUBZUWUZSSSLB5D6IKETEPP?issuepage=4)
 
 ### Głos Krügera
 
@@ -219,6 +227,10 @@ W lipcu 1899 roku Pietrzykowo i Borowy Młyn znowu szukały pastora. Miejsce 
 Gazeta z Hamburga, 11 listopada 1898 roku. Przedrukowała z berlińskiej „Germanii” pogłoskę, że Krügera z Peterkau wcale nie było na sali. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B7GMUJFOV5SL5P4IEG6XSK7DOAVJBQDC?issuepage=3)
 
 Bez tego głosu remisu by nie było. Kersten w końcu wygrał, a „Germania” była po stronie księdza. Sama zaznaczyła, że pogłoskę trzeba dopiero sprawdzić. 11 listopada przedrukowała ją gazeta z Hamburga i dodała, że ten opis wyborów pewnie nie całkiem zgadza się z prawdą. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B7GMUJFOV5SL5P4IEG6XSK7DOAVJBQDC?issuepage=3) Czy ktoś sprawdził, nie wiemy. Powiatu przy nazwisku nie ma. Głosowali jednak ludzie z powiatów chojnickiego, człuchowskiego i tucholskiego, więc to najpewniej nasze Pietrzykowo.
+
+### Parafia szuka pastora
+
+W lipcu 1899 roku Pietrzykowo i Borowy Młyn znowu szukały pastora. Miejsce miało być wolne od 1 września. Podstawowa pensja wynosiła 1800 marek. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_165_259410/page/n1) W marcu 1900 roku pastorem był już Westphal. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QOH3Q4UHWQUBZUWUZSSSLB5D6IKETEPP?issuepage=4)
 
 ### Pięć minut za wcześnie
 
@@ -262,7 +274,9 @@ W czerwcu 1919 roku poprawiono przebieg przyszłej granicy z Polską. Berliń
 
 W 1917 roku dwór kupił Carl Schwanke. Zapłacił 140 tysięcy marek. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQ3KODSQUQSI2YMUNXDX7VLVKNN4ADXE?issuepage=7) Trzy lata później dwór miał już La Pierre. W czerwcu 1920 roku szukał zarządcy: starszego, nieżonatego i o narodowych poglądach. O dworze napisał „mój”. Podał, że ma 400 mórg. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T6RE3HAFZFBAR5PUYVTNSYX5OUH5OSBT?issuepage=4) W lipcu Werner La Pierre i Curt Schwarzenberger mieli już firmę do wydobycia torfu z Pietrzykowa. Siedzibę miała w Berlinie, przy ulicy Kurfürstendamm. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RMTROLLEA2W443M3PWRFDVR7A7ZUTZAU?issuepage=5) Ile torfu wydobyto, nie wiemy.
 
-W lutym 1920 roku we wsi powstała też kasa oszczędnościowo-pożyczkowa. Miała również wspólnie kupować rzeczy potrzebne w gospodarstwach. W zarządzie byli Karl Matuschke, Hermann Groth i Wilhelm Burow. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XFF55U2AOUHVKGYBK6JBTIVQXENSMLNM?issuepage=51)
+### Kasa we wsi
+
+W lutym 1920 roku we wsi powstała kasa oszczędnościowo-pożyczkowa. Miała też wspólnie kupować rzeczy potrzebne w gospodarstwach. W zarządzie byli Karl Matuschke, Hermann Groth i Wilhelm Burow. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XFF55U2AOUHVKGYBK6JBTIVQXENSMLNM?issuepage=51)
 
 ### Ogień z kuźni
 
@@ -284,7 +298,7 @@ We wrześniu 1928 roku gazeta z Saksonii napisała o podpaleniach w Peterkau
 
 Powiatu gazeta nie podała. Bytów leży niedaleko, więc najpewniej chodziło o Pietrzykowo albo sąsiednie Pietrzykówko. Czy sąd uznał tych dwóch za winnych, nie wiemy.
 
-### Pięć kroków
+### Orkiestra na granicy
 
 19 czerwca 1932 roku od strony Pietrzykowa przyszło do kamienia granicznego dwudziestu czterech umundurowanych ludzi z orkiestrą. [44](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d) Druga gazeta dodaje, że szło z nimi jeszcze dwudziestu bez mundurów. Wcześniej ćwiczyli we wsi strzelanie. [45](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7) Byli z Jungstahlhelmu, młodzieżówki związku niemieckich weteranów. Stanęli pięć kroków od granicy, twarzą do Polski. Zaśpiewali z orkiestrą trzy zwrotki pieśni „Jestem Prusakiem, czy znasz moje barwy?”. [44](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d)
 
@@ -314,13 +328,13 @@ Powiedzenie o hałasie jak w pietrzykowskim pałacu, luty 1934 roku. [70](htt
 
 Kto się tam bawił i kiedy, tygodnik nie napisał.
 
-### Lampy naftowe
+### Dziewczęta z Harburga
 
 W 1936 roku w dworze w Pietrzykowie mieszkało około pięćdziesięciu dziewcząt z Harburga, dziś dzielnicy Hamburga. Przysłano je na „Landjahr”, rok na wsi, na który państwo nazistowskie wysyłało młodzież z miast. Do południa pomagały gospodarzom. Miały też morgę ziemniaków i kapusty, świnie, kury i kaczki. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74A377CEQCUXEJAIOBCFLKE6UDD6SNQN?issuepage=12)
 
 Pietrzykowo miało wtedy 614 mieszkańców i nie miało prądu. Dziewczęta siedziały przy lampach naftowych. Niektóre znały je dotąd pewnie tylko ze słyszenia, żartowała gazeta z Harburga. Pisała też, że z ich listów bije „wielkie, ciche zadowolenie”. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74A377CEQCUXEJAIOBCFLKE6UDD6SNQN?issuepage=12) To była propaganda. Co dziewczęta myślały naprawdę, nie wiemy. Do domu miały wrócić 16 albo 17 grudnia. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJAJVER67GY34H2HDDFB7Q2OAAN4GPVB?issuepage=5) Obóz działał też później. W grudniu 1937 roku w Harburgu kończyła rok następna grupa z Pietrzykowa. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYKTI2KJV7LHLWK263EBM6E43EGKGE7H?issuepage=6) 18 kwietnia 1939 roku miały wyjechać do Pietrzykowa i [Domisławia](https://adamzorib.github.io/domislaw/) dziewczęta z Bochum w zachodnich Niemczech. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YB62PRC3CA3XET3OLMBSEDTFJB642JOJ?issuepage=26)
 
-### Marzec 1945
+### Wojska radzieckie we wsi
 
 Na początku marca 1945 roku wieś zajęła radziecka 19. armia, najpewniej 3 marca, razem z Miastkiem. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Następnego dnia wymieniła ją depesza z Londynu, wydrukowana aż w Buenos Aires. Nazwała „Gross Peterkau” i „Starsen”, czyli [Starzno](https://adamzorib.github.io/starzno/), miastami. [46](https://archive.org/details/BNA_S001181802_19450304N11129) Co przeżyli wtedy mieszkańcy, nie wiemy.
 
@@ -328,23 +342,27 @@ Na początku marca 1945 roku wieś zajęła radziecka 19. armia, najpewniej 3 m
 
 ### Nowi mieszkańcy
 
-Jesienią 1945 roku starosta zapisał kościół z trzema dzwonami jako opuszczony. Poświęcono go na nowo w drugi dzień świąt, 26 grudnia 1946 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) W marcu 1947 roku dziennik urzędowy ze Szczecina wydrukował wykaz przedsiębiorstw, które przechodziły na własność państwa. Jest tam stacja benzynowa Paula Lambrechta w Pietrzykowie. Drugą miał w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#wykaz1947). [118](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) Czy po wojnie ktoś tu jeszcze tankował, nie wiemy. We wrześniu 1947 roku mieszkały tu 52 rodziny polskie i 28 ukraińskich, przesiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [62](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Skąd przyjechały polskie rodziny, nie wiemy.
+Jesienią 1945 roku starosta zapisał kościół z trzema dzwonami jako opuszczony. Poświęcono go na nowo w drugi dzień świąt, 26 grudnia 1946 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) W marcu 1947 roku dziennik urzędowy ze Szczecina wydrukował wykaz przedsiębiorstw, które przechodziły na własność państwa. Jest tam stacja benzynowa Paula Lambrechta w Pietrzykowie. Drugą miał w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#wykaz1947). [118](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) We wrześniu 1947 roku mieszkały tu 52 rodziny polskie i 28 ukraińskich, przesiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [62](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Skąd przyjechały polskie rodziny, nie wiemy.
+
+### Siedziba gromady
 
 Jesienią 1954 roku wieś została siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). Należały do niej też Trzyniec, [Starzno](https://adamzorib.github.io/starzno/), Dźwierzno i Brda Pilska. [47](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) [88](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Od 1 stycznia 1955 roku przeniesiono ją z powiatu człuchowskiego do miasteckiego. [88](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Z końcem 1959 roku ją zniesiono. Pietrzykowo trafiło do gromady Wałdowo, Trzyniec i Dźwierzno do gromady Koczała, a Starzno do gromady Lubkowo. [89](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
-Zwykłe życie znamy z krótkich notatek w gazecie. W 1965 roku ktoś poskarżył się na zły sklep. Odpowiedział związek spółdzielni z Miastka: sklep ma być lepiej zaopatrzony, a klienci lepiej obsłużeni. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66029) Z drobnego ogłoszenia z tego samego roku wiemy, że była tu szkoła wieczorowa dla pracujących. Można było w niej skończyć siódmą klasę. W których latach działała, nie wiemy. [90](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65807) Drużyna Tęcza Pietrzykowo w 1969 roku była przedostatnia w tabeli. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70020) Dwa lata później prowadziła w swojej grupie. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71054) W tym samym 1971 roku rolnicy wciąż nie wiedzieli, co hodować, bo nie uregulowano, czyja jest ziemia. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
+### Sklep, szkoła wieczorowa i piłkarze
 
-### Szósta czterdzieści
+W 1965 roku ktoś poskarżył się na zły sklep. Odpowiedział związek spółdzielni z Miastka: sklep ma być lepiej zaopatrzony, a klienci lepiej obsłużeni. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66029) Z drobnego ogłoszenia z tego samego roku wiemy, że była tu szkoła wieczorowa dla pracujących. Można było w niej skończyć siódmą klasę. W których latach działała, nie wiemy. [90](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65807) Drużyna Tęcza Pietrzykowo w 1969 roku była przedostatnia w tabeli. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70020) Dwa lata później prowadziła w swojej grupie. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71054) W tym samym 1971 roku rolnicy wciąż nie wiedzieli, co hodować, bo nie uregulowano, czyja jest ziemia. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
+
+### Autobus do szkoły
 
 Około 1998 roku zamknięto szkołę. Dzieci wstawały odtąd na autobus o 6.40 i jechały do Koczały, dwanaście kilometrów. „Dopóki była tutaj szkoła, działo się znacznie więcej”, mówiła w grudniu 2000 roku mieszkanka wsi. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Dorośli mieli gorzej, bo autobusu dla nich nie było. Jeden z sąsiadów jeździł do pracy rowerem i wyruszał o szóstej rano. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
 
 „Możemy mieć autobus, ale pod warunkiem, że będzie nim jeździło po 10–15 osób”, tłumaczył sołtys Czesław Kowalewski. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
 
-### Zimą po lodzie
+### Pietrzykówko, najmniejsza wieś
 
-Tydzień później ta sama gazeta pojechała do Pietrzykówka. Była to najmniejsza wieś w powiecie. Mieszkały tu cztery osoby, pięć psów, krowa i koń. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) W 1871 roku ludzi było osiemdziesięciu czterech. [31](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=503)
+Pod koniec grudnia 2000 roku gazeta opisała Pietrzykówko. Była to najmniejsza wieś w powiecie. Mieszkały tu cztery osoby, pięć psów, krowa i koń. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) W 1871 roku ludzi było osiemdziesięciu czterech. [31](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=503)
 
-Z trzech stron jest woda. W grudniu 2000 roku przez błoto przejeżdżał tylko wóz konny. „Zimą, gdy jest mróz, wędrujemy po lodzie”, opowiadała mieszkanka. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+Z trzech stron jest woda. Przez błoto przejeżdżał wtedy tylko wóz konny. „Zimą, gdy jest mróz, wędrujemy po lodzie”, opowiadała mieszkanka. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
 ### Woda na obligacje
 
@@ -356,9 +374,9 @@ Pomysł na salę przyszedł od sąsiadów. W 2002 roku Wałdowo odnowiło swoj
 
 W 2006 roku dawna ciasna świetlica zmieniała się w salę do zebrań, zabaw i sportu. „Sosny sami wycięliśmy, zawieźliśmy do tartaku, pocięliśmy”, mówił Jan Chmielecki, były radny. Zanim wpuścił dziennikarza, zdjął buty. Podłoga była świeżo polakierowana. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
 
-### Lot nietoperza
+### Dom dla gości w Cieminie
 
-Ten sam dziennikarz pojechał też do Ciemina. To mała osada w tym samym sołectwie. [68](https://koczala-bip2.alfatv.pl/pobierz/785) We wrześniu 2006 roku opisał tam dom w głębokim lesie. Gospodyni długo pracowała w Trójmieście i na emeryturę chciała uciec od „miejskiego zgiełku i smrodu”. Dom wypatrzyła na zdjęciu w biurze nieruchomości. Teraz przyjmowała w nim gości. Przyjeżdżali głównie naukowcy, a malarze także po to, żeby pracować. Byli już Hiszpanie, Amerykanie i Francuzi. „Cisza taka, że słychać lot nietoperza”, zapisało w księdze małżeństwo z Warszawy. Ciszę, grzyby i jedzenie wpisali do zalet i do wad naraz, bo po powrocie do miasta można przeżyć szok. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
+We wrześniu 2006 roku dziennikarz pojechał też do Ciemina, małej osady w sołectwie Pietrzykowo. [68](https://koczala-bip2.alfatv.pl/pobierz/785) Opisał tam dom w głębokim lesie. Gospodyni długo pracowała w Trójmieście i na emeryturę chciała uciec od „miejskiego zgiełku i smrodu”. Dom wypatrzyła na zdjęciu w biurze nieruchomości. Teraz przyjmowała w nim gości. Przyjeżdżali głównie naukowcy, a malarze także po to, żeby pracować. Byli już Hiszpanie, Amerykanie i Francuzi. „Cisza taka, że słychać lot nietoperza”, zapisało w księdze małżeństwo z Warszawy. Ciszę, grzyby i jedzenie wpisali do zalet i do wad naraz, bo po powrocie do miasta można przeżyć szok. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
 
 Dziennikarz dostał jabłecznik na miodzie. Gospodyni czyściła przy nim ryby na obiad i ze szczupaka wyjęła dwie płotki. Co jakiś czas patrzyła w niebo, bo jastrząb polował na jej kury liliputki. Od gminy chciała tylko lepszej drogi. Zimą ją odśnieżano, ale po deszczu strach było jechać. „Nie chcemy tu asfaltu, tylko zwyczajnej, równej drogi”, mówiła. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
 
@@ -373,6 +391,8 @@ Przy kościele jest cmentarz z XVIII wieku. Założyli go ewangelicy, dziś jes
 Pod koniec lat osiemdziesiątych cały pomnik jeszcze stał, po prawej stronie dojścia do kościoła, przed drewnianą dzwonnicą. Był dobrze zachowany, a napis dało się przeczytać. Opisał go J. A. von Gostomski w niemieckim piśmie dla badaczy rodzin. Przy Pietrzykowie podał dwadzieścia sześć nazwisk. Katolicki proboszcz sądził, że pomnik ocalał pewnie dzięki temu, jak przed 1945 rokiem żyły tu obok siebie różne grupy ludzi. [71](https://archive.org/details/ostdeutsche-familienkunde-band-xii-37.-jahrgang-januar-marz-1989/page/n23) Kiedy został z niego sam cokół, nie wiemy.
 
 Drugi cmentarz leży za południowym końcem wsi. Założono go w połowie XIX wieku. W 2010 roku były tam jeszcze nagrobki z lat 1891–1931. [68](https://koczala-bip2.alfatv.pl/pobierz/785)
+
+### Ciemino, Adamki i drewniane zabawki
 
 Do sołectwa należą też małe osady. Pod koniec 2009 roku w Cieminie mieszkało dwadzieścia osób, a w Adamkach dziesięć. W Adamkach został jeden dom. W samym Pietrzykowie działał zakład, który robił drewniane zabawki. [68](https://koczala-bip2.alfatv.pl/pobierz/785)
 
@@ -412,9 +432,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **6 VII 1849** — Von Massow sam wystawia dobra na sprzedaż. [23](https://www.digitale-sammlungen.de/de/view/bsb10487273?page=46)
 
-**8 IV 1851** — Umiera trzynastomiesięczny Max von Massow. [69](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=244)
-
-**16 IX 1852** — List gończy za służącą Mieną Retzlaff. [82](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1033)
+**28 VII 1851** — Zaćmienie Słońca. Granica całkowitego zaćmienia miała przejść tuż obok wsi. [76](https://www.digitale-sammlungen.de/de/view/bsb10049458?page=60)
 
 **20 II 1876** — Prośba o przeniesienie Pietrzykowa do innego powiatu. [74](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=13)
 
@@ -424,9 +442,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **około 1887** — Jeden nauczyciel i 115 uczniów. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
 
-**IX 1889** — Gazeta pisze, że w Pietrzykowie brakuje plebanii. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEFOXF4KCIJCFUIJWHPZS6EYPF2L6UZH?issuepage=9)
+**1887** — Przychodzi pierwszy pastor, Langhans. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html)
 
-**II 1891** — Dwór szuka nauczyciela dla trojga dzieci. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XVOOCV7CBRULS7R37UVAVBFSGFWIDZB7?issuepage=9)
+**IX 1889** — Gazeta pisze, że w Pietrzykowie brakuje plebanii. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEFOXF4KCIJCFUIJWHPZS6EYPF2L6UZH?issuepage=9)
 
 **VIII 1891** — Gotowa plebania z krzyżem na szczycie. [36](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
 
@@ -436,8 +454,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1893** — Gazeta z Bonn radzi uważać przy kupnie działek. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T7JMBMHFG5KDMNDN4NGYYE2RIN3WHHCK?issuepage=1)
 
-**VII 1893** — Knack pisze o osadnikach z Halle, Lipska i Köthen. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/746DGQ2CQVWMD5CUDYZGFKXIHRLDPSUF?issuepage=12)
-
 **4/5 II 1894** — Na folwarku płonie stodoła i obora. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_031_246682/page/n2)
 
 **1896** — Muzeum z Gdańska bada gród na wyspie. [7](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323)
@@ -446,11 +462,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 X 1896** — Zapowiedziana sprzedaż ziemi w karczmie. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_246_257809/page/n14)
 
-**XII 1897** — Gazeta pisze o polowaniu bez zdobyczy, najpewniej tutaj. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_302_264843/page/n1)
-
 **12 VI 1898** — Pierwsze święto misyjne w parafii. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MF3BMQUHSOUEFBWDKBW4RYDP5LOK6BNX?issuepage=3)
-
-**XI 1898** — Gazeta powtarza pogłoskę o głosie Krügera, najpewniej z Pietrzykowa. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B7GMUJFOV5SL5P4IEG6XSK7DOAVJBQDC?issuepage=3)
 
 **VII 1899** — Gazeta: parafia szuka pastora. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_165_259410/page/n1)
 
@@ -460,11 +472,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1910** — Spis: 774 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
-**I 1911** — Mleczarnia z Pietrzykowa reklamuje masło w Berlinie. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BFH6HYAIWXMUYYHVGLSPM3X3XI5R6YID?issuepage=4)
-
-**VIII 1912** — Para narzeczonych: ona ma 69 lat, on 71. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_187_166672/page/n5)
-
 **1914–1919** — Listy strat z wojny. Przy 10 nazwiskach słowo „nie żyje”. [81](https://doi.org/10.5281/zenodo.18330751)
+
+**1917** — Dwa dzwony z kościoła oddano na wojnę. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html)
 
 **27 VI 1919** — Gazeta opisuje nową granicę: Pietrzykowo ma zostać w Niemczech. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UA5TUROTU24ZYZWKEZT2ONEADJVSX4BW?issuepage=6)
 
@@ -492,6 +502,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1954** — Pietrzykowo zostaje siedzibą gromady. [47](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
 
+**1 I 1955** — Wieś przechodzi z powiatu człuchowskiego do miasteckiego. [88](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+
 **1959** — Koniec gromady Pietrzykowo. [89](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
 **około 1998** — Zamknięcie szkoły. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
@@ -501,8 +513,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **29 XII 2000** — Gazeta pisze o najmniejszej wsi w powiecie. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
 **2006** — Nowa sala wiejska. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
-
-**8 IX 2006** — Gazeta opisuje dom dla gości w Cieminie. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
 
 **2009–2012** — Remont kościoła. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html)
 
