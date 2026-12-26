@@ -208,9 +208,9 @@ Po polsku: znaleźli się jeszcze w późnym wieku. Ona ma 69 lat, on 71. [87](
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 43 wpisy z miejscem Groß Peterkau (albo samo Peterkau) w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Peterskau. To 36 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 10 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [81](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 44 wpisy z miejscem Groß Peterkau (albo samo Peterkau) w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Peterskau. To 37 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 10 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [81](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Friedrich Gerner, Wilhelm Dargus. Z 1916 roku: Isidor Neumann II. Z 1917 roku: Emil Rudnick. Z 1918 roku: Wilhelm Rosin, Karl Kuschel, Wilhelm Schröder, Alfred Siegel, Karl Kroggel, Leo Kassahn. [81](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1915 roku: Friedrich Gerner, Wilhelm Dargus. Z 1916 roku: Isidor Neumann II. Z 1917 roku: Emil Rudnick. Z 1918 roku: Wilhelm Rosin, Karl Kuschel, Wilhelm Schröder, Alfred Siegel, Karl Kroggel, Leo Kassahn. Willi Schröder z tej samej wsi był w październiku 1918 roku na liście jeńców. Pułku nie podano, więc to może być ktoś inny niż Wilhelm. [81](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Emil Rudnick był ranny już na początku wojny, na liście numer 18. W lutym 1917 roku podano, że nie żyje. [81](https://doi.org/10.5281/zenodo.18330751) Czy to wciąż ten sam człowiek, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -793,7 +793,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość z powiatu człuchowskiego z 5 lutego: podejrzenie podpalenia — Odczyt ze skanu · XII 2026
 
 81. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks niemieckich list strat: 43 wpisy z miejscem Groß Peterkau (albo samo Peterkau), Kreis Schlochau, 36 różnych nazwisk z imieniem, 10 ze słowem „tot”. Także z przekręconą nazwą, na przykład Peterskau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 44 wpisy z miejscem Groß Peterkau (albo samo Peterkau), Kreis Schlochau, 37 różnych nazwisk z imieniem, 10 ze słowem „tot”. Także z przekręconą nazwą, na przykład Peterskau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 82. [Amts-Blatt der preußischen Regierung zu Köslin, 1852, nr 2128](https://www.digitale-sammlungen.de/de/view/bsb10795761?page=1033) · DE  
    List gończy landrata ze Słupska za Mieną Retzlaff, 16 września 1852 — Odczyt ze skanu · XII 2026
