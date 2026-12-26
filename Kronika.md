@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1772 · Pusta wieś na granicy
 
-Pietrzykowo leży w gminie [Koczała](https://adamzorib.github.io/koczala/), daleko od miasta. Do [Człuchowa](https://adamzorib.github.io/czluchow/) jest stąd około pięćdziesięciu kilometrów. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Do 1945 roku wieś nazywała się Groß Peterkau, czyli Wielkie Pietrzykowo. Małe to dzisiejsze Pietrzykówko, nad sąsiednim jeziorem. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [3](https://pl.wikipedia.org/wiki/Pietrzykowo_(województwo_pomorskie))
+Pietrzykowo leży w gminie [Koczała](https://adamzorib.github.io/koczala/), daleko od miasta. Do Człuchowa jest stąd około pięćdziesięciu kilometrów. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Do 1945 roku wieś nazywała się Groß Peterkau, czyli Wielkie Pietrzykowo. Małe to dzisiejsze Pietrzykówko, nad sąsiednim jeziorem. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [3](https://pl.wikipedia.org/wiki/Pietrzykowo_(województwo_pomorskie))
 
 ### Gród na wyspie
 
@@ -138,11 +138,13 @@ Spis z 1871 roku naliczył we wsi i okolicznych osadach 607 osób. Czytać i
 
 Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Ottomar Guth miał trzydzieści dwa lata i stu piętnastu uczniów. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) W 1894 roku uczył tu Siegel. 3 lipca opowiadał kolegom na zebraniu w [Przechlewie](https://adamzorib.github.io/przechlewo/), dlaczego szkoła i dom powinny trzymać się razem. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_155_247400/page/n4) Czterdzieści lat później dzieci było podobnie dużo, 105, ale uczyło już dwóch nauczycieli. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
 
+Na szkołę w Pietrzykowie musiały dawać swoją część także okoliczne dwory: Pietrzykowo, Pietrzykówko, Birkenstein, Karolinenthal, Adamshof i Hohenwalde. W lutym 1902 roku urząd ogłosił, że trwa sprawa o zniesienie tego obowiązku za spłatą. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5WYS2BH75J2ZXJO35IVWN4R4IV7OFAJT?issuepage=14) Ile dwory zapłaciły, nie wiemy.
+
 ### Droga do księdza
 
 Ewangelicy z tych stron mieli do pastora po kilka mil. Dzieci chodziły na naukę do konfirmacji po trzy, cztery mile. [25](https://www.digitale-sammlungen.de/de/view/bsb10543659?page=287) Pruska mila to siedem i pół kilometra. Władze kościelne pisały w 1884 roku o „najsmutniejszych stosunkach kościelnych” i o ludziach tak biednych, że na dom dla pastora nie dadzą nic. [34](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185)
 
-W 1885 roku powstała parafia Pietrzykowa i Borowego Młyna, z jednym pastorem na spółkę. [35](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Pierwszy pastor, Langhans, przyszedł dopiero w 1887 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) W listopadzie 1888 roku posada była już wolna. Parafia liczyła 2360 osób i miała dwanaście szkół. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAXJP67T2VDZICZ3AUZSIB7PDOXHB3IO?issuepage=7) W lutym 1889 roku gazeta podała nazwisko następcy: Gerner. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52IONT4NNIDY5OQ3NAVUUN4Y4BBQHRP2?issuepage=7) We wrześniu 1889 roku gazeta pisała, że w Pietrzykowie brakuje plebanii, a w [Borowym Młynie](https://adamzorib.github.io/borowy-mlyn/) kościoła. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEFOXF4KCIJCFUIJWHPZS6EYPF2L6UZH?issuepage=9) W sierpniu 1891 roku gotowa była plebania. Na szczycie miała krzyż, żeby było widać, że w promieniu czterech mil to miejsce spotkań ewangelików. Zostało też 2250 marek długu. [36](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
+W 1885 roku powstała parafia Pietrzykowa i Borowego Młyna, z jednym pastorem na spółkę. [35](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Pierwszy pastor, Langhans, przyszedł dopiero w 1887 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) Jesienią tego roku gazeta podała, że Towarzystwo Gustawa Adolfa, które wspierało ubogie parafie, przyznało nowej parafii 820 marek. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_255_153251/page/n2) W listopadzie 1888 roku posada była już wolna. Parafia liczyła 2360 osób i miała dwanaście szkół. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAXJP67T2VDZICZ3AUZSIB7PDOXHB3IO?issuepage=7) W lutym 1889 roku gazeta podała nazwisko następcy: Gerner. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52IONT4NNIDY5OQ3NAVUUN4Y4BBQHRP2?issuepage=7) We wrześniu 1889 roku gazeta pisała, że w Pietrzykowie brakuje plebanii, a w [Borowym Młynie](https://adamzorib.github.io/borowy-mlyn/) kościoła. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEFOXF4KCIJCFUIJWHPZS6EYPF2L6UZH?issuepage=9) W sierpniu 1891 roku gotowa była plebania. Na szczycie miała krzyż, żeby było widać, że w promieniu czterech mil to miejsce spotkań ewangelików. Zostało też 2250 marek długu. [36](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
 
 Około 1890 roku z Pietrzykowa i należących do niego osad wyjechały na sezon do Saksonii 23 osoby z 548. [38](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=276)
 
@@ -167,6 +169,12 @@ Wiosną 1893 roku o sprzedaży napisała gazeta w Bonn. Morga kosztowała od 
 Ogłoszenia ukazywały się też w Halle, w środkowych Niemczech. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WLMFMMIVEVO3UA56CSER5ZSSNCW6H76U?issuepage=2) W lipcu 1893 roku Knack pisał, że osiedlili się już u niego ludzie „z Halle, Lipska, Köthen i innych miejsc”. Miał jeszcze działki od 50 do 200 mórg. We wsi czekały miejsca dla kupca, rzeźnika, piekarza, krawca, szewca, stolarza, kowala i stelmacha. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/746DGQ2CQVWMD5CUDYZGFKXIHRLDPSUF?issuepage=12) W lutym 1894 roku wspominał o ludziach z Saksonii i Turyngii. Sprzedawał też nowy zajazd. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XVIESXTCX2XLLRYJ4J6IXI73HYLT46FO?issuepage=8) To słowa sprzedawcy, więc mógł przesadzać.
 
 Kupujący się znaleźli. W 1895 roku na tym terenie mieszkało 478 osób, dziesięć lat później już 757. Dwór stał się zwykłą gminą. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Że to skutek sprzedaży działek, wnioskujemy sami.
+
+### Nauczyciel do domu
+
+Nie wszystkie dzieci chodziły do wiejskiej szkoły. W lutym 1891 roku właściciel dworu Knack szukał przez berlińską gazetę nauczyciela dla trojga dzieci. Miały od sześciu do dziewięciu lat. Nauczyciel musiał znać się na muzyce. Kto chciał tę pracę, miał się pokazać w Berlinie. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XVOOCV7CBRULS7R37UVAVBFSGFWIDZB7?issuepage=9)
+
+Osiem lat później szukał ktoś inny. Pastor Gerner chciał zatrudnić od 1 kwietnia 1899 roku młodego teologa. Miał uczyć trzech chłopców w wieku dziewięciu i siedmiu lat. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RIMP7V6UN5GUHX3BXUYYZ732DK2VFCHG?issuepage=3) Czy to byli jego synowie, ogłoszenie nie mówi.
 
 ### Jezioro za sześć tysięcy
 
@@ -201,6 +209,16 @@ W grudniu 1897 roku gazeta napisała o polowaniu z naganką na polach Pietrz
 12 czerwca 1898 roku ewangelicy z Pietrzykowa urządzili święto misyjne, pierwsze w dziejach parafii. Zbierali się, żeby pomóc misjom w dalekich krajach. Goście przybyli nawet z miejsc odległych o 25 kilometrów. Sami też mieli u siebie kłopoty z kościołem, dodał autor listu do berlińskiej gazety. Parafię w Pietrzykowie nazwał kaszubską. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MF3BMQUHSOUEFBWDKBW4RYDP5LOK6BNX?issuepage=3)
 
 W lipcu 1899 roku Pietrzykowo i Borowy Młyn znowu szukały pastora. Miejsce miało być wolne od 1 września. Podstawowa pensja wynosiła 1800 marek. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_165_259410/page/n1) W marcu 1900 roku pastorem był już Westphal. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QOH3Q4UHWQUBZUWUZSSSLB5D6IKETEPP?issuepage=4)
+
+### Głos Krügera
+
+3 listopada 1898 roku wybierano w Chojnicach posłów do pruskiego sejmu. Głosowali elektorzy, czyli ludzie wybrani wcześniej przez mieszkańców. O tych wyborach opowiada [kronika Człuchowa](https://adamzorib.github.io/czluchow/#posel1898). Przy ponownym liczeniu landrat Kersten i ksiądz Gehrt mieli po 259 głosów. „Germania”, dziennik katolików z Berlina, powtórzyła potem pogłoskę. Głos na Kerstena zapisano podobno także przy nazwisku „Krüger-Peterkau”, a Krügera miało wcale nie być na sali. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B7GMUJFOV5SL5P4IEG6XSK7DOAVJBQDC?issuepage=3)
+
+![Pogłoska o Krügerze](assets/u_krueger1898.webp)
+
+Gazeta z Hamburga, 11 listopada 1898 roku. Przedrukowała z berlińskiej „Germanii” pogłoskę, że Krügera z Peterkau wcale nie było na sali. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B7GMUJFOV5SL5P4IEG6XSK7DOAVJBQDC?issuepage=3)
+
+Bez tego głosu remisu by nie było. Kersten w końcu wygrał, a „Germania” była po stronie księdza. Sama zaznaczyła, że pogłoskę trzeba dopiero sprawdzić. 11 listopada przedrukowała ją gazeta z Hamburga i dodała, że ten opis wyborów pewnie nie całkiem zgadza się z prawdą. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B7GMUJFOV5SL5P4IEG6XSK7DOAVJBQDC?issuepage=3) Czy ktoś sprawdził, nie wiemy. Powiatu przy nazwisku nie ma. Głosowali jednak ludzie z powiatów chojnickiego, człuchowskiego i tucholskiego, więc to najpewniej nasze Pietrzykowo.
 
 ### Pięć minut za wcześnie
 
@@ -402,6 +420,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1889** — Gazeta pisze, że w Pietrzykowie brakuje plebanii. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEFOXF4KCIJCFUIJWHPZS6EYPF2L6UZH?issuepage=9)
 
+**II 1891** — Dwór szuka nauczyciela dla trojga dzieci. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XVOOCV7CBRULS7R37UVAVBFSGFWIDZB7?issuepage=9)
+
 **VIII 1891** — Gotowa plebania z krzyżem na szczycie. [36](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
 
 **IX 1891** — Knack chce wydzierżawić majątek na dwanaście lat. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WLJORTTTCP5DOSEWNAY7NRVEI3VV332E?issuepage=4)
@@ -423,6 +443,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1897** — Gazeta pisze o polowaniu bez zdobyczy, najpewniej tutaj. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_302_264843/page/n1)
 
 **12 VI 1898** — Pierwsze święto misyjne w parafii. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MF3BMQUHSOUEFBWDKBW4RYDP5LOK6BNX?issuepage=3)
+
+**XI 1898** — Gazeta powtarza pogłoskę o głosie Krügera, najpewniej z Pietrzykowa. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B7GMUJFOV5SL5P4IEG6XSK7DOAVJBQDC?issuepage=3)
 
 **VII 1899** — Gazeta: parafia szuka pastora. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_165_259410/page/n1)
 
@@ -985,6 +1007,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 118. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) · PL  
    Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 173: wstęp i termin 30 dni; s. 185, nr 4808: stacje benzynowe Paula Lambrechta w Pietrzykowie i Rzeczenicy. — Odczyt ze skanu · XII 2026
+
+119. [„Thorner Presse”, Toruń, nr 255, 1887](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_255_153251/page/n2) · DE  
+   820 marek dla nowej parafii „Peterkau-Heidemühl”. — Tekst rozpoznany maszynowo · XII 2026
+
+120. [Berliner Tageblatt, 4 II 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XVOOCV7CBRULS7R37UVAVBFSGFWIDZB7?issuepage=9) · DE  
+   S. 9: dwór „Gr. Peterkau bei Rummelsburg” szuka nauczyciela domowego. Podpis: Knack. — Odczyt ze skanu · XII 2026
+
+121. [Der Reichsbote, Berlin, 14 II 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RIMP7V6UN5GUHX3BXUYYZ732DK2VFCHG?issuepage=3) · DE  
+   S. 3: pastor Gerner z „Gr.-Peterkau” szuka nauczyciela dla trzech chłopców. — Odczyt ze skanu · XII 2026
+
+122. [Hamburgischer Correspondent, 11 XI 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B7GMUJFOV5SL5P4IEG6XSK7DOAVJBQDC?issuepage=3) · DE  
+   S. 3: przedruk z berlińskiej „Germanii” z pogłoską o głosie „Krüger-Peterkau”. Redakcja z Hamburga dopisała, że ten obraz pewnie nie całkiem odpowiada rzeczywistości. Powiatu nie podano. — Odczyt ze skanu · XII 2026
+
+123. [Deutscher Reichsanzeiger, 11 II 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5WYS2BH75J2ZXJO35IVWN4R4IV7OFAJT?issuepage=14) · DE  
+   S. 14: zniesienie dawnych świadczeń dworów na szkołę w „Groß-Peterkau”, powiat człuchowski. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
