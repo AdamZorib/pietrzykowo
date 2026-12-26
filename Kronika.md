@@ -136,13 +136,13 @@ Spis z 1871 roku naliczył we wsi i okolicznych osadach 607 osób. Czytać i
 
 ### Stu piętnastu uczniów
 
-Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Ottomar Guth miał trzydzieści dwa lata i stu piętnastu uczniów. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) Czterdzieści lat później dzieci było podobnie dużo, 105, ale uczyło już dwóch nauczycieli. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+Około 1887 roku szkoła miała jedną klasę i jednego nauczyciela. Ottomar Guth miał trzydzieści dwa lata i stu piętnastu uczniów. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) W 1894 roku uczył tu Siegel. 3 lipca opowiadał kolegom na zebraniu w [Przechlewie](https://adamzorib.github.io/przechlewo/), dlaczego szkoła i dom powinny trzymać się razem. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_155_247400/page/n4) Czterdzieści lat później dzieci było podobnie dużo, 105, ale uczyło już dwóch nauczycieli. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
 
 ### Droga do księdza
 
 Ewangelicy z tych stron mieli do pastora po kilka mil. Dzieci chodziły na naukę do konfirmacji po trzy, cztery mile. [25](https://www.digitale-sammlungen.de/de/view/bsb10543659?page=287) Pruska mila to siedem i pół kilometra. Władze kościelne pisały w 1884 roku o „najsmutniejszych stosunkach kościelnych” i o ludziach tak biednych, że na dom dla pastora nie dadzą nic. [34](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185)
 
-W 1885 roku powstała parafia Pietrzykowa i Borowego Młyna, z jednym pastorem na spółkę. [35](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Pierwszy pastor, Langhans, przyszedł dopiero w 1887 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) We wrześniu 1889 roku gazeta pisała, że w Pietrzykowie brakuje plebanii, a w [Borowym Młynie](https://adamzorib.github.io/borowy-mlyn/) kościoła. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEFOXF4KCIJCFUIJWHPZS6EYPF2L6UZH?issuepage=9) W sierpniu 1891 roku gotowa była plebania. Na szczycie miała krzyż, żeby było widać, że w promieniu czterech mil to miejsce spotkań ewangelików. Zostało też 2250 marek długu. [36](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
+W 1885 roku powstała parafia Pietrzykowa i Borowego Młyna, z jednym pastorem na spółkę. [35](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Pierwszy pastor, Langhans, przyszedł dopiero w 1887 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) W listopadzie 1888 roku posada była już wolna. Parafia liczyła 2360 osób i miała dwanaście szkół. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAXJP67T2VDZICZ3AUZSIB7PDOXHB3IO?issuepage=7) W lutym 1889 roku gazeta podała nazwisko następcy: Gerner. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52IONT4NNIDY5OQ3NAVUUN4Y4BBQHRP2?issuepage=7) We wrześniu 1889 roku gazeta pisała, że w Pietrzykowie brakuje plebanii, a w [Borowym Młynie](https://adamzorib.github.io/borowy-mlyn/) kościoła. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEFOXF4KCIJCFUIJWHPZS6EYPF2L6UZH?issuepage=9) W sierpniu 1891 roku gotowa była plebania. Na szczycie miała krzyż, żeby było widać, że w promieniu czterech mil to miejsce spotkań ewangelików. Zostało też 2250 marek długu. [36](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148)
 
 Około 1890 roku z Pietrzykowa i należących do niego osad wyjechały na sezon do Saksonii 23 osoby z 548. [38](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=276)
 
@@ -199,6 +199,8 @@ W grudniu 1897 roku gazeta napisała o polowaniu z naganką na polach Pietrz
 ### Pierwsze święto misyjne
 
 12 czerwca 1898 roku ewangelicy z Pietrzykowa urządzili święto misyjne, pierwsze w dziejach parafii. Zbierali się, żeby pomóc misjom w dalekich krajach. Goście przybyli nawet z miejsc odległych o 25 kilometrów. Sami też mieli u siebie kłopoty z kościołem, dodał autor listu do berlińskiej gazety. Parafię w Pietrzykowie nazwał kaszubską. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MF3BMQUHSOUEFBWDKBW4RYDP5LOK6BNX?issuepage=3)
+
+W lipcu 1899 roku Pietrzykowo i Borowy Młyn znowu szukały pastora. Miejsce miało być wolne od 1 września. Podstawowa pensja wynosiła 1800 marek. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_165_259410/page/n1) W marcu 1900 roku pastorem był już Westphal. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QOH3Q4UHWQUBZUWUZSSSLB5D6IKETEPP?issuepage=4)
 
 ### Pięć minut za wcześnie
 
@@ -258,6 +260,12 @@ Od 1 lipca 1927 roku wieś miała sąd w Miastku, a nie w dalekim Człuchowi
 
 Bliżej do Miastka chciano już pół wieku wcześniej. W lutym 1876 roku mieszkańcy [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/) napisali do pruskiego sejmu. Prosili, żeby Pietrzykowo, Brzeźno i [Łąkie](https://adamzorib.github.io/lakie/) przenieść do powiatu miasteckiego albo bytowskiego. Komisja zaproponowała, żeby przekazać prośbę rządowi do wiadomości. [74](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=13) Granic wtedy nie zmieniono.
 
+### Policja pyta jasnowidza
+
+We wrześniu 1928 roku gazeta z Saksonii napisała o podpaleniach w Peterkau. W maju 1927 i w maju 1928 roku spłonęły tam dwa budynki dla zwierząt i dwie stodoły gospodarza Mensinga. Policja poprosiła o radę znanego jasnowidza z Bytowa. Wskazał jednego z gospodarzy i chłopca, który pasł u niego bydło. Gazeta twierdziła, że podejrzenia się potwierdziły. Obu aresztowano. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EOPUZOFUOEFMYF3U3NQS7FHKXNHKGWKM?issuepage=6)
+
+Powiatu gazeta nie podała. Bytów leży niedaleko, więc najpewniej chodziło o Pietrzykowo albo sąsiednie Pietrzykówko. Czy sąd uznał tych dwóch za winnych, nie wiemy.
+
 ### Pięć kroków
 
 19 czerwca 1932 roku od strony Pietrzykowa przyszło do kamienia granicznego dwudziestu czterech umundurowanych ludzi z orkiestrą. [44](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d) Druga gazeta dodaje, że szło z nimi jeszcze dwudziestu bez mundurów. Wcześniej ćwiczyli we wsi strzelanie. [45](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7) Byli z Jungstahlhelmu, młodzieżówki związku niemieckich weteranów. Stanęli pięć kroków od granicy, twarzą do Polski. Zaśpiewali z orkiestrą trzy zwrotki pieśni „Jestem Prusakiem, czy znasz moje barwy?”. [44](https://polona.pl/preview/4b86ad14-ea8d-4f16-8f8f-41560a766c3d)
@@ -292,7 +300,7 @@ Kto się tam bawił i kiedy, tygodnik nie napisał.
 
 W 1936 roku w dworze w Pietrzykowie mieszkało około pięćdziesięciu dziewcząt z Harburga, dziś dzielnicy Hamburga. Przysłano je na „Landjahr”, rok na wsi, na który państwo nazistowskie wysyłało młodzież z miast. Do południa pomagały gospodarzom. Miały też morgę ziemniaków i kapusty, świnie, kury i kaczki. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74A377CEQCUXEJAIOBCFLKE6UDD6SNQN?issuepage=12)
 
-Pietrzykowo miało wtedy 614 mieszkańców i nie miało prądu. Dziewczęta siedziały przy lampach naftowych. Niektóre znały je dotąd pewnie tylko ze słyszenia, żartowała gazeta z Harburga. Pisała też, że z ich listów bije „wielkie, ciche zadowolenie”. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74A377CEQCUXEJAIOBCFLKE6UDD6SNQN?issuepage=12) To była propaganda. Co dziewczęta myślały naprawdę, nie wiemy. Do domu miały wrócić 16 albo 17 grudnia. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJAJVER67GY34H2HDDFB7Q2OAAN4GPVB?issuepage=5)
+Pietrzykowo miało wtedy 614 mieszkańców i nie miało prądu. Dziewczęta siedziały przy lampach naftowych. Niektóre znały je dotąd pewnie tylko ze słyszenia, żartowała gazeta z Harburga. Pisała też, że z ich listów bije „wielkie, ciche zadowolenie”. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74A377CEQCUXEJAIOBCFLKE6UDD6SNQN?issuepage=12) To była propaganda. Co dziewczęta myślały naprawdę, nie wiemy. Do domu miały wrócić 16 albo 17 grudnia. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJAJVER67GY34H2HDDFB7Q2OAAN4GPVB?issuepage=5) Obóz działał też później. W grudniu 1937 roku w Harburgu kończyła rok następna grupa z Pietrzykowa. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYKTI2KJV7LHLWK263EBM6E43EGKGE7H?issuepage=6) 18 kwietnia 1939 roku miały wyjechać do Pietrzykowa i [Domisławia](https://adamzorib.github.io/domislaw/) dziewczęta z Bochum w zachodnich Niemczech. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YB62PRC3CA3XET3OLMBSEDTFJB642JOJ?issuepage=26)
 
 ### Marzec 1945
 
@@ -416,6 +424,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **12 VI 1898** — Pierwsze święto misyjne w parafii. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MF3BMQUHSOUEFBWDKBW4RYDP5LOK6BNX?issuepage=3)
 
+**VII 1899** — Gazeta: parafia szuka pastora. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_165_259410/page/n1)
+
 **20 X 1900** — Sąd Rzeszy rozstrzyga o wizycie notariusza. [73](https://archive.org/details/juristische-wochenschrift-29.1900/page/n871)
 
 **19 IX 1903** — Termin przymusowej licytacji dworu. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MMW3ZKRDOMXQCC4EDM6FLPYK554LIGRI?issuepage=12)
@@ -437,6 +447,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 V 1927** — Pożar w Pietrzykówku niszczy cztery gospodarstwa. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74339302/page/n2)
 
 **1 VII 1927** — Wieś dostaje sąd w Miastku. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196)
+
+**IX 1928** — Gazeta: jasnowidz wskazał policji podpalaczy, najpewniej tutaj. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EOPUZOFUOEFMYF3U3NQS7FHKXNHKGWKM?issuepage=6)
 
 **19 VI 1932** — Orkiestra Jungstahlhelmu na granicy. [45](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7)
 
@@ -944,6 +956,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [Berliner Morgen-Zeitung, 27 VI 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UA5TUROTU24ZYZWKEZT2ONEADJVSX4BW?issuepage=6) · DE  
    S. 6: poprawiony przebieg granicy z Polską. — Odczyt ze skanu · XII 2026
+
+110. [Der Reichsbote, 13 XI 1888](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LAXJP67T2VDZICZ3AUZSIB7PDOXHB3IO?issuepage=7) · DE  
+   S. 7, wolne posady pastorów: Gr.-Peterkau-Heidemühl, 2360 dusz, 12 szkół, 17 nauczycieli. — Odczyt ze skanu · XII 2026
+
+111. [Norddeutsche Allgemeine Zeitung, 20 II 1889](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52IONT4NNIDY5OQ3NAVUUN4Y4BBQHRP2?issuepage=7) · DE  
+   S. 7, wiadomości kościelne: Gerner powołany na pastora w Gr. Peterkau-Heidemühl. — Odczyt ze skanu · XII 2026
+
+112. [„Der Gesellige”, Grudziądz, nr 155, 6 VII 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_155_247400/page/n4) · DE  
+   Konferencja nauczycieli w Przechlewie 3 lipca 1894 roku. Referat Siegela z Gr. Peterkau. — Tekst rozpoznany maszynowo · XII 2026
+
+113. [„Der Gesellige”, Grudziądz, nr 165, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_165_259410/page/n1) · DE  
+   Wiadomość miejscowa: od 1 września wolna posada pastora w Pietrzykowie i Borowym Młynie. — Tekst rozpoznany maszynowo · XII 2026
+
+114. [Der Reichsbote, 6 III 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QOH3Q4UHWQUBZUWUZSSSLB5D6IKETEPP?issuepage=4) · DE  
+   S. 4: ogłoszenie podpisane „Westphal, Pfarrer”, Gr. Peterkau. — Odczyt ze skanu · XII 2026
+
+115. [Wurzener Tageblatt und Anzeiger, 7 IX 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EOPUZOFUOEFMYF3U3NQS7FHKXNHKGWKM?issuepage=6) · DE  
+   S. 6: „Zwei Brandstifter durch einen Hellseher entlarvt”. Miejsce: „Peterkau”, bez nazwy powiatu. — Odczyt ze skanu · XII 2026
+
+116. [Harburger Anzeigen und Nachrichten, 11 XII 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RYKTI2KJV7LHLWK263EBM6E43EGKGE7H?issuepage=6) · DE  
+   S. 6: zakończenie obozów „Landjahr” w Gr. Peterkau, Sampohl i innych miejscach. — Odczyt ze skanu · XII 2026
+
+117. [Bochumer Anzeiger, 15 IV 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YB62PRC3CA3XET3OLMBSEDTFJB642JOJ?issuepage=26) · DE  
+   S. 26: wyjazd dziewcząt do obozów „Landjahr” w Domslaff i Gr. Peterkau, zapowiedziany na 18 kwietnia. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
