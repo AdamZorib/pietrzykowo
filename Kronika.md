@@ -8,7 +8,7 @@ Pietrzykowo leży w gminie [Koczała](https://adamzorib.github.io/koczala/), da
 
 ### Gród na wyspie
 
-Pierwszych mieszkańców tej okolicy nie znamy z nazwiska. W 1828 roku nauczyciel Beerwald doniósł uczonym w Szczecinie, że nad tutejszymi jeziorami jest wiele kamiennych grobów. W jednym znaleziono urnę, a w niej końce bardzo cienkich srebrnych łańcuszków. [6](https://www.digitale-sammlungen.de/de/view/bsb10013297?page=84)
+Pierwszych mieszkańców tej okolicy nie znamy z nazwiska. W 1828 roku nauczyciel Beerwald doniósł uczonym w Szczecinie, że nad tutejszymi jeziorami jest wiele kamiennych grobów. W jednym znaleziono urnę, a w niej końce bardzo cienkich srebrnych łańcuszków. [6](https://www.digitale-sammlungen.de/de/view/bsb10013297?page=84) W 2004 roku nadleśnictwo Niedźwiady pisało o dobrze zachowanych kurhanach w Pietrzykowie. Kurhan to grób w kształcie kopca, tutaj przykryty kamieniami. Według leśników przetrwały, bo osłonił je las. [125](https://niedzwiady.szczecinek.lasy.gov.pl/c/document_library/get_file?uuid=54430d02-171b-4031-89ec-c8a51897681b&groupId=20655970) Czy to te same groby, nie wiemy.
 
 Na Jeziorze Głębokim, po niemiecku Deeper See, jest wyspa. W 1896 roku zbadało ją muzeum z Gdańska. Był tu gród. Znaleziono dużo węgla dębowego, kilka zdobionych skorup i kawałek żelaza. Od wyspy do brzegu biegły w wodzie resztki dębowych pali. Przy niskiej wodzie było je widać. [7](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) Tak zapewne wyglądał most.
 
@@ -98,7 +98,7 @@ List gończy opisał jego jasne włosy, duże niebieskie oczy, mały jasny wąs 
 
 ### Misa z kościoła
 
-Nauczyciel Beerwald, który w 1828 roku pisał o kamiennych grobach, zauważył też starą misę do chrztu w pietrzykowskim kościele. Około 1834 roku doniósł o niej uczonym. Misa była taka sama jak w ewangelickim kościele w Chojnicach. Brakowało tylko zewnętrznego napisu dookoła. [72](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
+Nauczyciel Beerwald, który w 1828 roku pisał o kamiennych grobach, zauważył też starą misę do chrztu w pietrzykowskim kościele. Około 1834 roku doniósł o niej uczonym. Misa była taka sama jak w ewangelickim kościele w Chojnicach. Brakowało tylko zewnętrznego napisu dookoła. Trzecią taką misę miał kościół ewangelicki w [Człuchowie](https://adamzorib.github.io/czluchow/#misa1834), ale tam kazano ją przerobić. [72](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
 
 ![Misa z kościoła](assets/misa1834.webp)
 
@@ -398,7 +398,7 @@ Do sołectwa należą też małe osady. Pod koniec 2009 roku w Cieminie mieszk
 
 ### Nowy dach
 
-W 2009 roku na remont kościoła przeznaczono 301 tysięcy złotych. Miał dostać nowy dach. W planie były też ambona, chrzcielnica i dzwonnica. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) Prace trwały do 2012 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) Patronem jest dziś święty Andrzej Bobola. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82254)
+W 2009 roku na remont kościoła przeznaczono 301 tysięcy złotych. Miał dostać nowy dach. W planie były też ambona, chrzcielnica i dzwonnica. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) Prace trwały do 2012 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html) Naprawiono drewniany szkielet dachu i położono nowe pokrycie. Odnowiono też dzwonnicę, ambonę, chrzcielnicę, drzwi, organy i chór, czyli balkon dla muzyków. Według gminy ambona i chór są z pierwszej połowy XVII wieku, a chrzcielnica z połowy XVIII. Ozdobny front organów powstał w 1841 roku. [124](https://koczala.pl/zabytki/) Patronem jest dziś święty Andrzej Bobola. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82254)
 
 W 2025 roku Pietrzykowo miało 109 mieszkańców. [3](https://pl.wikipedia.org/wiki/Pietrzykowo_(województwo_pomorskie))
 
@@ -1041,6 +1041,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 123. [Deutscher Reichsanzeiger, 11 II 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5WYS2BH75J2ZXJO35IVWN4R4IV7OFAJT?issuepage=14) · DE  
    S. 14: zniesienie dawnych świadczeń dworów na szkołę w „Groß-Peterkau”, powiat człuchowski. — Odczyt ze skanu · XII 2026
 
+124. [Gmina Koczała, strona o zabytkach](https://koczala.pl/zabytki/) · PL  
+   Kościół w Pietrzykowie: wiek wyposażenia i lista prac z lat 2010–2012. — Strona internetowa · XII 2026
+
+125. [„Historia Nadleśnictwa Niedźwiady”, 2004](https://niedzwiady.szczecinek.lasy.gov.pl/c/document_library/get_file?uuid=54430d02-171b-4031-89ec-c8a51897681b&groupId=20655970) · PL  
+   S. 1: dobrze zachowane kurhany w Pietrzykowie. — Opracowanie wtórne · odczyt XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Gazety po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O zajściu na granicy w 1932 roku mamy tylko polskie relacje. Brakuje wspomnień z 1945 roku i wiadomości o pierwszych osadnikach. Nie czytaliśmy jeszcze artykułu B. Reszki o Pietrzykowie z pisma „Naji Gòchë” z 2008 roku. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Gazety po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O zajściu na granicy w 1932 roku mamy tylko polskie relacje. Brakuje wspomnień z 1945 roku i wiadomości o pierwszych osadnikach. Nie czytaliśmy jeszcze artykułu B. Reszki o Pietrzykowie z pisma „Naji Gòchë” z 2008 roku. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Pietrzykowa, w: Ziemia Czarne, https://adamzorib.github.io/pietrzykowo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
