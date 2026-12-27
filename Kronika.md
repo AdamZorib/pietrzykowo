@@ -56,7 +56,7 @@ W kościele wisiał mały dzwon z imieniem ludwisarza, Heinrecka von Kampen, i
 
 W XVIII wieku dobra miała rodzina von der Goltz. Paul Boguslaus był oficerem polskim, a potem pruskim. W 1761 roku walczył na Pomorzu ze Szwedami. Zmarł 16 października 1768 roku w Świeszynie, tydzień później pochowano go tutaj. [13](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=266) Spis z 1766 roku podaje 105 niekatolików i 21 katolików. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/pietrzykowo.html)
 
-Dobra podzielili dwaj zięciowie. Potem całość wykupił jeden z nich, baron Rottenhof, i miał ją do 1802 roku. [13](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=266)
+Dobra podzielili dwaj zięciowie. Potem całość wykupił jeden z nich, baron Rottenhof, i miał ją do 1802 roku. [13](https://www.digitale-sammlungen.de/de/view/bsb11485198?page=266) W 1774 roku u barona von Rotenhofa w Peterkau mieszkali dwaj osieroceni wnukowie, synowie kapitana von Kleista. To najpewniej ten sam baron albo ktoś z jego rodziny. Opowiada o nich [kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#doc-bar359).
 
 ## 1772–1871 · Przerębel
 
