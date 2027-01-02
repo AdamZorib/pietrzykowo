@@ -190,6 +190,8 @@ Nauczyciela szukał także pastor Gerner. Chciał zatrudnić od 1 kwietnia 1899�
 
 W 1892 roku hrabia zur Lippe z Pietrzykówka chciał sprzedać swoją część Jeziora Głębokiego. Było to prawie 71 hektarów z wyspą, na której rósł młody las. Dzierżawca płacił za wodę 300 marek rocznie. Do tego dawał cztery funty ryb co miesiąc i kopę trzciny co rok. Całość miała kosztować 6000 marek. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B4_400.101264874/page/n51) To pewnie ta sama wyspa, na której cztery lata później muzeum badało gród. [7](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323)
 
+Hrabia chciał sprzedać także ziemię. We wrześniu 1892 roku agent Kamke ze Złotowa dostał pełnomocnictwo, żeby podzielić majątek w Pietrzykówku na gospodarstwa od 15 do 200 mórg. Do podziału było 3266 mórg, czyli ponad 800 hektarów. [129](https://archive.org/details/kpbc.umk.pl.KM_01427_1892_212_156174/page/n1) Czy coś sprzedano, nie wiemy.
+
 ### Ogień w noc zapustną
 
 W nocy z 4 na 5 lutego 1894 roku na folwarku w Pietrzykowie spłonęła długa stodoła i duża obora. Prawie wszystkie zwierzęta wyprowadzono, bo stodoła zajęła się pierwsza. Zginął tylko drób. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_031_246682/page/n2)
@@ -209,6 +211,16 @@ Jesienią 1896 roku dwór miał nowego właściciela. Louis Kronheim z Piły o
 ![„Auftheilung von Gr. Peterkau”](assets/u_kronheim1896.webp)
 
 Po polsku: podział Pietrzykowa. Początek ogłoszenia Louisa Kronheima. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_246_257809/page/n14)
+
+### Sześć grobów z kamienia
+
+Pod koniec marca 1897 roku robotnicy z majątku zbierali kamienie z pól Pietrzykowa. Odsłonili sześć grobów skrzynkowych. Taki grób to mała skrzynia z płaskich kamieni, a w niej urny, czyli naczynia z prochami zmarłych. Niektóre urny były duże i piękne, ale większość się potłukła. [127](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528228/page/n2)
+
+Pastor G. z wielkim trudem wydobył w całości jedną, z pokrywą. To najpewniej Gerner, który pokazał też muzeum wyspę z grodem. W innej, dość dużej, leżała metalowa ozdoba. Wysłano ją do muzeum w Gdańsku. [127](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528228/page/n2) O kamiennych grobach nad tutejszymi jeziorami pisał już w 1828 roku nauczyciel Beerwald.
+
+![Sześć grobów z kamienia](assets/u_groby1897.webp)
+
+Wiadomość z 30 marca 1897 roku. W czwartym wierszu jest nazwa Gr. Peterkau. „Danziger Zeitung”, egzemplarz Biblioteki Jagiellońskiej. [127](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528228/page/n2)
 
 ### Polowanie bez zdobyczy
 
@@ -241,6 +253,8 @@ Ta godzina zdecydowała o wszystkim. Takie dokumenty wolno było spisywać dopi
 ### Dwór pod młotkiem
 
 W lipcu 1903 roku sąd ogłosił przymusową licytację dworu w Pietrzykowie. Miał prawie 332 hektary, duży dom i dziewięć mniejszych domów. Osobno zapisano cegielnię z piecem i 158 hektarami. Wszystko należało do budowniczego Eugena Silbermanna z Berlina. Licytacja miała się odbyć na miejscu, 19 września o dziesiątej rano. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MMW3ZKRDOMXQCC4EDM6FLPYK554LIGRI?issuepage=12) Kto kupił dwór, nie wiemy.
+
+Księga adresowa wydana w 1903 roku opisuje większy majątek, razem z folwarkami Birkenstein i Heinrichshof. Miał 1247 hektarów, 296 sztuk bydła, 951 owiec, gorzelnię i cegielnię. Silbermann miał tu zarządcę, który nazywał się Neumann. [128](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) W ogłoszeniu sądu było razem 490 hektarów, mniej niż połowa tej ziemi. Co się stało z resztą, nie wiemy.
 
 ### Masło dla Berlina
 
@@ -296,7 +310,9 @@ Bliżej do Miastka chciano już pół wieku wcześniej. W lutym 1876 roku mies
 
 We wrześniu 1928 roku gazeta z Saksonii napisała o podpaleniach w Peterkau. W maju 1927 i w maju 1928 roku spłonęły tam dwa budynki dla zwierząt i dwie stodoły gospodarza Mensinga. Policja poprosiła o radę znanego jasnowidza z Bytowa. Wskazał jednego z gospodarzy i chłopca, który pasł u niego bydło. Gazeta twierdziła, że podejrzenia się potwierdziły. Obu aresztowano. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EOPUZOFUOEFMYF3U3NQS7FHKXNHKGWKM?issuepage=6)
 
-Powiatu gazeta nie podała. Bytów leży niedaleko, więc najpewniej chodziło o Pietrzykowo albo sąsiednie Pietrzykówko. Czy sąd uznał tych dwóch za winnych, nie wiemy.
+Dwa tygodnie wcześniej napisała o tym gazeta z Bydgoszczy, i to dokładniej. Wiadomość przyszła z Człuchowa, a wieś nazwano w niej „Gr. Peterkau”, czyli Groß Peterkau. To nasze Pietrzykowo. Paliło się 11 maja 1927 roku i 13 maja 1928 roku. Za drugim razem spłonęła nowa stodoła, odbudowana po pierwszym pożarze. W ogniu zginęły też zwierzęta i przepadły maszyny. [126](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74340784/page/n3)
+
+Według tej gazety samo słowo jasnowidza nie wystarczyło. Gospodarzowi i chłopcu niczego nie udało się wtedy udowodnić. Potem sprawę przejęła policja kryminalna z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Zebrała więcej poszlak i obaj trafili do aresztu śledczego jako podejrzani. [126](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74340784/page/n3) Czy sąd uznał ich za winnych, nie wiemy.
 
 ### Orkiestra na granicy
 
@@ -452,6 +468,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **16 III 1892** — Knack ogłasza sprzedaż 5500 mórg. [39](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
 
+**IX 1892** — Majątek hrabiego zur Lippe w Pietrzykówku ma być podzielony na gospodarstwa. [129](https://archive.org/details/kpbc.umk.pl.KM_01427_1892_212_156174/page/n1)
+
 **IV 1893** — Gazeta z Bonn radzi uważać przy kupnie działek. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T7JMBMHFG5KDMNDN4NGYYE2RIN3WHHCK?issuepage=1)
 
 **4/5 II 1894** — Na folwarku płonie stodoła i obora. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_031_246682/page/n2)
@@ -461,6 +479,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 VI 1896** — Piorun zabija człowieka przy pracy w polu. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_137_257700/page/n1)
 
 **26 X 1896** — Zapowiedziana sprzedaż ziemi w karczmie. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_246_257809/page/n14)
+
+**III 1897** — Robotnicy znajdują w polu sześć kamiennych grobów z urnami. [127](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528228/page/n2)
 
 **12 VI 1898** — Pierwsze święto misyjne w parafii. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MF3BMQUHSOUEFBWDKBW4RYDP5LOK6BNX?issuepage=3)
 
@@ -486,7 +506,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 VII 1927** — Wieś dostaje sąd w Miastku. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77306196)
 
-**IX 1928** — Gazeta: jasnowidz wskazał policji podpalaczy, najpewniej tutaj. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EOPUZOFUOEFMYF3U3NQS7FHKXNHKGWKM?issuepage=6)
+**VIII 1928** — Gazeta: dwie osoby w areszcie, podejrzane o podpalenia u Mensinga. Wcześniej policja pytała jasnowidza. [126](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74340784/page/n3)
+
+**IX 1928** — O jasnowidzu i aresztowanych pisze też gazeta z Saksonii. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EOPUZOFUOEFMYF3U3NQS7FHKXNHKGWKM?issuepage=6)
 
 **19 VI 1932** — Orkiestra Jungstahlhelmu na granicy. [45](https://polona.pl/preview/a7495d5d-7c42-40b6-815f-461c640116d7)
 
@@ -1046,6 +1068,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [„Historia Nadleśnictwa Niedźwiady”, 2004](https://niedzwiady.szczecinek.lasy.gov.pl/c/document_library/get_file?uuid=54430d02-171b-4031-89ec-c8a51897681b&groupId=20655970) · PL  
    S. 1: dobrze zachowane kurhany w Pietrzykowie. — Opracowanie wtórne · odczyt XII 2026
+
+126. [„Deutsche Rundschau in Polen”, Bydgoszcz, 25 VIII 1928](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74340784/page/n3) · DE  
+   Wiadomość z Człuchowa z 22 sierpnia: „Brandstiftung”. Miejsce: „Gr. Peterkau”. — Odczyt ze skanu · I 2027
+
+127. [„Danziger Zeitung”, nr 22500, 2 IV 1897, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528228/page/n2) · DE  
+   Wiadomość „Aus dem Kreise Schlochau” z 30 marca: sześć grobów skrzynkowych na polach Groß Peterkau. — Odczyt ze skanu · I 2027
+
+128. [Westpreussisches Güter-Adressbuch, Szczecin 1903, s. 142–143](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) · DE  
+   Gross-Peterkau z folwarkami Birkenstein i Heinrichshof: E. Silbermann z Berlina, zarządca Neumann, 1247 ha, zwierzęta, gorzelnia i cegielnia. Liczby są na stronie lewej, nazwiska na prawej. Przedmowa jest z listopada 1902 roku, więc liczby nie są młodsze. — Odczyt ze skanu · I 2027
+
+129. [„Thorner Presse”, nr 212, 1892](https://archive.org/details/kpbc.umk.pl.KM_01427_1892_212_156174/page/n1) · DE  
+   S. 2, wiadomości miejscowe z Torunia z początku września: podział majątków na „Rentengüter”, między innymi Klein Peterkau hrabiego zur Lippe. — Odczyt ze skanu · I 2027
 
 ## O opracowaniu
 
