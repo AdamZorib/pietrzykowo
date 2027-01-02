@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1772 · Pusta wieś na granicy
 
-Pietrzykowo leży w gminie [Koczała](https://adamzorib.github.io/koczala/), daleko od miasta. Do Człuchowa jest stąd około pięćdziesięciu kilometrów. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Do 1945 roku wieś nazywała się Groß Peterkau, czyli Wielkie Pietrzykowo. Małe to dzisiejsze Pietrzykówko, nad sąsiednim jeziorem. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [3](https://pl.wikipedia.org/wiki/Pietrzykowo_(województwo_pomorskie))
+Pietrzykowo leży w gminie [Koczała](https://adamzorib.github.io/koczala/), daleko od miasta. Do Człuchowa jest stąd drogą około pięćdziesięciu kilometrów. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Do 1945 roku wieś nazywała się Groß Peterkau, czyli Wielkie Pietrzykowo. Małe to dzisiejsze Pietrzykówko, nad sąsiednim jeziorem. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_(699)_Floetenstein_1935_IfL.jpg) [3](https://pl.wikipedia.org/wiki/Pietrzykowo_(województwo_pomorskie))
 
 ### Gród na wyspie
 
@@ -14,7 +14,7 @@ Na Jeziorze Głębokim, po niemiecku Deeper See, jest wyspa. W 1896 roku zbada
 
 ![Wyspa z grodem](assets/burgwall1935.webp)
 
-„Burgwall” znaczy „grodzisko”. Skrót „K.D.” oznaczał zabytek. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+„Burgwall” znaczy „grodzisko”. Skrót „K.D.” oznaczał zabytek. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_(699)_Floetenstein_1935_IfL.jpg)
 
 ### „Która jest nasza”
 
@@ -525,7 +525,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1867 | 679 | Podano przy spisie z 1871 roku. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
-| 1871 | 607 | 594 ewangelików, 5 katolików, 8 Żydów. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
+| 1871 | 607 | 59 domów. 594 ewangelików, 5 katolików, 8 Żydów. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
 | 1885 | 548 | 531 ewangelików, 17 katolików. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
 | 1895 | 478 | 466 ewangelików, 12 katolików. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) |
 | 1905 | 757 | 649 ewangelików, 108 katolików. Już po sprzedaży działek. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
@@ -606,7 +606,7 @@ W 1789 roku dwór z młynem i sześć dymów. W 2000 roku cztery osoby. [1
 
 ### Grodzisko (Burgwall)
 
-Wyspa z dawnym grodem. Do brzegu prowadził kiedyś zapewne drewniany most. [7](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+Wyspa z dawnym grodem. Do brzegu prowadził kiedyś zapewne drewniany most. [7](https://www.digitale-sammlungen.de/de/view/bsb11734343?page=323) [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_(699)_Floetenstein_1935_IfL.jpg)
 
 ### Trzyniec (Steinforth)
 
@@ -614,7 +614,7 @@ Od 1 lipca 1927 roku miał ten sam sąd w Miastku co Pietrzykowo. [43](https:/
 
 ### Ostrówek (Engsee)
 
-Dwór po drugiej stronie wielkiego jeziora. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+Dwór po drugiej stronie wielkiego jeziora. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_(699)_Floetenstein_1935_IfL.jpg)
 
 ### Starzno (Starsen)
 
@@ -626,7 +626,7 @@ Stąd przyjeżdżał pastor, zanim w 1887 roku wieś dostała własnego. [1](h
 
 ### Karolinenthal (Karolinenthal)
 
-Osada w dobrach Peterkau, w 1895 roku osiem domów i 44 osoby. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+Osada w dobrach Peterkau, w 1895 roku osiem domów i 44 osoby. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_(699)_Floetenstein_1935_IfL.jpg)
 
 **Kroniki okolicy** [Starzno](https://adamzorib.github.io/starzno/) · [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/) · [Łąkie](https://adamzorib.github.io/lakie/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [Koczała](https://adamzorib.github.io/koczala/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Rudniki](https://adamzorib.github.io/rudniki/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -636,23 +636,23 @@ Idziemy przez wieś z północy na południe, a potem nad jezioro. Część mi
 
 ### Łąka po jeziorze (Seewiese)
 
-Nazwa znaczy „jeziorna łąka”. Całą pocięto rowami. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+Nazwa znaczy „jeziorna łąka”. Całą pocięto rowami. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_(699)_Floetenstein_1935_IfL.jpg)
 
 ### Dwór i staw (Gut)
 
-Podwórze z długimi budynkami, obok okrągły staw i park. W marcu 1892 roku zapraszano tu do podpisywania umów na działki. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [39](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
+Podwórze z długimi budynkami, obok okrągły staw i park. W marcu 1892 roku zapraszano tu do podpisywania umów na działki. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_(699)_Floetenstein_1935_IfL.jpg) [39](https://polona.pl/preview/81b43151-0d48-4787-b1c6-51958d9c9f32)
 
 ### Kościół (Kirche)
 
-Pośród cmentarza, przy głównej drodze. Kiedyś leżały w nim hełmy i rękawice żołnierzy. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [12](https://www.digitale-sammlungen.de/de/view/bsb11485200?page=53)
+Pośród cmentarza, przy głównej drodze. Kiedyś leżały w nim hełmy i rękawice żołnierzy. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_(699)_Floetenstein_1935_IfL.jpg) [12](https://www.digitale-sammlungen.de/de/view/bsb11485200?page=53)
 
 ### Wiatrak (Mühle)
 
-Na mapie z 1935 roku jest tu młyn. W 1824 i 1832 roku licytowano we wsi wiatrak. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [18](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=135) [20](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=52)
+Na mapie z 1935 roku jest tu młyn. W 1824 i 1832 roku licytowano we wsi wiatrak. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_(699)_Floetenstein_1935_IfL.jpg) [18](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=135) [20](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=52)
 
 ### Jezioro Ciemno (Zemminsee)
 
-Jezioro z półwyspem. Mapa pokazuje na nim wzgórze i mokradła. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+Jezioro z półwyspem. Mapa pokazuje na nim wzgórze i mokradła. [4](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_(699)_Floetenstein_1935_IfL.jpg)
 
 ### Pietrzykówko (Kl. Peterkau)
 
@@ -681,7 +681,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 3. [Pietrzykowo (województwo pomorskie), Wikipedia](https://pl.wikipedia.org/wiki/Pietrzykowo_(województwo_pomorskie)) · PL  
    Położenie, SIMC 0745740, nazwy kaszubskie, 109 mieszkańców w 2025 r., skład sołectwa. — Opracowanie wtórne · odczyt XII 2026
 
-4. [Topographische Karte 1:25 000, arkusz 2068 Flötenstein, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) · MAPA  
+4. [Topographische Karte 1:25 000, arkusz 2068 Flötenstein, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_(699)_Floetenstein_1935_IfL.jpg) · MAPA  
    Gr. Peterkau wzdłuż szosy, dwór i ogród, Seewiese, Zemminsee z półwyspem, Kl. Peterkau, na wyspie sąsiedniego jeziora „K.D. Burgwall”. — Odczyt ze skanu · XII 2026
 
 5. [M. Rademacher, Deutsche Verwaltungsgeschichte, Landkreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
@@ -816,7 +816,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 48. [Głos Koszaliński, 12 XI 1965, nr 271](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66029) · PL  
    Skarga czytelnika na zły sklep GS w Pietrzykowie. — Tekst rozpoznany maszynowo · XII 2026
 
-49. [Głos Koszaliński, 2 IX 1969, nr 233](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70020) · PL  
+49. [Głos Koszaliński, 4 IX 1969, nr 233](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70020) · PL  
    Tabela rozgrywek: Tęcza Pietrzykowo, siódme miejsce, 8 punktów, bramki 19:35. — Tekst rozpoznany maszynowo · XII 2026
 
 50. [Głos Koszaliński, 24 II 1970, nr 55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
